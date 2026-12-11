@@ -1,19 +1,63 @@
-/* Island page, offers. "Apply to booking" is declarative (data-booking-open, handled in site.js).
-   Here: arriving at #offer-<id> (from the home rail, the menu or search) gives that offer
-   a soft rounded wash for a moment, so the eye lands on the right one. */
+/* Island page, offers: a rail of five image cards (site.js wires the drag and the
+   prev/next buttons). Here: the slim progress bar, disabled arrows at either end, and
+   arriving at #offer-<id> (from the home page, the menu or search) brings that card into
+   the rail's view and gives it a soft wash for a moment. "Apply to booking" is declarative. */
 import { motion } from '../site.js';
 
 export function init(section) {
-  const rows = [...section.querySelectorAll('.offers-row[id^="offer-"]')];
-  if (!rows.length) return;
-  let timer = 0;
-  const mark = (hash) => {
-    const row = rows.find((r) => `#${r.id}` === hash);
-    rows.forEach((r) => r.classList.toggle('is-target', r === row));
-    clearTimeout(timer);
-    if (row) timer = setTimeout(() => row.classList.remove('is-target'), motion.reduced ? 2600 : 3200);
+  const rail = section.querySelector('#offers-rail');
+  if (!rail) return;
+  const cards = [...rail.querySelectorAll('.offers-card[id^="offer-"]')];
+  const bar = section.querySelector('[data-offers-progress]');
+  const prev = section.querySelector('[data-rail-prev]');
+  const next = section.querySelector('[data-rail-next]');
+
+  // progress and arrows follow the rail
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    const max = rail.scrollWidth - rail.clientWidth;
+    const share = rail.scrollWidth ? rail.clientWidth / rail.scrollWidth : 1;
+    const at = max > 0 ? rail.scrollLeft / max : 0;
+    if (bar) {
+      bar.style.width = `${Math.max(share, 0.08) * 100}%`;
+      bar.style.transform = `translateX(${at * (1 / Math.max(share, 0.08) - 1) * 100}%)`;
+    }
+    if (prev) prev.disabled = rail.scrollLeft <= 2;
+    if (next) next.disabled = rail.scrollLeft >= max - 2;
+    section.querySelector('.offers-nav')?.toggleAttribute('hidden', max <= 2);
+    section.querySelector('.offers-progress')?.toggleAttribute('hidden', max <= 2);
   };
-  mark(location.hash);
+  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+  rail.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  if (bar) bar.style.transition = motion.reduced ? 'none' : 'transform 120ms linear';
+  update();
+
+  // keep focus inside the rail visible: a focused card's link scrolls it into view
+  rail.addEventListener('focusin', (e) => {
+    const card = e.target.closest('.offers-rail__item');
+    if (!card) return;
+    const r = card.getBoundingClientRect(), rr = rail.getBoundingClientRect();
+    if (r.left < rr.left || r.right > rr.right) bringIntoRail(card.querySelector('.offers-card'), true);
+  });
+
+  const bringIntoRail = (card, smooth) => {
+    const pad = parseFloat(getComputedStyle(rail).scrollPaddingLeft) || 0;
+    const left = card.closest('.offers-rail__item').offsetLeft - pad;
+    rail.scrollTo({ left: Math.max(0, left), behavior: smooth && !motion.reduced ? 'smooth' : 'auto' });
+  };
+
+  let timer = 0;
+  const mark = (hash, smooth = true) => {
+    const card = cards.find((c) => `#${c.id}` === hash);
+    cards.forEach((c) => c.classList.toggle('is-target', c === card));
+    clearTimeout(timer);
+    if (!card) return;
+    bringIntoRail(card, smooth);
+    timer = setTimeout(() => card.classList.remove('is-target'), motion.reduced ? 2600 : 3200);
+  };
+  mark(location.hash, false);
   window.addEventListener('hashchange', () => mark(location.hash));
   window.addEventListener('popstate', () => mark(location.hash));
   // site.js glides same-page anchors with pushState, which fires no hashchange

@@ -43,6 +43,13 @@ The booking panel is a demonstration. It walks a guest through dates, villa, gue
 - **Photos.** Every photo is Ayada Maldives' own, loaded from the resort's Squarespace image host at the size each layout needs. No stock photography is used, and no AI imagery of the resort, rooms, food or people. Each photo was checked by eye against its subject.
 - **Facts.** Facts, names, hours and conditions are copied from www.ayadamaldives.com and its PDFs (December 2026). Anything the live site does not state is left out.
 
+## Brand assets
+
+- **Logo.** `assets/ayada-logo.svg` is a vector trace of the logo file on the live site.
+- **Award badges.** The award badges and review scores are the ones the live site shows.
+- **Store badges.** The App Store and Google Play badges are Apple's and Google's official badges.
+- **Hero video.** The hero video is the live site's own Vimeo background video. It only appears once it is actually playing; until then the drone photograph shows.
+
 ## Credits and licences
 
 - **Fonts.** [Gambetta](https://www.fontshare.com/fonts/gambetta) and [Satoshi](https://www.fontshare.com/fonts/satoshi) by the Indian Type Foundry, via Fontshare (ITF Free Font License). They are self-hosted in `/fonts`.

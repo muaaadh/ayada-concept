@@ -5,11 +5,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#F7F2EA">
+<meta name="theme-color" content="#FFFAF0">
 <meta name="author" content="Dheemi Studio (concept)">
 <script>document.documentElement.classList.replace('no-js','js');if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('reduced');</script>
 <link rel="preconnect" href="https://images.squarespace-cdn.com">
-<link rel="preload" href="fonts/gambetta-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/julius-sans-one-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/booking.css" media="print" onload="this.media='all'">
@@ -19,17 +20,29 @@
 <meta name="description" content="Ten places to eat and drink at Ayada Maldives, and the Crystal and Diamond All-Inclusive plans.">
 <link rel="stylesheet" href="css/dining.css">
 </head>
-<body data-page="dining">
+<body class="has-hero" data-page="dining">
 <!-- shell:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header" data-header>
   <div class="site-header__bar">
-    <a class="wordmark" href="index.html" data-nav="home" aria-label="Ayada Maldives, home">Ayada</a>
-    <div class="site-header__actions">
-      <button class="round-btn" type="button" data-search-open aria-haspopup="dialog" aria-controls="search" aria-label="Search">
+    <div class="site-header__left">
+      <a class="hdr-menu" href="#site-index" data-menu-open><span class="hdr-menu__lines" aria-hidden="true"></span><span class="hdr-menu__label">Menu</span></a>
+      <nav class="hdr-nav" aria-label="Quick links">
+        <a href="villas.html" data-nav="villas">Villas</a>
+        <a href="dining.html" data-nav="dining" aria-current="page">Dining</a>
+        <a href="island.html#spa">AySpa</a>
+      </nav>
+    </div>
+    <a class="site-logo" href="index.html" data-nav="home"><span class="visually-hidden">Ayada Maldives, home</span></a>
+    <div class="site-header__right">
+      <nav class="hdr-nav" aria-label="More quick links">
+        <a href="surf.html" data-nav="surf">Surf</a>
+        <a href="island.html#offers">Offers</a>
+      </nav>
+      <button class="hdr-icon" type="button" data-search-open aria-haspopup="dialog" aria-controls="search" aria-label="Search">
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="8.75" cy="8.75" r="5.75"/><path d="M13 13l4.25 4.25"/></svg>
       </button>
-      <a class="pill" href="#site-index" data-menu-open>Menu</a>
+      <a class="pill pill--solid pill--book" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open>Book now</a>
     </div>
   </div>
 </header>
@@ -37,7 +50,7 @@
 <dialog class="menu-sheet" id="menu" aria-label="Menu">
   <div class="menu-sheet__inner" data-lenis-prevent>
     <div class="menu-sheet__top">
-      <a class="wordmark" href="index.html" aria-label="Ayada Maldives, home">Ayada</a>
+      <a class="site-logo" href="index.html"><span class="visually-hidden">Ayada Maldives, home</span></a>
       <button class="round-btn" type="button" data-dialog-close aria-label="Close menu">
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
       </button>
@@ -165,104 +178,117 @@
 </dialog>
 <!-- /shell:header -->
 <main id="main">
-<div class="page-top-space" aria-hidden="true"></div>
-<section class="dining-intro" data-section="dining-intro" id="dining-intro" aria-labelledby="dining-title">
-  <div class="wrap">
-    <div class="dining-intro__head">
-      <h1 class="display dining-intro__title" id="dining-title">Ten places at the table.</h1>
-      <p class="lede dining-intro__line">Turkish coffee at dusk, teppanyaki by the sea, cheese and wine over the lagoon.</p>
+<section class="page-hero dining-hero" data-section="dining-hero" id="overview" aria-labelledby="dining-title">
+  <figure class="media page-hero__media" style="--focal: 50% 50%" data-alt="Magu restaurant's thatched pavilion lit at dusk, buffet counters glowing behind a reflecting pool framed by palm trees">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=2500w 2500w" sizes="100vw" width="2500" height="1664" alt="Magu restaurant's thatched pavilion lit at dusk, buffet counters glowing behind a reflecting pool framed by palm trees" fetchpriority="high" decoding="async">
+</figure>
+  <div class="page-hero__text">
+    <p class="eyebrow">Dining</p>
+    <h1 class="display" id="dining-title">Ten places at the table.</h1>
+    <p class="lede">Turkish coffee at dusk, teppanyaki by the sea, cheese and wine over the lagoon.</p>
+  </div>
+</section>
+
+<section class="dining-intro" data-section="dining-intro" id="restaurants" aria-labelledby="restaurants-title">
+  <div class="wrap dining-intro__head">
+    <p class="eyebrow">Restaurants &amp; bars</p>
+    <h2 class="title" id="restaurants-title">Each with its own influence.</h2>
+    <p class="lede">Eight restaurants and bars, a private table on the beach or on your deck, and dining in your villa at any hour. Vegetarian and vegan dishes in every restaurant.</p>
+    <div class="dining-intro__cta">
+      <a class="pill ext" href="https://www.ayadamaldives.com/book-dining" target="_blank" rel="noopener">Book a table<span class="visually-hidden">, on the official website</span></a>
+      <p class="dining-intro__note">Staying with us? Dial 0 from your villa or ask your butler.</p>
     </div>
   </div>
-  <nav class="dining-index" aria-label="The ten venues">
+  <nav class="dining-index" aria-label="Restaurants and bars">
     <ol class="dining-index__list" role="list">
-      <li style="--i: 0">
+      <li>
         <a class="dining-index__item" href="#magu">
-          <figure class="media circle dining-index__photo" style="--focal: 50% 50%" data-reveal="circle" data-alt="Magu restaurant's thatched pavilion lit at dusk, buffet counters glowing behind a reflecting pool framed by palm trees">
-            <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=500w 500w" sizes="(min-width: 1200px) 112px, (min-width: 760px) 132px, 84px" width="2500" height="1664" alt="Magu restaurant's thatched pavilion lit at dusk, buffet counters glowing behind a reflecting pool framed by palm trees" loading="lazy" decoding="async">
-          </figure>
+          <span class="media circle dining-index__photo" style="--focal: 50% 60%" data-alt="">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/fe2e9cab-050a-4688-9f55-14a3280c7e3d/image00003.jpeg?format=300w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/fe2e9cab-050a-4688-9f55-14a3280c7e3d/image00003.jpeg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/fe2e9cab-050a-4688-9f55-14a3280c7e3d/image00003.jpeg?format=500w 500w" sizes="(min-width: 760px) 120px, 88px" width="2500" height="1568" alt="" loading="lazy" decoding="async">
+</span>
           <span class="dining-index__name">Magu</span>
-          <span class="dining-index__kind">Main restaurant</span>
+          <span class="dining-index__kind">Breakfast and dinner</span>
         </a>
       </li>
-      <li style="--i: 1">
+      <li>
         <a class="dining-index__item" href="#zero-degree">
-          <figure class="media circle dining-index__photo" style="--focal: 55% 60%" data-reveal="circle" data-alt="Zero Degree's poolside deck at dusk with teal-cushioned teak chairs, candlelit tables and a thatched bar beside the infinity pool">
-            <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=500w 500w" sizes="(min-width: 1200px) 112px, (min-width: 760px) 132px, 84px" width="1024" height="681" alt="Zero Degree's poolside deck at dusk with teal-cushioned teak chairs, candlelit tables and a thatched bar beside the infinity pool" loading="lazy" decoding="async">
-          </figure>
+          <span class="media circle dining-index__photo" style="--focal: 55% 60%" data-alt="">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=300w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=500w 500w" sizes="(min-width: 760px) 120px, 88px" width="1024" height="681" alt="" loading="lazy" decoding="async">
+</span>
           <span class="dining-index__name">Zero Degree</span>
-          <span class="dining-index__kind">Poolside restaurant and bar</span>
+          <span class="dining-index__kind">From noon till late</span>
         </a>
       </li>
-      <li style="--i: 2">
+      <li>
         <a class="dining-index__item" href="#ocean-breeze">
-          <figure class="media circle dining-index__photo" style="--focal: 68% 45%" data-reveal="circle" data-alt="A waiter sets a table on Ocean Breeze's over-water deck at golden hour, a white lantern in front and water villas across the lagoon">
-            <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=500w 500w" sizes="(min-width: 1200px) 112px, (min-width: 760px) 132px, 84px" width="2000" height="1500" alt="A waiter sets a table on Ocean Breeze's over-water deck at golden hour, a white lantern in front and water villas across the lagoon" loading="lazy" decoding="async">
-          </figure>
+          <span class="media circle dining-index__photo" style="--focal: 68% 45%" data-alt="">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=300w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=500w 500w" sizes="(min-width: 760px) 120px, 88px" width="2000" height="1500" alt="" loading="lazy" decoding="async">
+</span>
           <span class="dining-index__name">Ocean Breeze</span>
-          <span class="dining-index__kind">Over-water restaurant and bar</span>
+          <span class="dining-index__kind">Lunch and dinner</span>
         </a>
       </li>
-      <li style="--i: 3">
+      <li>
         <a class="dining-index__item" href="#ottoman-lounge">
-          <figure class="media circle dining-index__photo" style="--focal: 55% 55%" data-reveal="circle" data-alt="Ottoman Lounge at night with red Turkish sofas, carved wooden arches, tall metal ewers and a coloured-glass chandelier">
-            <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=500w 500w" sizes="(min-width: 1200px) 112px, (min-width: 760px) 132px, 84px" width="1440" height="958" alt="Ottoman Lounge at night with red Turkish sofas, carved wooden arches, tall metal ewers and a coloured-glass chandelier" loading="lazy" decoding="async">
-          </figure>
+          <span class="media circle dining-index__photo" style="--focal: 55% 55%" data-alt="">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=300w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=500w 500w" sizes="(min-width: 760px) 120px, 88px" width="1440" height="958" alt="" loading="lazy" decoding="async">
+</span>
           <span class="dining-index__name">Ottoman Lounge</span>
-          <span class="dining-index__kind">Turkish café and shisha</span>
+          <span class="dining-index__kind">Evenings</span>
         </a>
       </li>
-      <li style="--i: 4">
+      <li>
         <a class="dining-index__item" href="#ile-de-joie">
-          <figure class="media circle dining-index__photo" style="--focal: 50% 55%" data-reveal="circle" data-alt="Ile de Joie's over-water deck with boat-shaped benches, a cheese and fruit platter, rope canopy and lantern, water villas beyond">
-            <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=500w 500w" sizes="(min-width: 1200px) 112px, (min-width: 760px) 132px, 84px" width="2500" height="3748" alt="Ile de Joie's over-water deck with boat-shaped benches, a cheese and fruit platter, rope canopy and lantern, water villas beyond" loading="lazy" decoding="async">
-          </figure>
+          <span class="media circle dining-index__photo" style="--focal: 50% 55%" data-alt="">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=300w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=500w 500w" sizes="(min-width: 760px) 120px, 88px" width="2500" height="3748" alt="" loading="lazy" decoding="async">
+</span>
           <span class="dining-index__name">Ile de Joie</span>
-          <span class="dining-index__kind">Wine and cheese over the lagoon</span>
+          <span class="dining-index__kind">Evenings</span>
         </a>
       </li>
-      <li style="--i: 5">
+      <li>
         <a class="dining-index__item" href="#sea-salt">
-          <figure class="media circle dining-index__photo" style="--focal: 45% 62%" data-reveal="circle" data-alt="Sea Salt beach barbecue at dusk with grill and seafood stations under copper lamps on the sand, sunset over the ocean">
-            <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=500w 500w" sizes="(min-width: 1200px) 112px, (min-width: 760px) 132px, 84px" width="2500" height="1667" alt="Sea Salt beach barbecue at dusk with grill and seafood stations under copper lamps on the sand, sunset over the ocean" loading="lazy" decoding="async">
-          </figure>
+          <span class="media circle dining-index__photo" style="--focal: 45% 62%" data-alt="">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=300w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=500w 500w" sizes="(min-width: 760px) 120px, 88px" width="2500" height="1667" alt="" loading="lazy" decoding="async">
+</span>
           <span class="dining-index__name">Sea Salt</span>
-          <span class="dining-index__kind">Beach barbecue</span>
+          <span class="dining-index__kind">Tuesday and Friday</span>
         </a>
       </li>
-      <li style="--i: 6">
+      <li>
         <a class="dining-index__item" href="#kai">
-          <figure class="media circle dining-index__photo" style="--focal: 50% 55%" data-reveal="circle" data-alt="Kai restaurant's dark-wood dining room with black lacquer vases and lantern lamps framing a chef at the open kitchen">
-            <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=500w 500w" sizes="(min-width: 1200px) 112px, (min-width: 760px) 132px, 84px" width="2500" height="1664" alt="Kai restaurant's dark-wood dining room with black lacquer vases and lantern lamps framing a chef at the open kitchen" loading="lazy" decoding="async">
-          </figure>
+          <span class="media circle dining-index__photo" style="--focal: 50% 55%" data-alt="">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=300w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=500w 500w" sizes="(min-width: 760px) 120px, 88px" width="2500" height="1664" alt="" loading="lazy" decoding="async">
+</span>
           <span class="dining-index__name">Kai</span>
-          <span class="dining-index__kind">Far-eastern and Asian</span>
+          <span class="dining-index__kind">Dinner</span>
         </a>
       </li>
-      <li style="--i: 7">
+      <li>
         <a class="dining-index__item" href="#mizu">
-          <figure class="media circle dining-index__photo" style="--focal: 50% 50%" data-reveal="circle" data-alt="Mizu teppanyaki chef in a red Ayada hat plating grilled lobster and fried rice at the beachside grill">
-            <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=500w 500w" sizes="(min-width: 1200px) 112px, (min-width: 760px) 132px, 84px" width="1600" height="1068" alt="Mizu teppanyaki chef in a red Ayada hat plating grilled lobster and fried rice at the beachside grill" loading="lazy" decoding="async">
-          </figure>
+          <span class="media circle dining-index__photo" style="--focal: 50% 50%" data-alt="">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=300w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=500w 500w" sizes="(min-width: 760px) 120px, 88px" width="1600" height="1068" alt="" loading="lazy" decoding="async">
+</span>
           <span class="dining-index__name">Mizu</span>
-          <span class="dining-index__kind">Japanese teppanyaki</span>
+          <span class="dining-index__kind">By booking</span>
         </a>
       </li>
-      <li style="--i: 8">
+      <li>
         <a class="dining-index__item" href="#private-dining">
-          <figure class="media circle dining-index__photo" style="--focal: 50% 55%" data-reveal="circle" data-alt="Couple silhouetted at a private dinner table under a wrought-iron canopy on a deck over the sea at sunset">
-            <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1568693753965-YSSTNNHWV1Y2GTEZRX8B/spa-ayada-maldives-private-dining_1017.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1568693753965-YSSTNNHWV1Y2GTEZRX8B/spa-ayada-maldives-private-dining_1017.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1568693753965-YSSTNNHWV1Y2GTEZRX8B/spa-ayada-maldives-private-dining_1017.jpg?format=500w 500w" sizes="(min-width: 1200px) 112px, (min-width: 760px) 132px, 84px" width="725" height="545" alt="Couple silhouetted at a private dinner table under a wrought-iron canopy on a deck over the sea at sunset" loading="lazy" decoding="async">
-          </figure>
+          <span class="media circle dining-index__photo" style="--focal: 50% 55%" data-alt="">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1568693753965-YSSTNNHWV1Y2GTEZRX8B/spa-ayada-maldives-private-dining_1017.jpg?format=300w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1568693753965-YSSTNNHWV1Y2GTEZRX8B/spa-ayada-maldives-private-dining_1017.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1568693753965-YSSTNNHWV1Y2GTEZRX8B/spa-ayada-maldives-private-dining_1017.jpg?format=500w 500w" sizes="(min-width: 760px) 120px, 88px" width="725" height="545" alt="" loading="lazy" decoding="async">
+</span>
           <span class="dining-index__name">Private dining</span>
-          <span class="dining-index__kind">Private dining and celebrations</span>
+          <span class="dining-index__kind">Every evening</span>
         </a>
       </li>
-      <li style="--i: 9">
+      <li>
         <a class="dining-index__item" href="#in-villa-dining">
-          <figure class="media circle dining-index__photo" style="--focal: 50% 50%" data-reveal="circle" data-alt="Grilled Maldivian lobster with rice, lime, salad and butter sauce on a white plate, from the In-Villa Dining menu">
-            <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=500w 500w" sizes="(min-width: 1200px) 112px, (min-width: 760px) 132px, 84px" width="2500" height="2092" alt="Grilled Maldivian lobster with rice, lime, salad and butter sauce on a white plate, from the In-Villa Dining menu" loading="lazy" decoding="async">
-          </figure>
+          <span class="media circle dining-index__photo" style="--focal: 50% 50%" data-alt="">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=300w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=500w 500w" sizes="(min-width: 760px) 120px, 88px" width="2500" height="2092" alt="" loading="lazy" decoding="async">
+</span>
           <span class="dining-index__name">In-Villa Dining</span>
-          <span class="dining-index__kind">In-villa dining</span>
+          <span class="dining-index__kind">24/7</span>
         </a>
       </li>
     </ol>
@@ -270,366 +296,264 @@
 </section>
 
 <section class="dining-venue dining-venue--wide" data-section="dining-magu" id="magu" aria-labelledby="magu-title">
-  <div class="wrap">
-    <figure class="media r-xl dining-venue__photo" style="--focal: 50% 50%" data-reveal="soft" data-alt="Magu restaurant's thatched pavilion lit at dusk, buffet counters glowing behind a reflecting pool framed by palm trees">
-  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065448472-ZQTDZZAEDMB436F4K4B7/Ayada+Maldives+dining+Magu+Restaurant+%282%29.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 1330px, 94vw" width="2500" height="1664" alt="Magu restaurant's thatched pavilion lit at dusk, buffet counters glowing behind a reflecting pool framed by palm trees" loading="lazy" decoding="async">
+  <div class="wrap dining-venue__grid">
+    <figure class="media dining-venue__photo" style="--focal: 44% 60%" data-reveal data-alt="Magu restaurant buffet with chafing dishes and a cook under a high thatched roof hung with garlands">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/fe2e9cab-050a-4688-9f55-14a3280c7e3d/image00003.jpeg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/fe2e9cab-050a-4688-9f55-14a3280c7e3d/image00003.jpeg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/fe2e9cab-050a-4688-9f55-14a3280c7e3d/image00003.jpeg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/fe2e9cab-050a-4688-9f55-14a3280c7e3d/image00003.jpeg?format=1500w 1500w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, calc(100vw - 36px)" width="2500" height="1568" alt="Magu restaurant buffet with chafing dishes and a cook under a high thatched roof hung with garlands" loading="lazy" decoding="async">
 </figure>
-    <div class="dining-venue__grid">
-      <div class="dining-venue__body">
-        <div class="dining-venue__intro">
-          <hgroup class="dining-venue__head">
-            <h2 class="title" id="magu-title">Magu</h2>
-            <p class="eyebrow-row"><span class="rule" aria-hidden="true"></span><span class="label">Main restaurant</span></p>
-          </hgroup>
-          <p class="dining-venue__line">A generous international buffet with a different theme every night.</p>
-        </div>
-        <div class="dining-venue__detail">
-          <dl class="facts dining-facts">
-            <div><dt>Breakfast</dt><dd>7:00 to 10:30</dd></div>
-            <div><dt>Dinner</dt><dd>19:00 to 22:00</dd></div>
-            <div><dt>Dress</dt><dd>Smart casual</dd></div>
-          </dl>
-          <div class="dining-days">
-            <p class="label" id="magu-themes">Every night a different theme</p>
-            <ul class="dining-days__list" role="list" aria-labelledby="magu-themes">
-              <li class="dining-day" data-day="Monday"><span class="dining-day__d">Monday</span> <span class="dining-day__t">International</span></li>
-              <li class="dining-day" data-day="Tuesday"><span class="dining-day__d">Tuesday</span> <span class="dining-day__t">Italian</span></li>
-              <li class="dining-day" data-day="Wednesday"><span class="dining-day__d">Wednesday</span> <span class="dining-day__t">Maldivian</span></li>
-              <li class="dining-day" data-day="Thursday"><span class="dining-day__d">Thursday</span> <span class="dining-day__t">Turkish &amp; Middle Eastern</span></li>
-              <li class="dining-day" data-day="Friday"><span class="dining-day__d">Friday</span> <span class="dining-day__t">Latino</span></li>
-              <li class="dining-day" data-day="Saturday"><span class="dining-day__d">Saturday</span> <span class="dining-day__t">Asian</span></li>
-              <li class="dining-day" data-day="Sunday"><span class="dining-day__d">Sunday</span> <span class="dining-day__t">Roast</span></li>
-            </ul>
-          </div>
-          <div class="dining-venue__actions cluster">
-            <a class="link ext dining-venue__more" href="https://www.ayadamaldives.com/magu" target="_blank" rel="noopener" aria-label="Magu menus and details, on the official website (opens in a new tab)">Menus and details</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="dining-venue dining-venue--split" data-section="dining-zero-degree" id="zero-degree" aria-labelledby="zero-degree-title">
-  <div class="wrap dining-venue__grid">
-    <div class="dining-venue__media">
-      <figure class="media r-lg dining-venue__photo" style="--focal: 55% 60%" data-reveal data-alt="Zero Degree's poolside deck at dusk with teal-cushioned teak chairs, candlelit tables and a thatched bar beside the infinity pool">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=1000w 1000w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 54vw, 92vw" width="1024" height="681" alt="Zero Degree's poolside deck at dusk with teal-cushioned teak chairs, candlelit tables and a thatched bar beside the infinity pool" loading="lazy" decoding="async">
-      </figure>
-    </div>
     <div class="dining-venue__body">
-        <div class="dining-venue__intro">
-          <hgroup class="dining-venue__head">
-            <h2 class="title" id="zero-degree-title">Zero Degree</h2>
-            <p class="eyebrow-row"><span class="rule" aria-hidden="true"></span><span class="label">Poolside restaurant and bar</span></p>
-          </hgroup>
-          <p class="dining-venue__line">Dine barefoot in the water. At night the pool lights up like the sky.</p>
-        </div>
-        <div class="dining-venue__detail">
-          <dl class="facts dining-facts">
-            <div><dt>Open</dt><dd>12:00 till late</dd></div>
-            <div><dt>Lunch</dt><dd>12:00 to 18:00</dd></div>
-            <div><dt>Dress</dt><dd>Resort casual</dd></div>
-          </dl>
-          <div class="dining-venue__actions cluster">
-            <a class="link ext dining-venue__more" href="https://www.ayadamaldives.com/zero-degree" target="_blank" rel="noopener" aria-label="Zero Degree menus and details, on the official website (opens in a new tab)">Menus and details</a>
-          </div>
-        </div>
+      <p class="eyebrow">Main restaurant</p>
+      <h2 class="title dining-venue__name" id="magu-title">Magu</h2>
+      <p class="dining-venue__line">A generous international buffet with a different theme every night.</p>
+      <dl class="dining-venue__facts">
+        <div><dt>Breakfast</dt><dd>7:00 to 10:30</dd></div>
+        <div><dt>Dinner</dt><dd>19:00 to 22:00</dd></div>
+        <div><dt>Dress code</dt><dd>Smart casual</dd></div>
+      </dl>
+      <div class="dining-venue__themes">
+          <table class="dining-themes">
+            <caption class="dining-themes__cap">Every night a different theme</caption>
+            <thead class="visually-hidden"><tr><th scope="col">Night</th><th scope="col">Theme</th></tr></thead>
+            <tbody>
+              <tr data-day="Monday"><th scope="row">Monday</th><td>International</td></tr>
+              <tr data-day="Tuesday"><th scope="row">Tuesday</th><td>Italian</td></tr>
+              <tr data-day="Wednesday"><th scope="row">Wednesday</th><td>Maldivian</td></tr>
+              <tr data-day="Thursday"><th scope="row">Thursday</th><td>Turkish &amp; Middle Eastern</td></tr>
+              <tr data-day="Friday"><th scope="row">Friday</th><td>Latino</td></tr>
+              <tr data-day="Saturday"><th scope="row">Saturday</th><td>Asian</td></tr>
+              <tr data-day="Sunday"><th scope="row">Sunday</th><td>Roast</td></tr>
+            </tbody>
+          </table>
       </div>
-  </div>
-</section>
-
-<section class="dining-venue dining-venue--split dining-venue--flip" data-section="dining-ocean-breeze" id="ocean-breeze" aria-labelledby="ocean-breeze-title">
-  <div class="wrap dining-venue__grid">
-    <div class="dining-venue__media">
-      <figure class="media r-lg dining-venue__photo" style="--focal: 68% 45%" data-reveal data-alt="A waiter sets a table on Ocean Breeze's over-water deck at golden hour, a white lantern in front and water villas across the lagoon">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 54vw, 92vw" width="2000" height="1500" alt="A waiter sets a table on Ocean Breeze's over-water deck at golden hour, a white lantern in front and water villas across the lagoon" loading="lazy" decoding="async">
-      </figure>
+      <p class="dining-venue__more"><a class="link ext" href="https://www.ayadamaldives.com/magu" target="_blank" rel="noopener">Menus and details<span class="visually-hidden">, Magu, on the official website</span></a></p>
     </div>
-    <div class="dining-venue__body">
-        <div class="dining-venue__intro">
-          <hgroup class="dining-venue__head">
-            <h2 class="title" id="ocean-breeze-title">Ocean Breeze</h2>
-            <p class="eyebrow-row"><span class="rule" aria-hidden="true"></span><span class="label">Over-water restaurant and bar</span></p>
-          </hgroup>
-          <p class="dining-venue__line">Modern European over the water, where the sun is tempered by the breeze.</p>
-        </div>
-        <div class="dining-venue__detail">
-          <dl class="facts dining-facts">
-            <div><dt>Lunch</dt><dd>12:00 to 15:00</dd></div>
-            <div><dt>Dinner</dt><dd>19:00 to 22:00</dd></div>
-            <div><dt>Dress</dt><dd>Smart casual</dd></div>
-          </dl>
-          <div class="dining-venue__actions cluster">
-            <a class="link ext dining-venue__more" href="https://www.ayadamaldives.com/ocean-breeze" target="_blank" rel="noopener" aria-label="Ocean Breeze menus and details, on the official website (opens in a new tab)">Menus and details</a>
-          </div>
-        </div>
-      </div>
   </div>
 </section>
 
-<section class="dining-venue dining-venue--circle" data-section="dining-ottoman-lounge" id="ottoman-lounge" aria-labelledby="ottoman-lounge-title">
+<section class="dining-venue dining-venue--flip" data-section="dining-zero-degree" id="zero-degree" aria-labelledby="zero-degree-title">
   <div class="wrap dining-venue__grid">
-    <div class="dining-venue__media dining-venue__media--rim">
-      <svg class="dining-rim" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="dining-rim__line" cx="50" cy="50" r="49.4" pathLength="100"/><circle class="dining-rim__beads" cx="50" cy="50" r="47.2" pathLength="240"/></svg>
-      <figure class="media circle dining-venue__photo" style="--focal: 55% 55%" data-reveal="circle" data-alt="Ottoman Lounge at night with red Turkish sofas, carved wooden arches, tall metal ewers and a coloured-glass chandelier">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=1000w 1000w" sizes="(min-width: 1440px) 500px, (min-width: 900px) 35vw, 78vw" width="1440" height="958" alt="Ottoman Lounge at night with red Turkish sofas, carved wooden arches, tall metal ewers and a coloured-glass chandelier" loading="lazy" decoding="async">
-      </figure>
-    </div>
-    <div class="dining-venue__body">
-        <div class="dining-venue__intro">
-          <hgroup class="dining-venue__head">
-            <h2 class="title" id="ottoman-lounge-title">Ottoman Lounge</h2>
-            <p class="eyebrow-row"><span class="rule" aria-hidden="true"></span><span class="label">Turkish café and shisha</span></p>
-          </hgroup>
-          <p class="dining-venue__line">Turkish coffee and teas in filigree silver, and narghile in the evening.</p>
-        </div>
-        <div class="dining-venue__detail">
-          <dl class="facts dining-facts">
-            <div><dt>Open</dt><dd>18:00 to 22:00</dd></div>
-            <div><dt>Dress</dt><dd>Smart casual</dd></div>
-          </dl>
-          <div class="dining-venue__actions cluster">
-            <a class="link ext dining-venue__more" href="https://www.ayadamaldives.com/ottoman-lounge" target="_blank" rel="noopener" aria-label="Ottoman Lounge menus and details, on the official website (opens in a new tab)">Menus and details</a>
-          </div>
-        </div>
-      </div>
-  </div>
-</section>
-
-<section class="dining-venue dining-venue--portrait dining-venue--flip" data-section="dining-ile-de-joie" id="ile-de-joie" aria-labelledby="ile-de-joie-title">
-  <div class="wrap dining-venue__grid">
-    <div class="dining-venue__media">
-      <figure class="media r-lg dining-venue__photo" style="--focal: 50% 55%" data-reveal data-alt="Ile de Joie's over-water deck with boat-shaped benches, a cheese and fruit platter, rope canopy and lantern, water villas beyond">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 520px, (min-width: 900px) 36vw, 92vw" width="2500" height="3748" alt="Ile de Joie's over-water deck with boat-shaped benches, a cheese and fruit platter, rope canopy and lantern, water villas beyond" loading="lazy" decoding="async">
-      </figure>
-    </div>
-    <div class="dining-venue__body">
-        <div class="dining-venue__intro">
-          <hgroup class="dining-venue__head">
-            <h2 class="title" id="ile-de-joie-title">Ile de Joie</h2>
-            <p class="eyebrow-row"><span class="rule" aria-hidden="true"></span><span class="label">Wine and cheese over the lagoon</span></p>
-          </hgroup>
-          <p class="dining-venue__line">The island’s wine cellar, hand-selected cheeses and a well-stocked humidor.</p>
-        </div>
-        <div class="dining-venue__detail">
-          <dl class="facts dining-facts">
-            <div><dt>Open</dt><dd>18:00 to 23:00</dd></div>
-            <div><dt>Dress</dt><dd>Smart casual</dd></div>
-          </dl>
-          <div class="dining-venue__actions cluster">
-            <a class="link ext dining-venue__more" href="https://www.ayadamaldives.com/ile-de-joie" target="_blank" rel="noopener" aria-label="Ile de Joie menus and details, on the official website (opens in a new tab)">Menus and details</a>
-          </div>
-        </div>
-      </div>
-  </div>
-</section>
-
-<section class="dining-venue dining-venue--wide" data-section="dining-sea-salt" id="sea-salt" aria-labelledby="sea-salt-title">
-  <div class="wrap">
-    <figure class="media r-xl dining-venue__photo" style="--focal: 45% 62%" data-reveal="soft" data-alt="Sea Salt beach barbecue at dusk with grill and seafood stations under copper lamps on the sand, sunset over the ocean">
-  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=2500w 2500w" sizes="(min-width: 1440px) 1330px, 94vw" width="2500" height="1667" alt="Sea Salt beach barbecue at dusk with grill and seafood stations under copper lamps on the sand, sunset over the ocean" loading="lazy" decoding="async">
+    <figure class="media dining-venue__photo" style="--focal: 55% 60%" data-reveal data-alt="Zero Degree's poolside deck at dusk with teal-cushioned teak chairs, candlelit tables and a thatched bar beside the infinity pool">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534307666329-RV2GPB0S5RK6UM026HDX/zd1.jpg?format=1500w 1024w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, calc(100vw - 36px)" width="1024" height="681" alt="Zero Degree's poolside deck at dusk with teal-cushioned teak chairs, candlelit tables and a thatched bar beside the infinity pool" loading="lazy" decoding="async">
 </figure>
-    <div class="dining-venue__grid">
-      <div class="dining-venue__body">
-        <div class="dining-venue__intro">
-          <hgroup class="dining-venue__head">
-            <h2 class="title" id="sea-salt-title">Sea Salt</h2>
-            <p class="eyebrow-row"><span class="rule" aria-hidden="true"></span><span class="label">Beach barbecue</span></p>
-          </hgroup>
-          <p class="dining-venue__line">Grilled meat and seafood on the sand, under a carpet of stars.</p>
-        </div>
-        <div class="dining-venue__detail">
-          <dl class="facts dining-facts">
-            <div><dt>Days</dt><dd>Tuesdays and Fridays</dd></div>
-            <div><dt>Hours</dt><dd>19:00 to 21:00</dd></div>
-            <div><dt>Dress</dt><dd>Smart casual</dd></div>
-          </dl>
-          <div class="dining-venue__actions cluster">
-            <a class="link ext dining-venue__more" href="https://www.ayadamaldives.com/sea-salt" target="_blank" rel="noopener" aria-label="Sea Salt menus and details, on the official website (opens in a new tab)">Menus and details</a>
-          </div>
-        </div>
-      </div>
+    <div class="dining-venue__body">
+      <p class="eyebrow">Poolside restaurant and bar</p>
+      <h2 class="title dining-venue__name" id="zero-degree-title">Zero Degree</h2>
+      <p class="dining-venue__line">Dine barefoot in the water. At night the pool lights up like the sky.</p>
+      <dl class="dining-venue__facts">
+        <div><dt>Open</dt><dd>12:00 till late</dd></div>
+        <div><dt>Lunch</dt><dd>12:00 to 18:00</dd></div>
+        <div><dt>Dress code</dt><dd>Resort casual</dd></div>
+      </dl>
+      <p class="dining-venue__more"><a class="link ext" href="https://www.ayadamaldives.com/zero-degree" target="_blank" rel="noopener">Menus and details<span class="visually-hidden">, Zero Degree, on the official website</span></a></p>
     </div>
   </div>
 </section>
 
-<div class="dining-pair dining-pair--circles">
-  <div class="wrap dining-pair__grid">
-    <section class="dining-venue dining-venue--pair" data-section="dining-kai" id="kai" aria-labelledby="kai-title">
-      <div class="dining-venue__media">
-        <figure class="media circle dining-venue__photo" style="--focal: 50% 55%" data-reveal="circle" data-alt="Kai restaurant's dark-wood dining room with black lacquer vases and lantern lamps framing a chef at the open kitchen">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 420px, (min-width: 900px) 30vw, 78vw" width="2500" height="1664" alt="Kai restaurant's dark-wood dining room with black lacquer vases and lantern lamps framing a chef at the open kitchen" loading="lazy" decoding="async">
-        </figure>
-      </div>
-      <div class="dining-venue__body">
-          <div class="dining-venue__intro">
-            <hgroup class="dining-venue__head">
-              <h2 class="title" id="kai-title">Kai</h2>
-              <p class="eyebrow-row"><span class="rule" aria-hidden="true"></span><span class="label">Far-eastern and Asian</span></p>
-            </hgroup>
-            <p class="dining-venue__line">Sushi, sashimi and the kitchens of China, Japan, Indonesia, Thailand and Vietnam.</p>
-          </div>
-          <div class="dining-venue__detail">
-            <dl class="facts dining-facts">
-              <div><dt>Dinner</dt><dd>19:00 to 22:00</dd></div>
-              <div><dt>Dress</dt><dd>Smart casual</dd></div>
-            </dl>
-            <div class="dining-venue__actions cluster">
-              <a class="link ext dining-venue__more" href="https://www.ayadamaldives.com/kai" target="_blank" rel="noopener" aria-label="Kai menus and details, on the official website (opens in a new tab)">Menus and details</a>
-            </div>
-          </div>
-        </div>
-    </section>
-    <section class="dining-venue dining-venue--pair" data-section="dining-mizu" id="mizu" aria-labelledby="mizu-title">
-      <div class="dining-venue__media">
-        <figure class="media circle dining-venue__photo" style="--focal: 50% 50%" data-reveal="circle" data-alt="Mizu teppanyaki chef in a red Ayada hat plating grilled lobster and fried rice at the beachside grill">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 420px, (min-width: 900px) 30vw, 78vw" width="1600" height="1068" alt="Mizu teppanyaki chef in a red Ayada hat plating grilled lobster and fried rice at the beachside grill" loading="lazy" decoding="async">
-        </figure>
-      </div>
-      <div class="dining-venue__body">
-          <div class="dining-venue__intro">
-            <hgroup class="dining-venue__head">
-              <h2 class="title" id="mizu-title">Mizu</h2>
-              <p class="eyebrow-row"><span class="rule" aria-hidden="true"></span><span class="label">Japanese teppanyaki</span></p>
-            </hgroup>
-            <p class="dining-venue__line">Fish, meat and vegetables cooked on the iron plate in front of you.</p>
-          </div>
-          <div class="dining-venue__detail">
-            <dl class="facts dining-facts">
-              <div><dt>Reservations</dt><dd>Booking required</dd></div>
-              <div><dt>Dress</dt><dd>Smart casual</dd></div>
-            </dl>
-            <div class="dining-venue__actions cluster">
-              <a class="link ext dining-venue__more" href="https://www.ayadamaldives.com/mizu" target="_blank" rel="noopener" aria-label="Mizu menus and details, on the official website (opens in a new tab)">Menus and details</a>
-            </div>
-          </div>
-        </div>
-    </section>
+<section class="dining-venue" data-section="dining-ocean-breeze" id="ocean-breeze" aria-labelledby="ocean-breeze-title">
+  <div class="wrap dining-venue__grid">
+    <figure class="media dining-venue__photo" style="--focal: 68% 45%" data-reveal data-alt="A waiter sets a table on Ocean Breeze's over-water deck at golden hour, a white lantern in front and water villas across the lagoon">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1745437848738-XXYA0WMKWGUA8AJ700Z8/Ocean+Breeze.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, calc(100vw - 36px)" width="2000" height="1500" alt="A waiter sets a table on Ocean Breeze's over-water deck at golden hour, a white lantern in front and water villas across the lagoon" loading="lazy" decoding="async">
+</figure>
+    <div class="dining-venue__body">
+      <p class="eyebrow">Over-water restaurant and bar</p>
+      <h2 class="title dining-venue__name" id="ocean-breeze-title">Ocean Breeze</h2>
+      <p class="dining-venue__line">Modern European over the water, where the sun is tempered by the breeze.</p>
+      <dl class="dining-venue__facts">
+        <div><dt>Lunch</dt><dd>12:00 to 15:00</dd></div>
+        <div><dt>Dinner</dt><dd>19:00 to 22:00</dd></div>
+        <div><dt>Dress code</dt><dd>Smart casual</dd></div>
+      </dl>
+      <p class="dining-venue__more"><a class="link ext" href="https://www.ayadamaldives.com/ocean-breeze" target="_blank" rel="noopener">Menus and details<span class="visually-hidden">, Ocean Breeze, on the official website</span></a></p>
+    </div>
   </div>
-</div>
+</section>
 
-<div class="dining-pair dining-pair--card section-card surface-limestone">
-  <div class="wrap dining-pair__grid">
-    <section class="dining-venue dining-venue--pair" data-section="dining-private-dining" id="private-dining" aria-labelledby="private-dining-title">
-      <div class="dining-venue__media">
-        <figure class="media r-lg dining-venue__photo" style="--focal: 50% 55%" data-reveal data-alt="Couple silhouetted at a private dinner table under a wrought-iron canopy on a deck over the sea at sunset">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1568693753965-YSSTNNHWV1Y2GTEZRX8B/spa-ayada-maldives-private-dining_1017.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1568693753965-YSSTNNHWV1Y2GTEZRX8B/spa-ayada-maldives-private-dining_1017.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1568693753965-YSSTNNHWV1Y2GTEZRX8B/spa-ayada-maldives-private-dining_1017.jpg?format=750w 750w" sizes="(min-width: 1440px) 600px, (min-width: 900px) 42vw, 92vw" width="725" height="545" alt="Couple silhouetted at a private dinner table under a wrought-iron canopy on a deck over the sea at sunset" loading="lazy" decoding="async">
-        </figure>
-      </div>
-      <div class="dining-venue__body">
-          <div class="dining-venue__intro">
-            <hgroup class="dining-venue__head">
-              <h2 class="title" id="private-dining-title">Private dining</h2>
-              <p class="eyebrow-row"><span class="rule" aria-hidden="true"></span><span class="label">Private dining and celebrations</span></p>
-            </hgroup>
-            <p class="dining-venue__line">A private chef and waiter, on the beach, on the pagoda or on your own deck.</p>
-          </div>
-          <div class="dining-venue__detail">
-            <dl class="facts dining-facts">
-              <div><dt>Hours</dt><dd>From 19:00 every day</dd></div>
-              <div><dt>Reservations</dt><dd>Booking required</dd></div>
-            </dl>
-            <div class="dining-venue__actions cluster">
-              <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="extras" data-extra="private-dining">Add private dining <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-              <a class="link ext dining-venue__more" href="https://www.ayadamaldives.com/private-dining" target="_blank" rel="noopener" aria-label="Private dining menus and details, on the official website (opens in a new tab)">Menus and details</a>
-            </div>
-          </div>
-        </div>
-    </section>
-    <section class="dining-venue dining-venue--pair" data-section="dining-in-villa-dining" id="in-villa-dining" aria-labelledby="in-villa-dining-title">
-      <div class="dining-venue__media">
-        <figure class="media r-lg dining-venue__photo" style="--focal: 50% 50%" data-reveal data-alt="Grilled Maldivian lobster with rice, lime, salad and butter sauce on a white plate, from the In-Villa Dining menu">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 600px, (min-width: 900px) 42vw, 92vw" width="2500" height="2092" alt="Grilled Maldivian lobster with rice, lime, salad and butter sauce on a white plate, from the In-Villa Dining menu" loading="lazy" decoding="async">
-        </figure>
-      </div>
-      <div class="dining-venue__body">
-          <div class="dining-venue__intro">
-            <hgroup class="dining-venue__head">
-              <h2 class="title" id="in-villa-dining-title">In-Villa Dining</h2>
-              <p class="eyebrow-row"><span class="rule" aria-hidden="true"></span><span class="label">In-villa dining</span></p>
-            </hgroup>
-            <p class="dining-venue__line">Order through the Ayada app, or dial 0 from your villa.</p>
-          </div>
-          <div class="dining-venue__detail">
-            <dl class="facts dining-facts">
-              <div><dt>Hours</dt><dd>Day and night, 24/7</dd></div>
-            </dl>
-            <div class="dining-venue__actions cluster">
-              <a class="link ext dining-venue__more" href="https://www.ayadamaldives.com/ivd" target="_blank" rel="noopener" aria-label="In-Villa Dining menus and details, on the official website (opens in a new tab)">Menus and details</a>
-            </div>
-          </div>
-        </div>
-    </section>
+<section class="dining-venue dining-venue--flip" data-section="dining-ottoman-lounge" id="ottoman-lounge" aria-labelledby="ottoman-lounge-title">
+  <div class="wrap dining-venue__grid">
+    <figure class="media dining-venue__photo" style="--focal: 55% 55%" data-reveal data-alt="Ottoman Lounge at night with red Turkish sofas, carved wooden arches, tall metal ewers and a coloured-glass chandelier">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534309268936-2NUU810UPP8V4HNZ5X51/ottoman1.jpg?format=1500w 1440w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, calc(100vw - 36px)" width="1440" height="958" alt="Ottoman Lounge at night with red Turkish sofas, carved wooden arches, tall metal ewers and a coloured-glass chandelier" loading="lazy" decoding="async">
+</figure>
+    <div class="dining-venue__body">
+      <p class="eyebrow">Turkish café and shisha</p>
+      <h2 class="title dining-venue__name" id="ottoman-lounge-title">Ottoman Lounge</h2>
+      <p class="dining-venue__line">Turkish coffee and teas in filigree silver, and narghile in the evening.</p>
+      <dl class="dining-venue__facts">
+        <div><dt>Open</dt><dd>18:00 to 22:00</dd></div>
+        <div><dt>Dress code</dt><dd>Smart casual</dd></div>
+      </dl>
+      <p class="dining-venue__more"><a class="link ext" href="https://www.ayadamaldives.com/ottoman-lounge" target="_blank" rel="noopener">Menus and details<span class="visually-hidden">, Ottoman Lounge, on the official website</span></a></p>
+    </div>
   </div>
-</div>
+</section>
+
+<section class="dining-venue dining-venue--portrait" data-section="dining-ile-de-joie" id="ile-de-joie" aria-labelledby="ile-de-joie-title">
+  <div class="wrap dining-venue__grid">
+    <figure class="media dining-venue__photo" style="--focal: 50% 55%" data-reveal data-alt="Ile de Joie's over-water deck with boat-shaped benches, a cheese and fruit platter, rope canopy and lantern, water villas beyond">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/6a6ccd2b-4d56-41a2-9ec7-bec950dd62cc/R5NI0309.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 540px, (min-width: 900px) 40vw, calc(100vw - 36px)" width="2500" height="3748" alt="Ile de Joie's over-water deck with boat-shaped benches, a cheese and fruit platter, rope canopy and lantern, water villas beyond" loading="lazy" decoding="async">
+</figure>
+    <div class="dining-venue__body">
+      <p class="eyebrow">Wine and cheese over the lagoon</p>
+      <h2 class="title dining-venue__name" id="ile-de-joie-title">Ile de Joie</h2>
+      <p class="dining-venue__line">The island’s wine cellar, hand-selected cheeses and a well-stocked humidor.</p>
+      <dl class="dining-venue__facts">
+        <div><dt>Open</dt><dd>18:00 to 23:00</dd></div>
+        <div><dt>Dress code</dt><dd>Smart casual</dd></div>
+      </dl>
+      <p class="dining-venue__more"><a class="link ext" href="https://www.ayadamaldives.com/ile-de-joie" target="_blank" rel="noopener">Menus and details<span class="visually-hidden">, Ile de Joie, on the official website</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="dining-venue dining-venue--flip" data-section="dining-sea-salt" id="sea-salt" aria-labelledby="sea-salt-title">
+  <div class="wrap dining-venue__grid">
+    <figure class="media dining-venue__photo" style="--focal: 45% 62%" data-reveal data-alt="Sea Salt beach barbecue at dusk with grill and seafood stations under copper lamps on the sand, sunset over the ocean">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/b617658c-af14-425b-8702-0c63d7dedfdc/Sea+salt+Dinner.JPG?format=1500w 1500w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, calc(100vw - 36px)" width="2500" height="1667" alt="Sea Salt beach barbecue at dusk with grill and seafood stations under copper lamps on the sand, sunset over the ocean" loading="lazy" decoding="async">
+</figure>
+    <div class="dining-venue__body">
+      <p class="eyebrow">Beach barbecue</p>
+      <h2 class="title dining-venue__name" id="sea-salt-title">Sea Salt</h2>
+      <p class="dining-venue__line">Grilled meat and seafood on the sand, under a carpet of stars.</p>
+      <dl class="dining-venue__facts">
+        <div><dt>Days</dt><dd>Tuesdays and Fridays</dd></div>
+        <div><dt>Dinner</dt><dd>19:00 to 21:00</dd></div>
+        <div><dt>Dress code</dt><dd>Smart casual</dd></div>
+      </dl>
+      <p class="dining-venue__more"><a class="link ext" href="https://www.ayadamaldives.com/sea-salt" target="_blank" rel="noopener">Menus and details<span class="visually-hidden">, Sea Salt, on the official website</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="dining-venue" data-section="dining-kai" id="kai" aria-labelledby="kai-title">
+  <div class="wrap dining-venue__grid">
+    <figure class="media dining-venue__photo" style="--focal: 50% 55%" data-reveal data-alt="Kai restaurant's dark-wood dining room with black lacquer vases and lantern lamps framing a chef at the open kitchen">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532065606851-MWZ1C9IDU28MFPFK7PGQ/Ayada+Maldives+dining+Kai+restaurant+%283%29.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, calc(100vw - 36px)" width="2500" height="1664" alt="Kai restaurant's dark-wood dining room with black lacquer vases and lantern lamps framing a chef at the open kitchen" loading="lazy" decoding="async">
+</figure>
+    <div class="dining-venue__body">
+      <p class="eyebrow">Far-eastern and Asian</p>
+      <h2 class="title dining-venue__name" id="kai-title">Kai</h2>
+      <p class="dining-venue__line">Sushi, sashimi and the kitchens of China, Japan, Indonesia, Thailand and Vietnam.</p>
+      <dl class="dining-venue__facts">
+        <div><dt>Dinner</dt><dd>19:00 to 22:00</dd></div>
+        <div><dt>Dress code</dt><dd>Smart casual</dd></div>
+      </dl>
+      <p class="dining-venue__more"><a class="link ext" href="https://www.ayadamaldives.com/kai" target="_blank" rel="noopener">Menus and details<span class="visually-hidden">, Kai, on the official website</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="dining-venue dining-venue--flip" data-section="dining-mizu" id="mizu" aria-labelledby="mizu-title">
+  <div class="wrap dining-venue__grid">
+    <figure class="media dining-venue__photo" style="--focal: 50% 50%" data-reveal data-alt="Mizu teppanyaki chef in a red Ayada hat plating grilled lobster and fried rice at the beachside grill">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1538564269397-OPQ7GEPNQGH9SKZEQZMN/Mizu+Restaurant+2.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, calc(100vw - 36px)" width="1600" height="1068" alt="Mizu teppanyaki chef in a red Ayada hat plating grilled lobster and fried rice at the beachside grill" loading="lazy" decoding="async">
+</figure>
+    <div class="dining-venue__body">
+      <p class="eyebrow">Japanese teppanyaki</p>
+      <h2 class="title dining-venue__name" id="mizu-title">Mizu</h2>
+      <p class="dining-venue__line">Fish, meat and vegetables cooked on the iron plate in front of you.</p>
+      <dl class="dining-venue__facts">
+        <div><dt>Booking</dt><dd>Required</dd></div>
+        <div><dt>Dress code</dt><dd>Smart casual</dd></div>
+      </dl>
+      <p class="dining-venue__more"><a class="link ext" href="https://www.ayadamaldives.com/mizu" target="_blank" rel="noopener">Menus and details<span class="visually-hidden">, Mizu, on the official website</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="dining-venue" data-section="dining-private-dining" id="private-dining" aria-labelledby="private-dining-title">
+  <div class="wrap dining-venue__grid">
+    <figure class="media dining-venue__photo" style="--focal: 50% 55%" data-reveal data-alt="Couple silhouetted at a private dinner table under a wrought-iron canopy on a deck over the sea at sunset">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1568693753965-YSSTNNHWV1Y2GTEZRX8B/spa-ayada-maldives-private-dining_1017.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1568693753965-YSSTNNHWV1Y2GTEZRX8B/spa-ayada-maldives-private-dining_1017.jpg?format=750w 725w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, calc(100vw - 36px)" width="725" height="545" alt="Couple silhouetted at a private dinner table under a wrought-iron canopy on a deck over the sea at sunset" loading="lazy" decoding="async">
+</figure>
+    <div class="dining-venue__body">
+      <p class="eyebrow">Private dining and celebrations</p>
+      <h2 class="title dining-venue__name" id="private-dining-title">Private dining</h2>
+      <p class="dining-venue__line">A private chef and waiter, on the beach, on the pagoda or on your own deck.</p>
+      <dl class="dining-venue__facts">
+        <div><dt>From</dt><dd>19:00, every day</dd></div>
+        <div><dt>Booking</dt><dd>Required</dd></div>
+      </dl>
+      <p class="dining-venue__more"><a class="link ext" href="https://www.ayadamaldives.com/private-dining" target="_blank" rel="noopener">Settings and details<span class="visually-hidden">, Private dining, on the official website</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="dining-venue dining-venue--flip" data-section="dining-in-villa-dining" id="in-villa-dining" aria-labelledby="in-villa-dining-title">
+  <div class="wrap dining-venue__grid">
+    <figure class="media dining-venue__photo" style="--focal: 50% 55%" data-reveal data-alt="Grilled Maldivian lobster with rice, lime, salad and butter sauce on a white plate, from the In-Villa Dining menu">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1627721582653-EDNVJS44FTJ97D1HDMCQ/Maldivian+lobster+simply+grilled.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, calc(100vw - 36px)" width="2500" height="2092" alt="Grilled Maldivian lobster with rice, lime, salad and butter sauce on a white plate, from the In-Villa Dining menu" loading="lazy" decoding="async">
+</figure>
+    <div class="dining-venue__body">
+      <p class="eyebrow">In-villa dining</p>
+      <h2 class="title dining-venue__name" id="in-villa-dining-title">In-Villa Dining</h2>
+      <p class="dining-venue__line">Order through the Ayada app, or dial 0 from your villa.</p>
+      <dl class="dining-venue__facts">
+        <div><dt>Hours</dt><dd>Day and night, 24/7</dd></div>
+        <div><dt>To order</dt><dd>Ayada app, or dial 0</dd></div>
+      </dl>
+      <p class="dining-venue__more"><a class="link ext" href="https://www.ayadamaldives.com/ivd" target="_blank" rel="noopener">Menus and ordering<span class="visually-hidden">, In-Villa Dining, on the official website</span></a></p>
+    </div>
+  </div>
+</section>
 
 <section class="dining-plans section-card surface-deep" data-section="dining-all-inclusive" id="all-inclusive" aria-labelledby="all-inclusive-title">
   <div class="wrap">
     <header class="dining-plans__head">
-      <hgroup class="dining-venue__head">
-        <h2 class="title" id="all-inclusive-title">Choose your plan.</h2>
-        <p class="eyebrow-row"><span class="rule" aria-hidden="true"></span><span class="label label--brass">All-Inclusive</span></p>
-      </hgroup>
+      <p class="eyebrow">All-Inclusive</p>
+      <h2 class="title" id="all-inclusive-title">Choose your plan.</h2>
       <p class="lede">Both plans add dining, bar and lounge experiences to your stay.</p>
     </header>
     <div class="dining-plans__grid">
       <article class="dining-plan" aria-labelledby="plan-crystal-title">
-        <figure class="media r-md dining-plan__photo" style="--focal: 40% 60%" data-reveal="soft" data-alt="Ocean Breeze's over-water deck by day with a thatched pavilion, white wrought-iron chairs and a turquoise lagoon">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534310181000-02R3TR8ENEP4X0DTY16F/ob2.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534310181000-02R3TR8ENEP4X0DTY16F/ob2.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534310181000-02R3TR8ENEP4X0DTY16F/ob2.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534310181000-02R3TR8ENEP4X0DTY16F/ob2.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534310181000-02R3TR8ENEP4X0DTY16F/ob2.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534310181000-02R3TR8ENEP4X0DTY16F/ob2.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 600px, (min-width: 900px) 42vw, 88vw" width="2500" height="1664" alt="Ocean Breeze's over-water deck by day with a thatched pavilion, white wrought-iron chairs and a turquoise lagoon" loading="lazy" decoding="async">
-        </figure>
-        <div class="dining-plan__head">
-          <h3 class="title dining-plan__name" id="plan-crystal-title">Crystal<span class="visually-hidden"> All-Inclusive</span></h3>
-          
-        </div>
-        <ul class="dining-plan__lines" role="list">
-          <li>Breakfast and dinner at Magu, lunch at Ocean Breeze or Zero Degree</li>
-          <li>Ayada signature drinks in every outlet until midnight</li>
-          <li>Snorkelling gear, kayaks, bicycles and daily entertainment</li>
-        </ul>
-        <div class="dining-plan__more">
-          <p class="label">Also included</p>
-          <ul role="list">
+        <figure class="media dining-plan__photo" style="--ratio: 16 / 10; --focal: 40% 60%" data-reveal="soft" data-alt="Ocean Breeze's over-water deck by day with a thatched pavilion, white wrought-iron chairs and a turquoise lagoon">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534310181000-02R3TR8ENEP4X0DTY16F/ob2.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534310181000-02R3TR8ENEP4X0DTY16F/ob2.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534310181000-02R3TR8ENEP4X0DTY16F/ob2.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534310181000-02R3TR8ENEP4X0DTY16F/ob2.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 640px, (min-width: 900px) 44vw, calc(100vw - 72px)" width="2500" height="1664" alt="Ocean Breeze's over-water deck by day with a thatched pavilion, white wrought-iron chairs and a turquoise lagoon" loading="lazy" decoding="async">
+</figure>
+        <div class="dining-plan__body">
+          <div class="dining-plan__top">
+            <h3 class="dining-plan__name" id="plan-crystal-title">Crystal<span class="visually-hidden"> All-Inclusive</span></h3>
+            
+          </div>
+          <p class="dining-plan__label">Included</p>
+          <ul class="dining-plan__list" role="list">
+            <li>Breakfast and dinner at Magu, lunch at Ocean Breeze or Zero Degree</li>
+            <li>Ayada signature drinks in every outlet until midnight</li>
+            <li>Snorkelling gear, kayaks, bicycles and daily entertainment</li>
             <li>Up to USD 50 off per adult for dinner at any other restaurant</li>
             <li>Meet and assist at the airport, domestic lounge on arrival</li>
             <li>Wifi in the villa and around the private pool</li>
             <li>Zuzuu Kids Club for the children</li>
           </ul>
-        </div>
-        <div class="dining-plan__actions">
-          <a class="pill pill--light" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="plan" data-plan="crystal">Add Crystal <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-          <a class="link ext" href="https://www.ayadamaldives.com/s/Crystal-All-Inclusive-crba.pdf" target="_blank" rel="noopener" aria-label="Crystal All-Inclusive plan sheet, PDF (opens in a new tab)">Plan sheet, PDF</a>
+          <div class="dining-plan__actions">
+            <a class="pill pill--light" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="plan" data-plan="crystal">Add Crystal <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+            <a class="link ext" href="https://www.ayadamaldives.com/s/Crystal-All-Inclusive-crba.pdf" target="_blank" rel="noopener">Plan sheet, PDF<span class="visually-hidden">, Crystal All-Inclusive</span></a>
+          </div>
         </div>
       </article>
       <article class="dining-plan" aria-labelledby="plan-diamond-title">
-        <figure class="media r-md dining-plan__photo" style="--focal: 45% 62%" data-reveal="soft" data-alt="Table by the lagoon with grilled lobster, an Ayada water bottle, cocktails and a burger as a server brings a fruit platter">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/f3692870-1cd9-4a69-81df-3dfec9e03dd7/image00002.jpeg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/f3692870-1cd9-4a69-81df-3dfec9e03dd7/image00002.jpeg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/f3692870-1cd9-4a69-81df-3dfec9e03dd7/image00002.jpeg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/f3692870-1cd9-4a69-81df-3dfec9e03dd7/image00002.jpeg?format=1000w 1000w" sizes="(min-width: 1440px) 600px, (min-width: 900px) 42vw, 88vw" width="1242" height="829" alt="Table by the lagoon with grilled lobster, an Ayada water bottle, cocktails and a burger as a server brings a fruit platter" loading="lazy" decoding="async">
-        </figure>
-        <div class="dining-plan__head">
-          <h3 class="title dining-plan__name" id="plan-diamond-title">Diamond<span class="visually-hidden"> All-Inclusive</span></h3>
-          <p class="dining-plan__tag">Minimum seven nights</p>
-        </div>
-        <ul class="dining-plan__lines" role="list">
-          <li>Lunch and dinner at Ocean Breeze, dinner at Kai, Mizu once</li>
-          <li>A 60-minute AySpa massage and two excursions each</li>
-          <li>Afternoon tea, cheese and wine at Ile de Joie, evening shisha</li>
-        </ul>
-        <div class="dining-plan__more">
-          <p class="label">Also included</p>
-          <ul role="list">
+        <figure class="media dining-plan__photo" style="--ratio: 16 / 10; --focal: 45% 62%" data-reveal="soft" data-alt="Table by the lagoon with grilled lobster, an Ayada water bottle, cocktails and a burger as a server brings a fruit platter">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/f3692870-1cd9-4a69-81df-3dfec9e03dd7/image00002.jpeg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/f3692870-1cd9-4a69-81df-3dfec9e03dd7/image00002.jpeg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/f3692870-1cd9-4a69-81df-3dfec9e03dd7/image00002.jpeg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/f3692870-1cd9-4a69-81df-3dfec9e03dd7/image00002.jpeg?format=1500w 1242w" sizes="(min-width: 1440px) 640px, (min-width: 900px) 44vw, calc(100vw - 72px)" width="1242" height="829" alt="Table by the lagoon with grilled lobster, an Ayada water bottle, cocktails and a burger as a server brings a fruit platter" loading="lazy" decoding="async">
+</figure>
+        <div class="dining-plan__body">
+          <div class="dining-plan__top">
+            <h3 class="dining-plan__name" id="plan-diamond-title">Diamond<span class="visually-hidden"> All-Inclusive</span></h3>
+            <p class="dining-plan__tag">Minimum seven nights</p>
+          </div>
+          <p class="dining-plan__label">Included</p>
+          <ul class="dining-plan__list" role="list">
+            <li>Lunch and dinner at Ocean Breeze, dinner at Kai, Mizu once</li>
+            <li>A 60-minute AySpa massage and two excursions each</li>
+            <li>Afternoon tea, cheese and wine at Ile de Joie, evening shisha</li>
             <li>Early check-in and late check-out, subject to availability</li>
             <li>Diamond minibar and laundry</li>
             <li>Sea Salt barbecue with a USD 50 food credit per adult</li>
             <li>Zuzuu Kids Club for the children</li>
           </ul>
-        </div>
-        <div class="dining-plan__actions">
-          <a class="pill pill--light" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="plan" data-plan="diamond">Add Diamond <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-          <a class="link ext" href="https://www.ayadamaldives.com/s/Diamond-All-Inclusive-24ys.pdf" target="_blank" rel="noopener" aria-label="Diamond All-Inclusive plan sheet, PDF (opens in a new tab)">Plan sheet, PDF</a>
+          <div class="dining-plan__actions">
+            <a class="pill pill--light" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="plan" data-plan="diamond">Add Diamond <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+            <a class="link ext" href="https://www.ayadamaldives.com/s/Diamond-All-Inclusive-24ys.pdf" target="_blank" rel="noopener">Plan sheet, PDF<span class="visually-hidden">, Diamond All-Inclusive</span></a>
+          </div>
         </div>
       </article>
     </div>
-    <p class="dining-plans__note small">A supplement applies on selected menu items.</p>
+    <p class="dining-plans__note">A supplement applies on selected menu items. Book direct and you can add either plan as you reserve.</p>
   </div>
 </section>
 </main>
@@ -637,76 +561,76 @@
 <footer class="site-footer" id="site-index">
   <div class="site-footer__card">
     <div class="site-footer__top">
-      <div class="stack" style="--stack: 10px">
-        <p class="subtitle">Ayada Maldives</p>
-        <p class="muted small">Magudhuva Island, Gaafu Dhaalu Atoll, Republic of Maldives</p>
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="index.html"><span class="site-logo"></span><span class="visually-hidden">Ayada Maldives, home</span></a>
+        <address>Magudhuva Island, Gaafu Dhaalu Atoll<br>Republic of Maldives<br><a href="tel:+9606844444">+960 684 4444</a><br><a href="mailto:info@ayadamaldives.com">info@ayadamaldives.com</a></address>
+        <div><a class="pill pill--light" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open>Book your stay</a></div>
       </div>
-      <div class="cluster">
-        <a class="pill" href="tel:+9606844444">+960 684 4444</a>
-        <a class="pill" href="mailto:info@ayadamaldives.com">info@ayadamaldives.com</a>
-        <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open>Reserve</a>
+      <nav class="site-footer__cols" aria-label="Site index">
+        <div>
+          <h2>Stay</h2>
+          <ul role="list">
+            <li><a href="villas.html" data-nav="villas">Villas &amp; Suites</a></li>
+            <li><a href="dining.html" data-nav="dining" aria-current="page">Dining</a></li>
+            <li><a href="dining.html#all-inclusive">All-Inclusive</a></li>
+            <li><a href="surf.html" data-nav="surf">Surf</a></li>
+            <li><a href="island.html#activities" data-nav="island">Activities</a></li>
+            <li><a href="island.html#spa">AySpa</a></li>
+            <li><a href="island.html#weddings">Weddings</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Plan</h2>
+          <ul role="list">
+            <li><a href="island.html#festive">Festive 2026</a></li>
+            <li><a href="island.html#offers">Offers</a></li>
+            <li><a href="contact.html#getting-here">Getting here</a></li>
+            <li><a href="island.html#map">Resort map</a></li>
+            <li><a href="island.html#gallery">Gallery</a></li>
+            <li><a href="contact.html" data-nav="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Good to know</h2>
+          <ul role="list">
+            <li><a class="ext" href="https://www.ayadamaldives.com/s/Safety-Information.pdf" target="_blank" rel="noopener">Safety information</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/terms-conditions" target="_blank" rel="noopener">Terms and conditions</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/privacy-policy" target="_blank" rel="noopener">Privacy policy</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/careers" target="_blank" rel="noopener">Careers</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/amp" target="_blank" rel="noopener">Media enquiries</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/brandambassador" target="_blank" rel="noopener">Brand ambassador programme</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/travel-agent-partners" target="_blank" rel="noopener">Travel agents</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul role="list">
+            <li><a class="ext" href="https://www.instagram.com/ayadamaldivesresort/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a class="ext" href="https://www.instagram.com/ayadamaldivessurf/" target="_blank" rel="noopener">Surf on Instagram</a></li>
+            <li><a class="ext" href="https://www.facebook.com/ayada" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a class="ext" href="https://x.com/ayadamaldives" target="_blank" rel="noopener">X</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer__row">
+      <div class="site-footer__apps" aria-label="The Ayada app">
+        <a href="https://apps.apple.com/tr/app/ayada-maldives/id1457200466" target="_blank" rel="noopener"><img src="assets/app-store-badge.svg" width="120" height="40" alt="Download the Ayada app on the App Store" loading="lazy"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.ayada.hotelapp" target="_blank" rel="noopener"><img class="gp" src="assets/google-play-badge.png" width="150" height="58" alt="Get the Ayada app on Google Play" loading="lazy"></a>
+      </div>
+      <div class="site-footer__social">
+        <a href="https://www.instagram.com/ayadamaldivesresort/" target="_blank" rel="noopener" aria-label="Ayada Maldives on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.facebook.com/ayada" target="_blank" rel="noopener" aria-label="Ayada Maldives on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21h3z"/></svg></a>
+        <a href="https://x.com/ayadamaldives" target="_blank" rel="noopener" aria-label="Ayada Maldives on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3.5h3l-6.6 7.5 7.7 9.5h-6l-4.7-6.1-5.4 6.1h-3l7-8L2.5 3.5h6.2l4.3 5.6 4.8-5.6zm-1 15.3h1.7L7.3 5.1H5.5l11.3 13.7z"/></svg></a>
       </div>
     </div>
-    <nav class="site-footer__cols" aria-label="Site index">
-      <div>
-        <h2>Stay</h2>
-        <ul role="list">
-          <li><a href="villas.html" data-nav="villas">Villas &amp; Suites</a></li>
-          <li><a href="dining.html" data-nav="dining" aria-current="page">Dining</a></li>
-          <li><a href="dining.html#all-inclusive">All-Inclusive</a></li>
-          <li><a href="surf.html" data-nav="surf">Surf</a></li>
-          <li><a href="island.html#activities" data-nav="island">Activities</a></li>
-          <li><a href="island.html#spa">AySpa</a></li>
-          <li><a href="island.html#weddings">Weddings</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Plan</h2>
-        <ul role="list">
-          <li><a href="island.html#festive">Festive 2026</a></li>
-          <li><a href="island.html#offers">Offers</a></li>
-          <li><a href="contact.html#getting-here">Getting here</a></li>
-          <li><a href="island.html#map">Resort map</a></li>
-          <li><a href="island.html#gallery">Gallery</a></li>
-          <li><a href="contact.html" data-nav="contact">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Good to know</h2>
-        <ul role="list">
-          <li><a class="ext" href="https://www.ayadamaldives.com/s/Safety-Information.pdf" target="_blank" rel="noopener">Safety information</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/terms-conditions" target="_blank" rel="noopener">Terms and conditions</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/privacy-policy" target="_blank" rel="noopener">Privacy policy</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/careers" target="_blank" rel="noopener">Careers</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/amp" target="_blank" rel="noopener">Media enquiries</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/brandambassador" target="_blank" rel="noopener">Brand ambassador programme</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/travel-agent-partners" target="_blank" rel="noopener">Travel agents</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Follow</h2>
-        <ul role="list">
-          <li><a class="ext" href="https://www.instagram.com/ayadamaldivesresort/" target="_blank" rel="noopener">Instagram @ayadamaldivesresort</a></li>
-          <li><a class="ext" href="https://www.instagram.com/ayadamaldivessurf/" target="_blank" rel="noopener">Surf @ayadamaldivessurf</a></li>
-          <li><a class="ext" href="https://www.facebook.com/ayada" target="_blank" rel="noopener">Facebook</a></li>
-          <li><a class="ext" href="https://x.com/ayadamaldives" target="_blank" rel="noopener">X</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>The Ayada app</h2>
-        <ul role="list">
-          <li><a class="ext" href="https://apps.apple.com/tr/app/ayada-maldives/id1457200466" target="_blank" rel="noopener">App Store, for iPhone</a></li>
-          <li><a class="ext" href="https://play.google.com/store/apps/details?id=com.ayada.hotelapp" target="_blank" rel="noopener">Google Play, for Android</a></li>
-        </ul>
-      </div>
-    </nav>
     <div class="site-footer__base">
       <p>Concept by Dheemi Studio. Not the official website of Ayada Maldives. Photos: Ayada Maldives.</p>
       <a class="ext" href="https://www.ayadamaldives.com/" target="_blank" rel="noopener">The official website</a>
     </div>
   </div>
 </footer>
-<aside aria-label="Reserve"><a class="pill pill--brass reserve-pill" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-reserve-pill>Reserve</a></aside>
+<aside aria-label="Reserve"><a class="pill pill--brass reserve-pill" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-reserve-pill>Book your stay</a></aside>
 <!-- /shell:footer -->
 <!-- shell:scripts -->
 <script src="vendor/gsap.min.js" defer></script>

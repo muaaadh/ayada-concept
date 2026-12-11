@@ -12,7 +12,7 @@
   overflow: hidden; overflow: clip; /* clip: never a scroll container, so the tucked sheet cannot ride up */
   background: transparent; color: var(--on-dark);
 }
-.booking::backdrop { background: rgba(14, 47, 55, .48); }
+.booking::backdrop { background: rgba(43, 26, 10, .48); }
 
 /* Panel: from the right, inset 12px, every corner rounded ------------------- */
 .booking-panel {

@@ -5,11 +5,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#F7F2EA">
+<meta name="theme-color" content="#FFFAF0">
 <meta name="author" content="Dheemi Studio (concept)">
 <script>document.documentElement.classList.replace('no-js','js');if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('reduced');</script>
 <link rel="preconnect" href="https://images.squarespace-cdn.com">
-<link rel="preload" href="fonts/gambetta-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/julius-sans-one-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/booking.css" media="print" onload="this.media='all'">
@@ -19,17 +20,29 @@
 <meta name="description" content="Five reef breaks, four seasons and a full quiver of boards at Ayada Maldives, in the far south of the Maldives.">
 <link rel="stylesheet" href="css/surf.css">
 </head>
-<body data-page="surf">
+<body class="has-hero" data-page="surf">
 <!-- shell:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header" data-header>
   <div class="site-header__bar">
-    <a class="wordmark" href="index.html" data-nav="home" aria-label="Ayada Maldives, home">Ayada</a>
-    <div class="site-header__actions">
-      <button class="round-btn" type="button" data-search-open aria-haspopup="dialog" aria-controls="search" aria-label="Search">
+    <div class="site-header__left">
+      <a class="hdr-menu" href="#site-index" data-menu-open><span class="hdr-menu__lines" aria-hidden="true"></span><span class="hdr-menu__label">Menu</span></a>
+      <nav class="hdr-nav" aria-label="Quick links">
+        <a href="villas.html" data-nav="villas">Villas</a>
+        <a href="dining.html" data-nav="dining">Dining</a>
+        <a href="island.html#spa">AySpa</a>
+      </nav>
+    </div>
+    <a class="site-logo" href="index.html" data-nav="home"><span class="visually-hidden">Ayada Maldives, home</span></a>
+    <div class="site-header__right">
+      <nav class="hdr-nav" aria-label="More quick links">
+        <a href="surf.html" data-nav="surf" aria-current="page">Surf</a>
+        <a href="island.html#offers">Offers</a>
+      </nav>
+      <button class="hdr-icon" type="button" data-search-open aria-haspopup="dialog" aria-controls="search" aria-label="Search">
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="8.75" cy="8.75" r="5.75"/><path d="M13 13l4.25 4.25"/></svg>
       </button>
-      <a class="pill" href="#site-index" data-menu-open>Menu</a>
+      <a class="pill pill--solid pill--book" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open>Book now</a>
     </div>
   </div>
 </header>
@@ -37,7 +50,7 @@
 <dialog class="menu-sheet" id="menu" aria-label="Menu">
   <div class="menu-sheet__inner" data-lenis-prevent>
     <div class="menu-sheet__top">
-      <a class="wordmark" href="index.html" aria-label="Ayada Maldives, home">Ayada</a>
+      <a class="site-logo" href="index.html"><span class="visually-hidden">Ayada Maldives, home</span></a>
       <button class="round-btn" type="button" data-dialog-close aria-label="Close menu">
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
       </button>
@@ -165,289 +178,282 @@
 </dialog>
 <!-- /shell:header -->
 <main id="main">
-<!-- surf page content: owned by the surf page agent, generated from js/data.js -->
-<div class="page-top-space" aria-hidden="true"></div>
-
-<section class="surf-intro" data-section="surf-intro" id="surf-intro" aria-labelledby="surf-title">
-  <div class="wrap surf-intro__head">
-    <div class="surf-intro__title">
-      <div class="eyebrow-row"><span class="rule" aria-hidden="true"></span><p class="label label--brass">Surf in the far south</p></div>
-      <h1 class="display" id="surf-title">Five breaks, quiet line-ups.</h1>
-    </div>
-    <div class="surf-intro__aside">
-      <p class="lede">Exceptional reef breaks close by, and a general lack of crowds.</p>
-      <nav class="surf-intro__nav" aria-label="On this page">
-        <ul class="surf-intro__links" role="list">
-          <li><a class="pill" href="#breaks">Breaks</a></li>
-          <li><a class="pill" href="#seasons">Seasons</a></li>
-          <li><a class="pill" href="#quiver">Boards</a></li>
-          <li><a class="pill" href="#report">Surf report</a></li>
-        </ul>
-      </nav>
-    </div>
-  </div>
-  <div class="surf-frame surf-intro__frame">
-    <figure class="media r-lg surf-intro__media" style="--focal: 52% 55%" data-reveal="soft" data-alt="Aerial view of three surfers waiting over a clear turquoise reef as swell lines roll in">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742539664-C3TUKTJTYUP1NWRZQR6L/GeneralLoveCharms3.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742539664-C3TUKTJTYUP1NWRZQR6L/GeneralLoveCharms3.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742539664-C3TUKTJTYUP1NWRZQR6L/GeneralLoveCharms3.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742539664-C3TUKTJTYUP1NWRZQR6L/GeneralLoveCharms3.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742539664-C3TUKTJTYUP1NWRZQR6L/GeneralLoveCharms3.jpg?format=2500w 2500w" sizes="(min-width: 1840px) 1760px, calc(100vw - 32px)" width="2500" height="1666" alt="Aerial view of three surfers waiting over a clear turquoise reef as swell lines roll in" fetchpriority="high" decoding="async">
-        </figure>
-    <a class="surf-now-chip" href="#seasons" data-surf-now-chip hidden>
-      <span class="surf-now-chip__dot" aria-hidden="true"></span>
-      <span class="surf-now-chip__lead">Now</span><span class="surf-now-chip__sep" aria-hidden="true"></span><span data-surf-now-text></span>
-    </a>
+<section class="page-hero surf-hero" data-section="surf-hero" id="overview" aria-labelledby="surf-title">
+  <figure class="media page-hero__media" style="--focal: 52% 55%" data-alt="Aerial view of three surfers waiting over a clear turquoise reef as swell lines roll in">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742539664-C3TUKTJTYUP1NWRZQR6L/GeneralLoveCharms3.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742539664-C3TUKTJTYUP1NWRZQR6L/GeneralLoveCharms3.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742539664-C3TUKTJTYUP1NWRZQR6L/GeneralLoveCharms3.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742539664-C3TUKTJTYUP1NWRZQR6L/GeneralLoveCharms3.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742539664-C3TUKTJTYUP1NWRZQR6L/GeneralLoveCharms3.jpg?format=2500w 2500w" sizes="100vw" width="2500" height="1666" alt="Aerial view of three surfers waiting over a clear turquoise reef as swell lines roll in" fetchpriority="high" decoding="async">
+</figure>
+  <div class="page-hero__text">
+    <p class="eyebrow">Surf</p>
+    <h1 class="display" id="surf-title">Five breaks, quiet line-ups.</h1>
+    <p class="lede">Exceptional reef breaks close by, and a general lack of crowds.</p>
   </div>
 </section>
 
-<section class="surf-breaks section" data-section="surf-breaks" id="breaks" aria-labelledby="breaks-title">
-  <div class="wrap">
-    <div class="surf-breaks__head">
-      <header class="surf-head surf-head--flush">
-        <p class="label">The breaks</p>
-        <h2 class="title" id="breaks-title">A short boat trip away.</h2>
-        <p class="lede">We take you to the right break for the swell, the wind and your level.</p>
-      </header>
-      <nav class="surf-index" aria-label="The five breaks">
-        <ol class="surf-index__list" role="list">
-          <li><a class="surf-index__link" href="#two-ways"><span class="surf-index__n">1</span><span class="surf-index__name">Two Ways</span><span class="surf-index__dir">Left and right</span><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
-          <li><a class="surf-index__link" href="#love-charms"><span class="surf-index__n">2</span><span class="surf-index__name">Love Charms</span><span class="surf-index__dir">Left</span><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
-          <li><a class="surf-index__link" href="#tiger-stripes"><span class="surf-index__n">3</span><span class="surf-index__name">Tiger Stripes</span><span class="surf-index__dir">Left</span><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
-          <li><a class="surf-index__link" href="#five-islands"><span class="surf-index__n">4</span><span class="surf-index__name">Five Islands</span><span class="surf-index__dir">Right</span><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
-          <li><a class="surf-index__link" href="#blue-bowls"><span class="surf-index__n">5</span><span class="surf-index__name">Blue Bowls</span><span class="surf-index__dir">Right</span><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
-        </ol>
-      </nav>
+<section class="surf-breaks" data-section="surf-breaks" id="breaks" aria-labelledby="breaks-title">
+  <div class="wrap surf-breaks__head">
+    <div class="surf-breaks__intro">
+      <p class="eyebrow">The breaks</p>
+      <h2 class="title" id="breaks-title">The swell finds us first.</h2>
+      <p class="lede">Some of the best breaks in the Maldives are a short boat trip away. We take you to the right one for the swell, the wind and your level.</p>
     </div>
-    <ol class="surf-breaks__list" role="list">
+    <div class="surf-breaks__nav" role="group" aria-label="Scroll the breaks">
+      <button class="round-btn" type="button" data-rail-prev="surf-breaks-rail" aria-controls="surf-breaks-rail" aria-label="Previous break"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5l-5 5 5 5"/></svg></button>
+      <button class="round-btn" type="button" data-rail-next="surf-breaks-rail" aria-controls="surf-breaks-rail" aria-label="Next break"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l5 5-5 5"/></svg></button>
+    </div>
+  </div>
+  <ol class="rail surf-breaks__rail" id="surf-breaks-rail" data-rail role="list" aria-label="The five breaks" tabindex="0">
       <li class="surf-breaks__item">
         <article class="surf-break" id="two-ways" aria-labelledby="two-ways-name">
-        <figure class="media r-lg surf-break__media" style="--focal: 55% 45%" data-reveal data-alt="Surfer riding a peeling wave at the Two Ways reef break as another paddles out">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743174239-ERYPX53PJIUNC6VXXKGR/SurfBreaksTwoWays.JPG?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743174239-ERYPX53PJIUNC6VXXKGR/SurfBreaksTwoWays.JPG?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743174239-ERYPX53PJIUNC6VXXKGR/SurfBreaksTwoWays.JPG?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743174239-ERYPX53PJIUNC6VXXKGR/SurfBreaksTwoWays.JPG?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743174239-ERYPX53PJIUNC6VXXKGR/SurfBreaksTwoWays.JPG?format=1500w 1500w" sizes="(min-width: 1440px) 540px, (min-width: 900px) 38vw, calc(100vw - 36px)" width="2000" height="1333" alt="Surfer riding a peeling wave at the Two Ways reef break as another paddles out" loading="lazy" decoding="async">
-        </figure>
-          <div class="surf-break__text">
-            <p class="label surf-break__index"><span>1</span> of 5</p>
-            <h3 class="title surf-break__name" id="two-ways-name">Two Ways</h3>
-            <p class="surf-break__line">An A-frame that needs a large swell, then peels both ways.</p>
-            <dl class="surf-spec">
-              <div><dt>Direction</dt><dd>Left and right</dd></div>
-              <div><dt>Best wind</dt><dd>West, north-west</dd></div>
-              <div><dt>Best swell</dt><dd>South-east</dd></div>
-              <div><dt>Level</dt><dd>Beginner</dd></div>
-            </dl>
+          <div class="surf-break__frame">
+            <figure class="media surf-break__media" style="--ratio: 4 / 5; --focal: 58% 45%" data-reveal="soft" data-alt="Surfer riding a peeling wave at the Two Ways reef break as another paddles out">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743174239-ERYPX53PJIUNC6VXXKGR/SurfBreaksTwoWays.JPG?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743174239-ERYPX53PJIUNC6VXXKGR/SurfBreaksTwoWays.JPG?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743174239-ERYPX53PJIUNC6VXXKGR/SurfBreaksTwoWays.JPG?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743174239-ERYPX53PJIUNC6VXXKGR/SurfBreaksTwoWays.JPG?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743174239-ERYPX53PJIUNC6VXXKGR/SurfBreaksTwoWays.JPG?format=1500w 1500w" sizes="(min-width: 1440px) 420px, (min-width: 760px) 30vw, 80vw" width="2000" height="1333" alt="Surfer riding a peeling wave at the Two Ways reef break as another paddles out" loading="lazy" decoding="async">
+</figure>
+            <span class="surf-break__tag">Left and right</span>
           </div>
+          <p class="surf-break__n">01</p>
+          <h3 class="subtitle surf-break__name" id="two-ways-name">Two Ways</h3>
+          <p class="surf-break__line">An A-frame that needs a large swell, then peels both ways.</p>
+          <dl class="surf-break__spec">
+            <div><dt>Direction</dt><dd>Left and right</dd></div>
+            <div><dt>Best wind</dt><dd>West, north-west</dd></div>
+            <div><dt>Best swell</dt><dd>South-east</dd></div>
+            <div><dt>Level</dt><dd>Beginner</dd></div>
+          </dl>
         </article>
       </li>
       <li class="surf-breaks__item">
         <article class="surf-break" id="love-charms" aria-labelledby="love-charms-name">
-        <figure class="media r-lg surf-break__media" style="--focal: 52% 58%" data-reveal data-alt="Surfer in a white rash vest and bucket hat riding a clean blue wave at Love Charms">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742421018-B4IK3QI9RP92IENVEXT8/GeneralLoveCharms.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742421018-B4IK3QI9RP92IENVEXT8/GeneralLoveCharms.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742421018-B4IK3QI9RP92IENVEXT8/GeneralLoveCharms.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742421018-B4IK3QI9RP92IENVEXT8/GeneralLoveCharms.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742421018-B4IK3QI9RP92IENVEXT8/GeneralLoveCharms.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 540px, (min-width: 900px) 38vw, calc(100vw - 36px)" width="2500" height="1667" alt="Surfer in a white rash vest and bucket hat riding a clean blue wave at Love Charms" loading="lazy" decoding="async">
-        </figure>
-          <div class="surf-break__text">
-            <p class="label surf-break__index"><span>2</span> of 5</p>
-            <h3 class="title surf-break__name" id="love-charms-name">Love Charms</h3>
-            <p class="surf-break__line">One of the most reliable waves here. On a higher tide the sections link up.</p>
-            <dl class="surf-spec">
-              <div><dt>Direction</dt><dd>Left</dd></div>
-              <div><dt>Best wind</dt><dd>North, north-east</dd></div>
-              <div><dt>Best swell</dt><dd>South</dd></div>
-              <div><dt>Level</dt><dd>Intermediate to advanced</dd></div>
-            </dl>
+          <div class="surf-break__frame">
+            <figure class="media surf-break__media" style="--ratio: 4 / 5; --focal: 52% 58%" data-reveal="soft" data-alt="Surfer in a white rash vest and bucket hat riding a clean blue wave at Love Charms">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742421018-B4IK3QI9RP92IENVEXT8/GeneralLoveCharms.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742421018-B4IK3QI9RP92IENVEXT8/GeneralLoveCharms.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742421018-B4IK3QI9RP92IENVEXT8/GeneralLoveCharms.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742421018-B4IK3QI9RP92IENVEXT8/GeneralLoveCharms.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742421018-B4IK3QI9RP92IENVEXT8/GeneralLoveCharms.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 420px, (min-width: 760px) 30vw, 80vw" width="2500" height="1667" alt="Surfer in a white rash vest and bucket hat riding a clean blue wave at Love Charms" loading="lazy" decoding="async">
+</figure>
+            <span class="surf-break__tag">Left</span>
           </div>
+          <p class="surf-break__n">02</p>
+          <h3 class="subtitle surf-break__name" id="love-charms-name">Love Charms</h3>
+          <p class="surf-break__line">One of the most reliable waves here. On a higher tide the sections link up.</p>
+          <dl class="surf-break__spec">
+            <div><dt>Direction</dt><dd>Left</dd></div>
+            <div><dt>Best wind</dt><dd>North, north-east</dd></div>
+            <div><dt>Best swell</dt><dd>South</dd></div>
+            <div><dt>Level</dt><dd>Intermediate to advanced</dd></div>
+          </dl>
         </article>
       </li>
       <li class="surf-breaks__item">
         <article class="surf-break" id="tiger-stripes" aria-labelledby="tiger-stripes-name">
-        <figure class="media r-lg surf-break__media" style="--focal: 48% 56%" data-reveal data-alt="Surfer gliding along a wave at Tiger Stripes under pastel sunset clouds">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743185341-9O8JO4RGMWR9ZSPD8Z1K/SurfBreaksTigerStripes.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743185341-9O8JO4RGMWR9ZSPD8Z1K/SurfBreaksTigerStripes.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743185341-9O8JO4RGMWR9ZSPD8Z1K/SurfBreaksTigerStripes.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743185341-9O8JO4RGMWR9ZSPD8Z1K/SurfBreaksTigerStripes.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743185341-9O8JO4RGMWR9ZSPD8Z1K/SurfBreaksTigerStripes.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 540px, (min-width: 900px) 38vw, calc(100vw - 36px)" width="2000" height="1333" alt="Surfer gliding along a wave at Tiger Stripes under pastel sunset clouds" loading="lazy" decoding="async">
-        </figure>
-          <div class="surf-break__text">
-            <p class="label surf-break__index"><span>3</span> of 5</p>
-            <h3 class="title surf-break__name" id="tiger-stripes-name">Tiger Stripes</h3>
-            <p class="surf-break__line">A very consistent long left with walls for turns.</p>
-            <dl class="surf-spec">
-              <div><dt>Direction</dt><dd>Left</dd></div>
-              <div><dt>Best wind</dt><dd>North-east</dd></div>
-              <div><dt>Best swell</dt><dd>South</dd></div>
-              <div><dt>Level</dt><dd>Intermediate</dd></div>
-            </dl>
+          <div class="surf-break__frame">
+            <figure class="media surf-break__media" style="--ratio: 4 / 5; --focal: 46% 56%" data-reveal="soft" data-alt="Surfer gliding along a wave at Tiger Stripes under pastel sunset clouds">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743185341-9O8JO4RGMWR9ZSPD8Z1K/SurfBreaksTigerStripes.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743185341-9O8JO4RGMWR9ZSPD8Z1K/SurfBreaksTigerStripes.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743185341-9O8JO4RGMWR9ZSPD8Z1K/SurfBreaksTigerStripes.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743185341-9O8JO4RGMWR9ZSPD8Z1K/SurfBreaksTigerStripes.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743185341-9O8JO4RGMWR9ZSPD8Z1K/SurfBreaksTigerStripes.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 420px, (min-width: 760px) 30vw, 80vw" width="2000" height="1333" alt="Surfer gliding along a wave at Tiger Stripes under pastel sunset clouds" loading="lazy" decoding="async">
+</figure>
+            <span class="surf-break__tag">Left</span>
           </div>
+          <p class="surf-break__n">03</p>
+          <h3 class="subtitle surf-break__name" id="tiger-stripes-name">Tiger Stripes</h3>
+          <p class="surf-break__line">A very consistent long left with walls for turns.</p>
+          <dl class="surf-break__spec">
+            <div><dt>Direction</dt><dd>Left</dd></div>
+            <div><dt>Best wind</dt><dd>North-east</dd></div>
+            <div><dt>Best swell</dt><dd>South</dd></div>
+            <div><dt>Level</dt><dd>Intermediate</dd></div>
+          </dl>
         </article>
       </li>
       <li class="surf-breaks__item">
         <article class="surf-break" id="five-islands" aria-labelledby="five-islands-name">
-        <figure class="media r-lg surf-break__media" style="--focal: 57% 60%" data-reveal data-alt="Surfer racing beneath a heavy pitching lip at the Five Islands reef break">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743207145-44TLZ0M13OQ1EFBRKJM7/SurfBreaksFiveIslands.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743207145-44TLZ0M13OQ1EFBRKJM7/SurfBreaksFiveIslands.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743207145-44TLZ0M13OQ1EFBRKJM7/SurfBreaksFiveIslands.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743207145-44TLZ0M13OQ1EFBRKJM7/SurfBreaksFiveIslands.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743207145-44TLZ0M13OQ1EFBRKJM7/SurfBreaksFiveIslands.jpg?format=1500w 1080w" sizes="(min-width: 1440px) 540px, (min-width: 900px) 38vw, calc(100vw - 36px)" width="1080" height="718" alt="Surfer racing beneath a heavy pitching lip at the Five Islands reef break" loading="lazy" decoding="async">
-        </figure>
-          <div class="surf-break__text">
-            <p class="label surf-break__index"><span>4</span> of 5</p>
-            <h3 class="title surf-break__name" id="five-islands-name">Five Islands</h3>
-            <p class="surf-break__line">A fast right over shallow reef that consistently barrels.</p>
-            <dl class="surf-spec">
-              <div><dt>Direction</dt><dd>Right</dd></div>
-              <div><dt>Best wind</dt><dd>West, south-west</dd></div>
-              <div><dt>Best swell</dt><dd>South, south-east</dd></div>
-              <div><dt>Level</dt><dd>Advanced</dd></div>
-            </dl>
+          <div class="surf-break__frame">
+            <figure class="media surf-break__media" style="--ratio: 4 / 5; --focal: 57% 60%" data-reveal="soft" data-alt="Surfer racing beneath a heavy pitching lip at the Five Islands reef break">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743207145-44TLZ0M13OQ1EFBRKJM7/SurfBreaksFiveIslands.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743207145-44TLZ0M13OQ1EFBRKJM7/SurfBreaksFiveIslands.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743207145-44TLZ0M13OQ1EFBRKJM7/SurfBreaksFiveIslands.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743207145-44TLZ0M13OQ1EFBRKJM7/SurfBreaksFiveIslands.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743207145-44TLZ0M13OQ1EFBRKJM7/SurfBreaksFiveIslands.jpg?format=1500w 1080w" sizes="(min-width: 1440px) 420px, (min-width: 760px) 30vw, 80vw" width="1080" height="718" alt="Surfer racing beneath a heavy pitching lip at the Five Islands reef break" loading="lazy" decoding="async">
+</figure>
+            <span class="surf-break__tag">Right</span>
           </div>
+          <p class="surf-break__n">04</p>
+          <h3 class="subtitle surf-break__name" id="five-islands-name">Five Islands</h3>
+          <p class="surf-break__line">A fast right over shallow reef that consistently barrels.</p>
+          <dl class="surf-break__spec">
+            <div><dt>Direction</dt><dd>Right</dd></div>
+            <div><dt>Best wind</dt><dd>West, south-west</dd></div>
+            <div><dt>Best swell</dt><dd>South, south-east</dd></div>
+            <div><dt>Level</dt><dd>Advanced</dd></div>
+          </dl>
         </article>
       </li>
       <li class="surf-breaks__item">
         <article class="surf-break" id="blue-bowls" aria-labelledby="blue-bowls-name">
-        <figure class="media r-lg surf-break__media" style="--focal: 62% 55%" data-reveal data-alt="Surfer crouching low on a powerful bowling wave at Blue Bowls">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743208929-B8GDYWF5D52C7WKTJPEC/SurfBreaksBlueBowls.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743208929-B8GDYWF5D52C7WKTJPEC/SurfBreaksBlueBowls.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743208929-B8GDYWF5D52C7WKTJPEC/SurfBreaksBlueBowls.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743208929-B8GDYWF5D52C7WKTJPEC/SurfBreaksBlueBowls.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743208929-B8GDYWF5D52C7WKTJPEC/SurfBreaksBlueBowls.jpg?format=1500w 1080w" sizes="(min-width: 1440px) 540px, (min-width: 900px) 38vw, calc(100vw - 36px)" width="1080" height="1080" alt="Surfer crouching low on a powerful bowling wave at Blue Bowls" loading="lazy" decoding="async">
-        </figure>
-          <div class="surf-break__text">
-            <p class="label surf-break__index"><span>5</span> of 5</p>
-            <h3 class="title surf-break__name" id="blue-bowls-name">Blue Bowls</h3>
-            <p class="surf-break__line">A long right that bowls up as it bends around the reef.</p>
-            <dl class="surf-spec">
-              <div><dt>Direction</dt><dd>Right</dd></div>
-              <div><dt>Best wind</dt><dd>West, south-west</dd></div>
-              <div><dt>Best swell</dt><dd>South, south-east</dd></div>
-            </dl>
+          <div class="surf-break__frame">
+            <figure class="media surf-break__media" style="--ratio: 4 / 5; --focal: 62% 55%" data-reveal="soft" data-alt="Surfer crouching low on a powerful bowling wave at Blue Bowls">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743208929-B8GDYWF5D52C7WKTJPEC/SurfBreaksBlueBowls.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743208929-B8GDYWF5D52C7WKTJPEC/SurfBreaksBlueBowls.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743208929-B8GDYWF5D52C7WKTJPEC/SurfBreaksBlueBowls.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743208929-B8GDYWF5D52C7WKTJPEC/SurfBreaksBlueBowls.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733743208929-B8GDYWF5D52C7WKTJPEC/SurfBreaksBlueBowls.jpg?format=1500w 1080w" sizes="(min-width: 1440px) 420px, (min-width: 760px) 30vw, 80vw" width="1080" height="1080" alt="Surfer crouching low on a powerful bowling wave at Blue Bowls" loading="lazy" decoding="async">
+</figure>
+            <span class="surf-break__tag">Right</span>
           </div>
+          <p class="surf-break__n">05</p>
+          <h3 class="subtitle surf-break__name" id="blue-bowls-name">Blue Bowls</h3>
+          <p class="surf-break__line">A long right that bowls up as it bends around the reef.</p>
+          <dl class="surf-break__spec">
+            <div><dt>Direction</dt><dd>Right</dd></div>
+            <div><dt>Best wind</dt><dd>West, south-west</dd></div>
+            <div><dt>Best swell</dt><dd>South, south-east</dd></div>
+          </dl>
         </article>
       </li>
-    </ol>
-  </div>
-</section>
-
-<section class="surf-seasons surface-deep surf-frame" data-section="surf-seasons" id="seasons" aria-labelledby="seasons-title">
+  </ol>
   <div class="wrap">
-    <header class="surf-head surf-head--tight">
-      <p class="label">Seasons</p>
-      <h2 class="title" id="seasons-title">The surf year.</h2>
-      <p class="lede">Even in the low season, the southern atolls are open to any swell.</p>
+    <div class="surf-breaks__progress" data-surf-progress aria-hidden="true"><span></span></div>
+  </div>
+</section>
+
+<section class="surf-seasons section-card surface-deep" data-section="surf-seasons" id="seasons" aria-labelledby="seasons-title">
+  <div class="wrap">
+    <header class="surf-seasons__head">
+      <div>
+        <p class="eyebrow">Surf seasons</p>
+        <h2 class="title" id="seasons-title">The surf calendar.</h2>
+      </div>
+      <p class="lede">Four distinct phases across the year. Even in the stormiest months, the southern atolls stay surfable.</p>
     </header>
-    <div class="surf-year" data-surf-year>
-      <div class="surf-year__months" aria-hidden="true">
-        <span data-short="J">Jan</span><span data-short="F">Feb</span><span data-short="M">Mar</span><span data-short="A">Apr</span><span data-short="M">May</span><span data-short="J">Jun</span><span data-short="J">Jul</span><span data-short="A">Aug</span><span data-short="S">Sep</span><span data-short="O">Oct</span><span data-short="N">Nov</span><span data-short="D">Dec</span>
+    <div class="surf-cal" data-surf-cal>
+      <div class="surf-cal__months" aria-hidden="true">
+        <span class="surf-cal__spacer"></span>
+        <span class="surf-cal__scale"><span data-month="1"><span class="surf-cal__m-long">Jan</span><span class="surf-cal__m-short">J</span></span><span data-month="2"><span class="surf-cal__m-long">Feb</span><span class="surf-cal__m-short">F</span></span><span data-month="3"><span class="surf-cal__m-long">Mar</span><span class="surf-cal__m-short">M</span></span><span data-month="4"><span class="surf-cal__m-long">Apr</span><span class="surf-cal__m-short">A</span></span><span data-month="5"><span class="surf-cal__m-long">May</span><span class="surf-cal__m-short">M</span></span><span data-month="6"><span class="surf-cal__m-long">Jun</span><span class="surf-cal__m-short">J</span></span><span data-month="7"><span class="surf-cal__m-long">Jul</span><span class="surf-cal__m-short">J</span></span><span data-month="8"><span class="surf-cal__m-long">Aug</span><span class="surf-cal__m-short">A</span></span><span data-month="9"><span class="surf-cal__m-long">Sep</span><span class="surf-cal__m-short">S</span></span><span data-month="10"><span class="surf-cal__m-long">Oct</span><span class="surf-cal__m-short">O</span></span><span data-month="11"><span class="surf-cal__m-long">Nov</span><span class="surf-cal__m-short">N</span></span><span data-month="12"><span class="surf-cal__m-long">Dec</span><span class="surf-cal__m-short">D</span></span></span>
       </div>
-      <div class="surf-year__grid" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-      <div class="surf-year__rows" data-surf-tabs aria-label="Surf seasons">
-          <a class="surf-year__row" href="#season-feb-jun" id="season-tab-feb-jun" data-season="feb-jun">
-            <span class="surf-year__label"><span>February to mid-June</span><span class="surf-now" data-surf-now-tag hidden>Now</span></span>
-            <span class="surf-year__track" aria-hidden="true"><span class="surf-year__span" style="--from: 1.5; --to: 5.5; --i: 0"></span></span>
-          </a>
-          <a class="surf-year__row" href="#season-jun-aug" id="season-tab-jun-aug" data-season="jun-aug">
-            <span class="surf-year__label"><span>Mid-June to late August</span><span class="surf-now" data-surf-now-tag hidden>Now</span></span>
-            <span class="surf-year__track" aria-hidden="true"><span class="surf-year__span" style="--from: 5.5; --to: 8; --i: 0"></span></span>
-          </a>
-          <a class="surf-year__row" href="#season-sep-nov" id="season-tab-sep-nov" data-season="sep-nov">
-            <span class="surf-year__label"><span>September to mid-November</span><span class="surf-now" data-surf-now-tag hidden>Now</span></span>
-            <span class="surf-year__track" aria-hidden="true"><span class="surf-year__span" style="--from: 8; --to: 10.5; --i: 0"></span></span>
-          </a>
-          <a class="surf-year__row" href="#season-nov-feb" id="season-tab-nov-feb" data-season="nov-feb">
-            <span class="surf-year__label"><span>Mid-November to mid-February</span><span class="surf-now" data-surf-now-tag hidden>Now</span></span>
-            <span class="surf-year__track" aria-hidden="true"><span class="surf-year__span" style="--from: 10.5; --to: 12; --i: 0"></span><span class="surf-year__span" style="--from: 0; --to: 1.5; --i: 1"></span></span>
-          </a>
-      </div>
-      <div class="surf-year__now" data-surf-now-line aria-hidden="true" hidden><span>Today</span></div>
-    </div>
-    <div class="surf-year__panels">
-      <article class="surf-season" id="season-feb-jun" data-season-panel="feb-jun" aria-labelledby="season-feb-jun-title">
-        <h3 class="subtitle surf-season__title" id="season-feb-jun-title">February to mid-June<span class="surf-now" data-surf-now-tag hidden>Now</span></h3>
-        <dl class="surf-season__facts">
-          <div><dt>Size</dt><dd>Clean head-high days, the occasional bigger one</dd></div>
-          <div><dt>Wind</dt><dd>Clean offshore conditions</dd></div>
-          <div><dt>Level</dt><dd>Higher intermediate to advanced</dd></div>
-        </dl>
-      </article>
-      <article class="surf-season" id="season-jun-aug" data-season-panel="jun-aug" aria-labelledby="season-jun-aug-title">
-        <h3 class="subtitle surf-season__title" id="season-jun-aug-title">Mid-June to late August<span class="surf-now" data-surf-now-tag hidden>Now</span></h3>
-        <dl class="surf-season__facts">
-          <div><dt>Size</dt><dd>Large swells, strong winds, more stormy days</dd></div>
-          <div><dt>Wind</dt><dd>Strong winds, frequent rain</dd></div>
-          <div><dt>Level</dt><dd>Surfable, but more challenging</dd></div>
-        </dl>
-      </article>
-      <article class="surf-season" id="season-sep-nov" data-season-panel="sep-nov" aria-labelledby="season-sep-nov-title">
-        <h3 class="subtitle surf-season__title" id="season-sep-nov-title">September to mid-November<span class="surf-now" data-surf-now-tag hidden>Now</span></h3>
-        <dl class="surf-season__facts">
-          <div><dt>Size</dt><dd>Clean head-high days, bigger ones still about</dd></div>
-          <div><dt>Wind</dt><dd>Winds settle, waves clean up</dd></div>
-          <div><dt>Level</dt><dd>Higher intermediate to advanced</dd></div>
-        </dl>
-      </article>
-      <article class="surf-season" id="season-nov-feb" data-season-panel="nov-feb" aria-labelledby="season-nov-feb-title">
-        <h3 class="subtitle surf-season__title" id="season-nov-feb-title">Mid-November to mid-February<span class="surf-now" data-surf-now-tag hidden>Now</span></h3>
-        <dl class="surf-season__facts">
-          <div><dt>Size</dt><dd>Usually chest high, occasionally head high</dd></div>
-          <div><dt>Wind</dt><dd>Calmer winds, steady weather</dd></div>
-          <div><dt>Level</dt><dd>Beginner to intermediate</dd></div>
-        </dl>
-      </article>
+      <ol class="surf-cal__rows" role="list">
+        <li class="surf-cal__row" id="season-feb-jun" data-season="feb-jun">
+          <div class="surf-cal__name">
+            <h3 class="surf-cal__title" id="season-feb-jun-title">February to mid-June</h3>
+            <p class="surf-cal__now" data-surf-now hidden>This season</p>
+          </div>
+          <div class="surf-cal__main">
+            <div class="surf-cal__track" aria-hidden="true">
+              <span class="surf-cal__bar" style="--from: 1.5; --to: 5.5; --k: 0"></span>
+            </div>
+            <dl class="surf-cal__facts">
+              <div><dt>Waves</dt><dd>Clean head-high days, the occasional bigger one</dd></div>
+              <div><dt>Wind</dt><dd>Clean offshore conditions</dd></div>
+              <div><dt>Level</dt><dd>Higher intermediate to advanced</dd></div>
+            </dl>
+          </div>
+        </li>
+        <li class="surf-cal__row" id="season-jun-aug" data-season="jun-aug">
+          <div class="surf-cal__name">
+            <h3 class="surf-cal__title" id="season-jun-aug-title">Mid-June to late August</h3>
+            <p class="surf-cal__now" data-surf-now hidden>This season</p>
+          </div>
+          <div class="surf-cal__main">
+            <div class="surf-cal__track" aria-hidden="true">
+              <span class="surf-cal__bar" style="--from: 5.5; --to: 8; --k: 0"></span>
+            </div>
+            <dl class="surf-cal__facts">
+              <div><dt>Waves</dt><dd>Large swells, strong winds, more stormy days</dd></div>
+              <div><dt>Wind</dt><dd>Strong winds, frequent rain</dd></div>
+              <div><dt>Level</dt><dd>Surfable, but more challenging</dd></div>
+            </dl>
+          </div>
+        </li>
+        <li class="surf-cal__row" id="season-sep-nov" data-season="sep-nov">
+          <div class="surf-cal__name">
+            <h3 class="surf-cal__title" id="season-sep-nov-title">September to mid-November</h3>
+            <p class="surf-cal__now" data-surf-now hidden>This season</p>
+          </div>
+          <div class="surf-cal__main">
+            <div class="surf-cal__track" aria-hidden="true">
+              <span class="surf-cal__bar" style="--from: 8; --to: 10.5; --k: 0"></span>
+            </div>
+            <dl class="surf-cal__facts">
+              <div><dt>Waves</dt><dd>Clean head-high days, bigger ones still about</dd></div>
+              <div><dt>Wind</dt><dd>Winds settle, waves clean up</dd></div>
+              <div><dt>Level</dt><dd>Higher intermediate to advanced</dd></div>
+            </dl>
+          </div>
+        </li>
+        <li class="surf-cal__row" id="season-nov-feb" data-season="nov-feb">
+          <div class="surf-cal__name">
+            <h3 class="surf-cal__title" id="season-nov-feb-title">Mid-November to mid-February</h3>
+            <p class="surf-cal__now" data-surf-now hidden>This season</p>
+          </div>
+          <div class="surf-cal__main">
+            <div class="surf-cal__track" aria-hidden="true">
+              <span class="surf-cal__bar" style="--from: 10.5; --to: 12; --k: 0"></span>
+              <span class="surf-cal__bar" style="--from: 0; --to: 1.5; --k: 1"></span>
+            </div>
+            <dl class="surf-cal__facts">
+              <div><dt>Waves</dt><dd>Usually chest high, occasionally head high</dd></div>
+              <div><dt>Wind</dt><dd>Calmer winds, steady weather</dd></div>
+              <div><dt>Level</dt><dd>Beginner to intermediate</dd></div>
+            </dl>
+          </div>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
 
-<div class="surf-frame surf-strip" data-rail tabindex="0" role="region" aria-label="Surf photos">
-    <figure class="media r-lg surf-strip__media surf-strip__media--wide" style="--focal: 45% 50%" data-reveal data-alt="Empty turquoise wave curling into a hollow barrel under a pale blue sky">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/16e6b9cf-fbb8-4b5a-b5b5-c660894a0832/SurfBreaksIntroImage.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/16e6b9cf-fbb8-4b5a-b5b5-c660894a0832/SurfBreaksIntroImage.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/16e6b9cf-fbb8-4b5a-b5b5-c660894a0832/SurfBreaksIntroImage.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/16e6b9cf-fbb8-4b5a-b5b5-c660894a0832/SurfBreaksIntroImage.jpg?format=1500w 1500w" sizes="(min-width: 1840px) 1000px, (min-width: 700px) 56vw, 84vw" width="2000" height="1333" alt="Empty turquoise wave curling into a hollow barrel under a pale blue sky" loading="lazy" decoding="async">
-        </figure>
-    <figure class="media r-lg surf-strip__media" style="--focal: 50% 55%" data-reveal data-alt="Two surfers cycling along a palm-lined island path with boards under their arms">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742427083-NZN0AMIPE2S3R5G6DIT4/GeneralBiking+1.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742427083-NZN0AMIPE2S3R5G6DIT4/GeneralBiking+1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742427083-NZN0AMIPE2S3R5G6DIT4/GeneralBiking+1.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742427083-NZN0AMIPE2S3R5G6DIT4/GeneralBiking+1.jpg?format=1500w 1500w" sizes="(min-width: 1840px) 740px, (min-width: 700px) 40vw, 84vw" width="2500" height="1667" alt="Two surfers cycling along a palm-lined island path with boards under their arms" loading="lazy" decoding="async">
-        </figure>
-</div>
+<section class="surf-quiet" data-section="surf-quiet" id="uncrowded" aria-labelledby="uncrowded-title">
+  <div class="surf-quiet__card">
+    <figure class="media surf-quiet__media" style="--focal: 45% 50%" data-reveal="soft" data-alt="Empty turquoise wave curling into a hollow barrel under a pale blue sky">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/16e6b9cf-fbb8-4b5a-b5b5-c660894a0832/SurfBreaksIntroImage.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/16e6b9cf-fbb8-4b5a-b5b5-c660894a0832/SurfBreaksIntroImage.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/16e6b9cf-fbb8-4b5a-b5b5-c660894a0832/SurfBreaksIntroImage.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/16e6b9cf-fbb8-4b5a-b5b5-c660894a0832/SurfBreaksIntroImage.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/16e6b9cf-fbb8-4b5a-b5b5-c660894a0832/SurfBreaksIntroImage.jpg?format=2500w 2000w" sizes="(min-width: 1440px) 1344px, calc(100vw - 24px)" width="2000" height="1333" alt="Empty turquoise wave curling into a hollow barrel under a pale blue sky" loading="lazy" decoding="async">
+</figure>
+    <div class="surf-quiet__text">
+      <p class="eyebrow">Gaafu Dhaalu Atoll</p>
+      <h2 class="title" id="uncrowded-title">Uncrowded, by nature of geography.</h2>
+      <p class="surf-quiet__line">Our remote southern position keeps the <span class="surf-nowrap">line-ups</span> quiet.</p>
+    </div>
+  </div>
+</section>
 
-<section class="surf-quiver section" data-section="surf-quiver" id="quiver" aria-labelledby="quiver-title">
+<section class="surf-quiver" data-section="surf-quiver" id="quiver" aria-labelledby="quiver-title">
   <div class="wrap surf-quiver__grid">
-    <div class="surf-quiver__text">
-      <header class="surf-head surf-head--flush">
-        <p class="label">The quiver</p>
-        <h2 class="title" id="quiver-title">Travel light.</h2>
-        <p class="lede">Good boards to rent here, if you would rather not fly with your own.</p>
-      </header>
-      <ul class="surf-boards" role="list" aria-label="Boards to rent">
-        <li><svg class="surf-boards__glyph" style="--gw: 28" viewBox="0 0 28 92" width="28" height="92" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 1C23 1 27 12 27 30V80C27 88 24 91 18 91H10C4 91 1 88 1 80V30C1 12 5 1 14 1Z"/></svg><span>Soft-tops</span></li>
-        <li><svg class="surf-boards__glyph" style="--gw: 20" viewBox="0 0 20 74" width="20" height="74" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 1C15 10 19 24 19 40C19 56 16.5 68 13.5 73H6.5C3.5 68 1 56 1 40C1 24 5 10 10 1Z"/><path d="M10 7V67" opacity=".55"/></svg><span>Shortboards</span></li>
-        <li><svg class="surf-boards__glyph" style="--gw: 24" viewBox="0 0 24 98" width="24" height="98" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1C19 5 23 19 23 40C23 68 19 89 12 97C5 89 1 68 1 40C1 19 5 5 12 1Z"/><path d="M12 7V91" opacity=".55"/></svg><span>Mid-lengths</span></li>
-        <li><svg class="surf-boards__glyph" style="--gw: 26" viewBox="0 0 26 122" width="26" height="122" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 1C21 1 25 14 25 34V94C25 110 20 121 13 121C6 121 1 110 1 94V34C1 14 5 1 13 1Z"/><path d="M13 7V115" opacity=".55"/></svg><span>Longboards</span></li>
-      </ul>
-      <div class="surf-rates">
-        <h3 class="label">Board rental</h3>
-        <dl class="facts surf-rates__list">
-          <div><dt>Per surf session</dt><dd>USD 20++</dd></div>
-          <div><dt>Per day</dt><dd>USD 35++</dd></div>
-          <div><dt>Per week</dt><dd>USD 200++</dd></div>
-        </dl>
-        <p class="surf-rates__note">Per board. Prices in US dollars, plus service charge and GST.</p>
-      </div>
+    <figure class="media surf-quiver__media" style="--ratio: 5 / 4; --focal: 45% 60%" data-reveal data-alt="Row of rental surfboards leaning against a wall under a thatched roof">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/ba0ab3c8-c48b-4052-b1a3-9bc01e45c2ea/SurfboardQuiver.jpeg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/ba0ab3c8-c48b-4052-b1a3-9bc01e45c2ea/SurfboardQuiver.jpeg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/ba0ab3c8-c48b-4052-b1a3-9bc01e45c2ea/SurfboardQuiver.jpeg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/ba0ab3c8-c48b-4052-b1a3-9bc01e45c2ea/SurfboardQuiver.jpeg?format=1500w 1500w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, calc(100vw - 36px)" width="2500" height="1875" alt="Row of rental surfboards leaning against a wall under a thatched roof" loading="lazy" decoding="async">
+</figure>
+    <div class="surf-quiver__body">
+      <p class="eyebrow">Board rental</p>
+      <h2 class="title" id="quiver-title">Travel light.</h2>
+      <p class="surf-quiver__lede">Good-quality soft-tops, shortboards, mid-lengths and longboards, if you would rather not fly with your own.</p>
+      <dl class="surf-rates">
+        <div><dt>Per surf session</dt><dd>USD 20++</dd></div>
+        <div><dt>Per day</dt><dd>USD 35++</dd></div>
+        <div><dt>Per week</dt><dd>USD 200++</dd></div>
+      </dl>
+      <p class="surf-rates__note">Per board. Prices in US dollars, subject to service charge and GST.</p>
       <div class="surf-quiver__actions">
-        <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="extras" data-extra="surfboard">Add a surfboard <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-        <a class="link" href="https://www.ayadamaldives.com/s/SURF-PRICE-LIST-2026.pdf" target="_blank" rel="noopener">Surf price list 2026, PDF <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="extras" data-extra="surfboard">Add a surfboard <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="link ext" href="https://www.ayadamaldives.com/s/SURF-PRICE-LIST-2026.pdf" target="_blank" rel="noopener">Surf Club menu, PDF<span class="visually-hidden">, guided sessions, lessons and board rental</span></a>
       </div>
     </div>
-    <div class="surf-quiver__side">
-      <figure class="media r-lg surf-quiver__media" style="--focal: 45% 60%" data-reveal data-alt="Row of rental surfboards leaning against a wall under a thatched roof">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/ba0ab3c8-c48b-4052-b1a3-9bc01e45c2ea/SurfboardQuiver.jpeg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/ba0ab3c8-c48b-4052-b1a3-9bc01e45c2ea/SurfboardQuiver.jpeg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/ba0ab3c8-c48b-4052-b1a3-9bc01e45c2ea/SurfboardQuiver.jpeg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/ba0ab3c8-c48b-4052-b1a3-9bc01e45c2ea/SurfboardQuiver.jpeg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/ba0ab3c8-c48b-4052-b1a3-9bc01e45c2ea/SurfboardQuiver.jpeg?format=1500w 1500w" sizes="(min-width: 1440px) 660px, (min-width: 900px) 46vw, calc(100vw - 36px)" width="2500" height="1875" alt="Row of rental surfboards leaning against a wall under a thatched roof" loading="lazy" decoding="async">
-        </figure>
-      <aside class="surf-travel" aria-labelledby="travel-title">
-        <h3 class="surf-travel__title" id="travel-title">Bringing your own board</h3>
-        <ul class="surf-travel__list" role="list">
-          <li>Boards over 7 feet are not allowed on domestic flights.</li>
-          <li>Boards on domestic flights cost extra.</li>
-          <li>Let us know if you plan to bring yours.</li>
-        </ul>
-      </aside>
+  </div>
+  <div class="wrap surf-quiver__grid surf-quiver__grid--travel">
+    <div class="surf-quiver__body surf-travel">
+      <p class="eyebrow">Before you fly</p>
+      <h3 class="subtitle surf-travel__title" id="travel-title">Bringing your own board</h3>
+      <ul class="surf-travel__list" role="list" aria-labelledby="travel-title">
+        <li>Boards over 7 feet are not allowed on domestic flights, because of luggage size restrictions.</li>
+        <li>Surfboards on domestic flights incur additional costs.</li>
+        <li>Let us know if you plan to bring your board.</li>
+      </ul>
+      <p><a class="link" href="contact.html#enquiry">Tell us before you travel <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></p>
     </div>
+    <figure class="media surf-travel__media" style="--ratio: 3 / 2; --focal: 50% 55%" data-reveal data-alt="Two surfers cycling along a palm-lined island path with boards under their arms">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742427083-NZN0AMIPE2S3R5G6DIT4/GeneralBiking+1.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742427083-NZN0AMIPE2S3R5G6DIT4/GeneralBiking+1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742427083-NZN0AMIPE2S3R5G6DIT4/GeneralBiking+1.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1733742427083-NZN0AMIPE2S3R5G6DIT4/GeneralBiking+1.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, calc(100vw - 36px)" width="2500" height="1667" alt="Two surfers cycling along a palm-lined island path with boards under their arms" loading="lazy" decoding="async">
+</figure>
   </div>
 </section>
 
-<section class="surf-report section" data-section="surf-report" id="report" aria-labelledby="report-title">
+<section class="surf-report section-card surface-limestone" data-section="surf-report" id="report" aria-labelledby="report-title">
   <div class="wrap surf-report__grid">
     <div class="surf-report__text">
-      <header class="surf-head surf-head--flush">
-        <p class="label">Surf report</p>
-        <h2 class="title" id="report-title">Follow the swell.</h2>
-      </header>
-      <p class="surf-report__lead">Surf report on Instagram</p>
-      <a class="surf-handle" href="https://www.instagram.com/ayadamaldivessurf/" target="_blank" rel="noopener"><span>@ayadamaldivessurf</span><svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+      <p class="eyebrow">Surf report</p>
+      <h2 class="title" id="report-title">Follow the swell.</h2>
+      <p class="surf-report__line">Ongoing surf updates and conditions, on Instagram.</p>
+      <a class="surf-handle ext" href="https://www.instagram.com/ayadamaldivessurf/" target="_blank" rel="noopener"><span>@ayadamaldivessurf</span><span class="visually-hidden"> on Instagram</span></a>
+      <p class="surf-report__ask"><a class="link" href="contact.html#enquiry">Ask the surf team <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></p>
     </div>
     <a class="surf-story" href="https://www.ayadamaldives.com/new-blog/2026/9/11/riding-the-perfect-waves-of-the-southern-maldives-surfing-at-ayada-maldives" target="_blank" rel="noopener">
-      <figure class="media r-lg surf-story__media" style="--ratio: 3 / 2; --focal: 50% 52%" data-reveal data-alt="Surfer in a yellow rash vest carving across a clear turquoise wave off a palm-lined island">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/69aed166-25cc-42d2-9503-72600205e010/surf.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/69aed166-25cc-42d2-9503-72600205e010/surf.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/69aed166-25cc-42d2-9503-72600205e010/surf.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/69aed166-25cc-42d2-9503-72600205e010/surf.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/69aed166-25cc-42d2-9503-72600205e010/surf.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 560px, (min-width: 900px) 40vw, calc(100vw - 36px)" width="2000" height="1334" alt="Surfer in a yellow rash vest carving across a clear turquoise wave off a palm-lined island" loading="lazy" decoding="async">
-        </figure>
-      <span class="surf-story__meta label">Get inspired, 11 September 2026</span>
-      <span class="surf-story__title subtitle">Riding the perfect waves of the southern Maldives</span>
-      <span class="surf-story__more">Read the story <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></span><span class="visually-hidden"> (opens in a new tab)</span>
+      <span class="media surf-story__media" style="--ratio: 3 / 2; --focal: 50% 52%" data-reveal data-alt="Surfer in a yellow rash vest carving across a clear turquoise wave off a palm-lined island">
+  <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/69aed166-25cc-42d2-9503-72600205e010/surf.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/69aed166-25cc-42d2-9503-72600205e010/surf.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/69aed166-25cc-42d2-9503-72600205e010/surf.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/69aed166-25cc-42d2-9503-72600205e010/surf.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 620px, (min-width: 900px) 44vw, calc(100vw - 72px)" width="2000" height="1334" alt="Surfer in a yellow rash vest carving across a clear turquoise wave off a palm-lined island" loading="lazy" decoding="async">
+</span>
+      <span class="surf-story__meta">Get Inspired <span aria-hidden="true">·</span> 11 September 2026</span>
+      <span class="surf-story__title">Riding the perfect waves of the southern Maldives</span>
+      <span class="surf-story__more">Read the story <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span><span class="visually-hidden"> (opens in a new tab)</span>
     </a>
   </div>
 </section>
@@ -456,76 +462,76 @@
 <footer class="site-footer" id="site-index">
   <div class="site-footer__card">
     <div class="site-footer__top">
-      <div class="stack" style="--stack: 10px">
-        <p class="subtitle">Ayada Maldives</p>
-        <p class="muted small">Magudhuva Island, Gaafu Dhaalu Atoll, Republic of Maldives</p>
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="index.html"><span class="site-logo"></span><span class="visually-hidden">Ayada Maldives, home</span></a>
+        <address>Magudhuva Island, Gaafu Dhaalu Atoll<br>Republic of Maldives<br><a href="tel:+9606844444">+960 684 4444</a><br><a href="mailto:info@ayadamaldives.com">info@ayadamaldives.com</a></address>
+        <div><a class="pill pill--light" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open>Book your stay</a></div>
       </div>
-      <div class="cluster">
-        <a class="pill" href="tel:+9606844444">+960 684 4444</a>
-        <a class="pill" href="mailto:info@ayadamaldives.com">info@ayadamaldives.com</a>
-        <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open>Reserve</a>
+      <nav class="site-footer__cols" aria-label="Site index">
+        <div>
+          <h2>Stay</h2>
+          <ul role="list">
+            <li><a href="villas.html" data-nav="villas">Villas &amp; Suites</a></li>
+            <li><a href="dining.html" data-nav="dining">Dining</a></li>
+            <li><a href="dining.html#all-inclusive">All-Inclusive</a></li>
+            <li><a href="surf.html" data-nav="surf" aria-current="page">Surf</a></li>
+            <li><a href="island.html#activities" data-nav="island">Activities</a></li>
+            <li><a href="island.html#spa">AySpa</a></li>
+            <li><a href="island.html#weddings">Weddings</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Plan</h2>
+          <ul role="list">
+            <li><a href="island.html#festive">Festive 2026</a></li>
+            <li><a href="island.html#offers">Offers</a></li>
+            <li><a href="contact.html#getting-here">Getting here</a></li>
+            <li><a href="island.html#map">Resort map</a></li>
+            <li><a href="island.html#gallery">Gallery</a></li>
+            <li><a href="contact.html" data-nav="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Good to know</h2>
+          <ul role="list">
+            <li><a class="ext" href="https://www.ayadamaldives.com/s/Safety-Information.pdf" target="_blank" rel="noopener">Safety information</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/terms-conditions" target="_blank" rel="noopener">Terms and conditions</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/privacy-policy" target="_blank" rel="noopener">Privacy policy</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/careers" target="_blank" rel="noopener">Careers</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/amp" target="_blank" rel="noopener">Media enquiries</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/brandambassador" target="_blank" rel="noopener">Brand ambassador programme</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/travel-agent-partners" target="_blank" rel="noopener">Travel agents</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul role="list">
+            <li><a class="ext" href="https://www.instagram.com/ayadamaldivesresort/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a class="ext" href="https://www.instagram.com/ayadamaldivessurf/" target="_blank" rel="noopener">Surf on Instagram</a></li>
+            <li><a class="ext" href="https://www.facebook.com/ayada" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a class="ext" href="https://x.com/ayadamaldives" target="_blank" rel="noopener">X</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer__row">
+      <div class="site-footer__apps" aria-label="The Ayada app">
+        <a href="https://apps.apple.com/tr/app/ayada-maldives/id1457200466" target="_blank" rel="noopener"><img src="assets/app-store-badge.svg" width="120" height="40" alt="Download the Ayada app on the App Store" loading="lazy"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.ayada.hotelapp" target="_blank" rel="noopener"><img class="gp" src="assets/google-play-badge.png" width="150" height="58" alt="Get the Ayada app on Google Play" loading="lazy"></a>
+      </div>
+      <div class="site-footer__social">
+        <a href="https://www.instagram.com/ayadamaldivesresort/" target="_blank" rel="noopener" aria-label="Ayada Maldives on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.facebook.com/ayada" target="_blank" rel="noopener" aria-label="Ayada Maldives on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21h3z"/></svg></a>
+        <a href="https://x.com/ayadamaldives" target="_blank" rel="noopener" aria-label="Ayada Maldives on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3.5h3l-6.6 7.5 7.7 9.5h-6l-4.7-6.1-5.4 6.1h-3l7-8L2.5 3.5h6.2l4.3 5.6 4.8-5.6zm-1 15.3h1.7L7.3 5.1H5.5l11.3 13.7z"/></svg></a>
       </div>
     </div>
-    <nav class="site-footer__cols" aria-label="Site index">
-      <div>
-        <h2>Stay</h2>
-        <ul role="list">
-          <li><a href="villas.html" data-nav="villas">Villas &amp; Suites</a></li>
-          <li><a href="dining.html" data-nav="dining">Dining</a></li>
-          <li><a href="dining.html#all-inclusive">All-Inclusive</a></li>
-          <li><a href="surf.html" data-nav="surf" aria-current="page">Surf</a></li>
-          <li><a href="island.html#activities" data-nav="island">Activities</a></li>
-          <li><a href="island.html#spa">AySpa</a></li>
-          <li><a href="island.html#weddings">Weddings</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Plan</h2>
-        <ul role="list">
-          <li><a href="island.html#festive">Festive 2026</a></li>
-          <li><a href="island.html#offers">Offers</a></li>
-          <li><a href="contact.html#getting-here">Getting here</a></li>
-          <li><a href="island.html#map">Resort map</a></li>
-          <li><a href="island.html#gallery">Gallery</a></li>
-          <li><a href="contact.html" data-nav="contact">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Good to know</h2>
-        <ul role="list">
-          <li><a class="ext" href="https://www.ayadamaldives.com/s/Safety-Information.pdf" target="_blank" rel="noopener">Safety information</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/terms-conditions" target="_blank" rel="noopener">Terms and conditions</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/privacy-policy" target="_blank" rel="noopener">Privacy policy</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/careers" target="_blank" rel="noopener">Careers</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/amp" target="_blank" rel="noopener">Media enquiries</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/brandambassador" target="_blank" rel="noopener">Brand ambassador programme</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/travel-agent-partners" target="_blank" rel="noopener">Travel agents</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Follow</h2>
-        <ul role="list">
-          <li><a class="ext" href="https://www.instagram.com/ayadamaldivesresort/" target="_blank" rel="noopener">Instagram @ayadamaldivesresort</a></li>
-          <li><a class="ext" href="https://www.instagram.com/ayadamaldivessurf/" target="_blank" rel="noopener">Surf @ayadamaldivessurf</a></li>
-          <li><a class="ext" href="https://www.facebook.com/ayada" target="_blank" rel="noopener">Facebook</a></li>
-          <li><a class="ext" href="https://x.com/ayadamaldives" target="_blank" rel="noopener">X</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>The Ayada app</h2>
-        <ul role="list">
-          <li><a class="ext" href="https://apps.apple.com/tr/app/ayada-maldives/id1457200466" target="_blank" rel="noopener">App Store, for iPhone</a></li>
-          <li><a class="ext" href="https://play.google.com/store/apps/details?id=com.ayada.hotelapp" target="_blank" rel="noopener">Google Play, for Android</a></li>
-        </ul>
-      </div>
-    </nav>
     <div class="site-footer__base">
       <p>Concept by Dheemi Studio. Not the official website of Ayada Maldives. Photos: Ayada Maldives.</p>
       <a class="ext" href="https://www.ayadamaldives.com/" target="_blank" rel="noopener">The official website</a>
     </div>
   </div>
 </footer>
-<aside aria-label="Reserve"><a class="pill pill--brass reserve-pill" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-reserve-pill>Reserve</a></aside>
+<aside aria-label="Reserve"><a class="pill pill--brass reserve-pill" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-reserve-pill>Book your stay</a></aside>
 <!-- /shell:footer -->
 <!-- shell:scripts -->
 <script src="vendor/gsap.min.js" defer></script>

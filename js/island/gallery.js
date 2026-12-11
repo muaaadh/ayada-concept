@@ -1,46 +1,50 @@
-/* Island page, gallery: twelve of Ayada's own photos in justified rows (CSS),
-   and a rounded lightbox: a native <dialog> opened with openDialog, prev/next round
-   buttons, arrow keys, swipe, Esc (site.js), alt text as caption, "3 of 12". */
+/* Island page, gallery: Ayada's own photos in an editorial mosaic (CSS), and a rounded
+   lightbox: a native <dialog> opened with openDialog, prev/next round buttons, arrow keys,
+   Home/End, swipe, Esc (site.js), the alt text as caption and "3 of 11".
+   The photo list is read from the tiles themselves, so markup and viewer never disagree. */
 import { openDialog } from '../site.js';
-import { gallery, src, srcset } from '../data.js';
 
-const WIDTHS = [750, 1000, 1500, 2500];
+const SIZES = '(min-width: 760px) 86vw, 100vw';
 
 export function init(section) {
   const dlg = section.querySelector('#gallery-lightbox');
   const items = [...section.querySelectorAll('[data-gallery-index]')];
   if (!dlg || !items.length) return;
 
+  const photos = items.map((a) => {
+    const img = a.querySelector('img');
+    return { href: a.href, srcset: img?.getAttribute('srcset') || '', alt: img?.alt || '', w: Number(img?.getAttribute('width')) || 0, h: Number(img?.getAttribute('height')) || 0 };
+  });
+  const total = photos.length;
+
   const stage = dlg.querySelector('[data-lb-stage]');
   const layers = [...dlg.querySelectorAll('[data-lb-img]')];
   const caption = dlg.querySelector('[data-lb-caption]');
   const count = dlg.querySelector('[data-lb-count]');
   const status = dlg.querySelector('[data-lb-status]');
-  const total = gallery.length;
   let index = 0;
   let front = 0;
 
   const preload = (n) => {
-    const p = gallery[(n + total) % total];
+    const p = photos[(n + total) % total];
     const im = new Image();
-    im.sizes = '(min-width: 760px) 86vw, 100vw';
-    im.srcset = srcset(p, WIDTHS);
-    im.src = src(p, 1500);
+    im.sizes = SIZES;
+    im.srcset = p.srcset;
+    im.src = p.href;
   };
 
   const show = (n, { instant = false } = {}) => {
     index = (n + total) % total;
     const want = index;
-    const photo = gallery[index];
+    const p = photos[index];
     const next = layers[instant ? front : 1 - front];
     const prev = layers[instant ? 1 - front : front];
     next.classList.remove('is-active');
-    next.alt = photo.alt;
-    next.width = photo.w;
-    next.height = photo.h;
-    next.sizes = '(min-width: 760px) 86vw, 100vw';
-    next.srcset = srcset(photo, WIDTHS);
-    next.src = src(photo, 1500);
+    next.alt = p.alt;
+    if (p.w && p.h) { next.width = p.w; next.height = p.h; }
+    next.sizes = SIZES;
+    next.srcset = p.srcset;
+    next.src = p.href;
     const reveal = () => {
       if (index !== want) return;
       prev.classList.remove('is-active');
@@ -50,22 +54,22 @@ export function init(section) {
     };
     (next.decode ? next.decode() : Promise.resolve()).then(reveal, reveal);
     front = layers.indexOf(next);
-    caption.textContent = photo.alt;
+    caption.textContent = p.alt;
     count.textContent = `${index + 1} of ${total}`;
-    status.textContent = `Photo ${index + 1} of ${total}. ${photo.alt}`;
+    status.textContent = `Photo ${index + 1} of ${total}. ${p.alt}`;
     preload(index + 1);
     preload(index - 1);
   };
 
   // Tiles: plain links to the full photo without JS; with JS they open the viewer
-  items.forEach((a) => {
+  items.forEach((a, i) => {
     a.setAttribute('aria-haspopup', 'dialog');
     a.setAttribute('aria-controls', dlg.id);
     a.addEventListener('click', (e) => {
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
       e.preventDefault();
       layers.forEach((l) => l.classList.remove('is-active'));
-      show(Number(a.dataset.galleryIndex) || 0, { instant: true });
+      show(i, { instant: true });
       openDialog(dlg, a);
     });
     a.addEventListener('keydown', (e) => {

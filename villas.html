@@ -5,11 +5,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#F7F2EA">
+<meta name="theme-color" content="#FFFAF0">
 <meta name="author" content="Dheemi Studio (concept)">
 <script>document.documentElement.classList.replace('no-js','js');if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('reduced');</script>
 <link rel="preconnect" href="https://images.squarespace-cdn.com">
-<link rel="preload" href="fonts/gambetta-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/julius-sans-one-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/booking.css" media="print" onload="this.media='all'">
@@ -19,17 +20,29 @@
 <meta name="description" content="Eleven ways to stay at Ayada Maldives: ocean suites, lagoon suites, beach suites and villas, and a garden villa.">
 <link rel="stylesheet" href="css/villas.css">
 </head>
-<body data-page="villas">
+<body class="has-hero" data-page="villas">
 <!-- shell:header -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header" data-header>
   <div class="site-header__bar">
-    <a class="wordmark" href="index.html" data-nav="home" aria-label="Ayada Maldives, home">Ayada</a>
-    <div class="site-header__actions">
-      <button class="round-btn" type="button" data-search-open aria-haspopup="dialog" aria-controls="search" aria-label="Search">
+    <div class="site-header__left">
+      <a class="hdr-menu" href="#site-index" data-menu-open><span class="hdr-menu__lines" aria-hidden="true"></span><span class="hdr-menu__label">Menu</span></a>
+      <nav class="hdr-nav" aria-label="Quick links">
+        <a href="villas.html" data-nav="villas" aria-current="page">Villas</a>
+        <a href="dining.html" data-nav="dining">Dining</a>
+        <a href="island.html#spa">AySpa</a>
+      </nav>
+    </div>
+    <a class="site-logo" href="index.html" data-nav="home"><span class="visually-hidden">Ayada Maldives, home</span></a>
+    <div class="site-header__right">
+      <nav class="hdr-nav" aria-label="More quick links">
+        <a href="surf.html" data-nav="surf">Surf</a>
+        <a href="island.html#offers">Offers</a>
+      </nav>
+      <button class="hdr-icon" type="button" data-search-open aria-haspopup="dialog" aria-controls="search" aria-label="Search">
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="8.75" cy="8.75" r="5.75"/><path d="M13 13l4.25 4.25"/></svg>
       </button>
-      <a class="pill" href="#site-index" data-menu-open>Menu</a>
+      <a class="pill pill--solid pill--book" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open>Book now</a>
     </div>
   </div>
 </header>
@@ -37,7 +50,7 @@
 <dialog class="menu-sheet" id="menu" aria-label="Menu">
   <div class="menu-sheet__inner" data-lenis-prevent>
     <div class="menu-sheet__top">
-      <a class="wordmark" href="index.html" aria-label="Ayada Maldives, home">Ayada</a>
+      <a class="site-logo" href="index.html"><span class="visually-hidden">Ayada Maldives, home</span></a>
       <button class="round-btn" type="button" data-dialog-close aria-label="Close menu">
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
       </button>
@@ -165,684 +178,499 @@
 </dialog>
 <!-- /shell:header -->
 <main id="main">
-<section class="villas-finder" data-section="finder" id="finder" aria-labelledby="villas-title">
-  <div class="wrap">
-    <div class="villas-intro">
-      <div class="villas-intro__text">
-        <p class="label label--brass">Villas &amp; Suites</p>
-        <h1 class="display villas-intro__title" id="villas-title">Eleven ways <span class="villas-intro__line2">to stay.</span></h1>
-        <p class="lede villas-intro__lede">By the lagoon, on the sand or deep in the garden.</p>
-      </div>
-      <figure class="media arch villas-arch" style="--focal: 50% 62%" data-reveal="arch" data-alt="Woman in a white robe beside a lit private plunge pool under palms at twilight">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1571636578781-JZBTHIWTCMPZOO4HP3W7/1.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1571636578781-JZBTHIWTCMPZOO4HP3W7/1.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1571636578781-JZBTHIWTCMPZOO4HP3W7/1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1571636578781-JZBTHIWTCMPZOO4HP3W7/1.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1571636578781-JZBTHIWTCMPZOO4HP3W7/1.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 420px, (min-width: 900px) 30vw, 80vw" width="2500" height="3125" alt="Woman in a white robe beside a lit private plunge pool under palms at twilight" fetchpriority="high" decoding="async">
-      </figure>
-      <div class="villas-tools">
-        <div class="villas-chips" role="group" aria-label="Show villas">
-        <button class="chip villas-chip" type="button" data-filter="all" aria-pressed="true">All<span class="villas-chip__n"><span class="visually-hidden">, </span>11</span></button>
-        <button class="chip villas-chip" type="button" data-filter="water" aria-pressed="false">Over water<span class="villas-chip__n"><span class="visually-hidden">, </span>6</span></button>
-        <button class="chip villas-chip" type="button" data-filter="beach" aria-pressed="false">On the beach<span class="villas-chip__n"><span class="visually-hidden">, </span>4</span></button>
-        <button class="chip villas-chip" type="button" data-filter="garden" aria-pressed="false">In the garden<span class="villas-chip__n"><span class="visually-hidden">, </span>1</span></button>
-        <button class="chip villas-chip" type="button" data-filter="two" aria-pressed="false">Two bedrooms<span class="villas-chip__n"><span class="visually-hidden">, </span>3</span></button>
-        <button class="chip villas-chip" type="button" data-filter="family" aria-pressed="false">Family<span class="villas-chip__n"><span class="visually-hidden">, </span>3</span></button>
-        </div>
-        <p class="label villas-count" data-villas-status aria-live="polite">Showing all 11</p>
-      </div>
-    </div>
-    <div class="villas-all" id="all">
-      <h2 class="visually-hidden" id="all-title">All villas and suites</h2>
-      <ul class="villas-index" role="list" aria-labelledby="all-title">
-      <li class="villas-card" data-wake="water" data-beds="2" data-family="false">
-        <a class="villas-card__link" href="#ayada-royal-ocean-suite">
-          <span class="media r-md villas-card__media" style="--focal: 52% 68%"><img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=750w 750w" sizes="(min-width: 1440px) 320px, (min-width: 1200px) 23vw, (min-width: 1000px) 31vw, (min-width: 600px) 46vw, 112px" width="2500" height="1545" alt="" loading="lazy" decoding="async"></span>
-          <span class="villas-card__body">
-            <span class="villas-card__name">Ayada Royal Ocean Suite</span>
-            <span class="villas-card__meta">318 sqm<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>Two bedrooms</span>
-            <span class="villas-card__line">At the edge of the jetty, with an upper terrace on the ocean.</span>
-            <span class="villas-card__tags"><span class="villas-card__tagrow"><span class="villas-card__tag">Over water</span><span class="visually-hidden">, </span><span class="villas-card__tag">Private pool</span><span class="visually-hidden">, </span><span class="villas-card__tag">Glass floors</span></span></span>
-          </span>
-        </a>
-      </li>
-      <li class="villas-card" data-wake="water" data-beds="2" data-family="true">
-        <a class="villas-card__link" href="#sunset-family-ocean-suite">
-          <span class="media r-md villas-card__media" style="--focal: 55% 60%"><img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=750w 750w" sizes="(min-width: 1440px) 320px, (min-width: 1200px) 23vw, (min-width: 1000px) 31vw, (min-width: 600px) 46vw, 112px" width="2500" height="1664" alt="" loading="lazy" decoding="async"></span>
-          <span class="villas-card__body">
-            <span class="villas-card__name">Sunset Family Ocean Suite</span>
-            <span class="villas-card__meta">172 sqm<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>Two bedrooms</span>
-            <span class="villas-card__line">Two bedrooms facing west, with steps into the lagoon.</span>
-            <span class="villas-card__tags"><span class="villas-card__tagrow"><span class="villas-card__tag">Over water</span><span class="visually-hidden">, </span><span class="villas-card__tag">Private pool</span><span class="visually-hidden">, </span><span class="villas-card__tag">Family</span></span></span>
-          </span>
-        </a>
-      </li>
-      <li class="villas-card" data-wake="water" data-beds="1" data-family="false">
-        <a class="villas-card__link" href="#sunset-ocean-suite">
-          <span class="media r-md villas-card__media" style="--focal: 60% 65%"><img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=750w 750w" sizes="(min-width: 1440px) 320px, (min-width: 1200px) 23vw, (min-width: 1000px) 31vw, (min-width: 600px) 46vw, 112px" width="2500" height="1663" alt="" loading="lazy" decoding="async"></span>
-          <span class="villas-card__body">
-            <span class="villas-card__name">Sunset Ocean Suite</span>
-            <span class="villas-card__meta">172 sqm<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>One bedroom</span>
-            <span class="villas-card__line">A glass floor in the living room, the horizon ahead.</span>
-            <span class="villas-card__tags"><span class="villas-card__tagrow"><span class="villas-card__tag">Over water</span><span class="visually-hidden">, </span><span class="villas-card__tag">Private pool</span><span class="visually-hidden">, </span><span class="villas-card__tag">Three hammocks</span></span></span>
-          </span>
-        </a>
-      </li>
-      <li class="villas-card" data-wake="water" data-beds="1" data-family="true">
-        <a class="villas-card__link" href="#sunset-family-lagoon-suite">
-          <span class="media r-md villas-card__media" style="--focal: 45% 70%"><img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=750w 750w" sizes="(min-width: 1440px) 320px, (min-width: 1200px) 23vw, (min-width: 1000px) 31vw, (min-width: 600px) 46vw, 112px" width="2500" height="1664" alt="" loading="lazy" decoding="async"></span>
-          <span class="villas-card__body">
-            <span class="villas-card__name">Sunset Family Lagoon Suite</span>
-            <span class="villas-card__meta">156 sqm<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>One bedroom</span>
-            <span class="villas-card__line">A terrace over the lagoon, and two single beds for the children.</span>
-            <span class="villas-card__tags"><span class="villas-card__tagrow"><span class="villas-card__tag">By the lagoon</span><span class="visually-hidden">, </span><span class="villas-card__tag">Private pool</span><span class="visually-hidden">, </span><span class="villas-card__tag">Family</span></span></span>
-          </span>
-        </a>
-      </li>
-      <li class="villas-card" data-wake="water" data-beds="1" data-family="false">
-        <a class="villas-card__link" href="#sunset-lagoon-suite">
-          <span class="media r-md villas-card__media" style="--focal: 65% 60%"><img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=750w 750w" sizes="(min-width: 1440px) 320px, (min-width: 1200px) 23vw, (min-width: 1000px) 31vw, (min-width: 600px) 46vw, 112px" width="2500" height="1666" alt="" loading="lazy" decoding="async"></span>
-          <span class="villas-card__body">
-            <span class="villas-card__name">Sunset Lagoon Suite</span>
-            <span class="villas-card__meta">156 sqm<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>One bedroom</span>
-            <span class="villas-card__line">A garden behind, the lagoon in front.</span>
-            <span class="villas-card__tags"><span class="villas-card__tagrow"><span class="villas-card__tag">By the lagoon</span><span class="visually-hidden">, </span><span class="villas-card__tag">Private pool</span><span class="visually-hidden">, </span><span class="villas-card__tag">Swing sofa</span></span></span>
-          </span>
-        </a>
-      </li>
-      <li class="villas-card" data-wake="beach" data-beds="2" data-family="true">
-        <a class="villas-card__link" href="#beach-family-suite">
-          <span class="media r-md villas-card__media" style="--focal: 60% 55%"><img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=750w 750w" sizes="(min-width: 1440px) 320px, (min-width: 1200px) 23vw, (min-width: 1000px) 31vw, (min-width: 600px) 46vw, 112px" width="2500" height="1664" alt="" loading="lazy" decoding="async"></span>
-          <span class="villas-card__body">
-            <span class="villas-card__name">Beach Family Suite</span>
-            <span class="villas-card__meta">115 + 103 sqm<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>Two bedrooms</span>
-            <span class="villas-card__line">A Beach Suite and a Beach Villa, joined by a door.</span>
-            <span class="villas-card__tags"><span class="villas-card__tagrow"><span class="villas-card__tag">On the beach</span><span class="visually-hidden">, </span><span class="villas-card__tag">Two plunge pools</span><span class="visually-hidden">, </span><span class="villas-card__tag">Family</span></span></span>
-          </span>
-        </a>
-      </li>
-      <li class="villas-card" data-wake="beach" data-beds="1" data-family="false">
-        <a class="villas-card__link" href="#sunset-beach-suite">
-          <span class="media r-md villas-card__media" style="--focal: 45% 60%"><img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=750w 750w" sizes="(min-width: 1440px) 320px, (min-width: 1200px) 23vw, (min-width: 1000px) 31vw, (min-width: 600px) 46vw, 112px" width="2500" height="1664" alt="" loading="lazy" decoding="async"></span>
-          <span class="villas-card__body">
-            <span class="villas-card__name">Sunset Beach Suite</span>
-            <span class="villas-card__meta">137 sqm<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>One bedroom</span>
-            <span class="villas-card__line">On the side of the island with the finest sunsets.</span>
-            <span class="villas-card__tags"><span class="villas-card__tagrow"><span class="villas-card__tag">On the beach</span><span class="visually-hidden">, </span><span class="villas-card__tag">Plunge pool</span><span class="visually-hidden">, </span><span class="villas-card__tag">Large veranda</span></span></span>
-          </span>
-        </a>
-      </li>
-      <li class="villas-card" data-wake="beach" data-beds="1" data-family="false">
-        <a class="villas-card__link" href="#beach-suite">
-          <span class="media r-md villas-card__media" style="--focal: 60% 50%"><img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=750w 750w" sizes="(min-width: 1440px) 320px, (min-width: 1200px) 23vw, (min-width: 1000px) 31vw, (min-width: 600px) 46vw, 112px" width="2500" height="1664" alt="" loading="lazy" decoding="async"></span>
-          <span class="villas-card__body">
-            <span class="villas-card__name">Beach Suite</span>
-            <span class="villas-card__meta">115 sqm<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>One bedroom</span>
-            <span class="villas-card__line">White sand at the door, a plunge pool in the garden.</span>
-            <span class="villas-card__tags"><span class="villas-card__tagrow"><span class="villas-card__tag">On the beach</span><span class="visually-hidden">, </span><span class="villas-card__tag">Plunge pool</span><span class="visually-hidden">, </span><span class="villas-card__tag">Outdoor shower</span></span></span>
-          </span>
-        </a>
-      </li>
-      <li class="villas-card" data-wake="water" data-beds="1" data-family="false">
-        <a class="villas-card__link" href="#ocean-villa">
-          <span class="media r-md villas-card__media" style="--focal: 50% 60%"><img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=750w 750w" sizes="(min-width: 1440px) 320px, (min-width: 1200px) 23vw, (min-width: 1000px) 31vw, (min-width: 600px) 46vw, 112px" width="2500" height="1664" alt="" loading="lazy" decoding="async"></span>
-          <span class="villas-card__body">
-            <span class="villas-card__name">Ocean Villa</span>
-            <span class="villas-card__meta">108 sqm<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>One bedroom</span>
-            <span class="villas-card__line">Poised over the lagoon, with an uninterrupted horizon.</span>
-            <span class="villas-card__tags"><span class="villas-card__tagrow"><span class="villas-card__tag">Over water</span><span class="visually-hidden">, </span><span class="villas-card__tag">Private pool</span><span class="visually-hidden">, </span><span class="villas-card__tag">Ocean hammocks</span></span></span>
-          </span>
-        </a>
-      </li>
-      <li class="villas-card" data-wake="beach" data-beds="1" data-family="false">
-        <a class="villas-card__link" href="#beach-villa">
-          <span class="media r-md villas-card__media" style="--focal: 45% 70%"><img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=750w 750w" sizes="(min-width: 1440px) 320px, (min-width: 1200px) 23vw, (min-width: 1000px) 31vw, (min-width: 600px) 46vw, 112px" width="2500" height="1664" alt="" loading="lazy" decoding="async"></span>
-          <span class="villas-card__body">
-            <span class="villas-card__name">Beach Villa</span>
-            <span class="villas-card__meta">103 sqm<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>One bedroom</span>
-            <span class="villas-card__line">A pool of its own, a few steps from the sand.</span>
-            <span class="villas-card__tags"><span class="villas-card__tagrow"><span class="villas-card__tag">On the beach</span><span class="visually-hidden">, </span><span class="villas-card__tag">Private pool</span><span class="visually-hidden">, </span><span class="villas-card__tag">Secluded garden</span></span></span>
-          </span>
-        </a>
-      </li>
-      <li class="villas-card" data-wake="garden" data-beds="1" data-family="false">
-        <a class="villas-card__link" href="#garden-villa">
-          <span class="media r-md villas-card__media" style="--focal: 45% 50%"><img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=750w 750w" sizes="(min-width: 1440px) 320px, (min-width: 1200px) 23vw, (min-width: 1000px) 31vw, (min-width: 600px) 46vw, 112px" width="2500" height="1667" alt="" loading="lazy" decoding="async"></span>
-          <span class="villas-card__body">
-            <span class="villas-card__name">Garden Villa</span>
-            <span class="villas-card__meta">101 sqm<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>One bedroom</span>
-            <span class="villas-card__line">Tucked into the green, steps from everything.</span>
-            <span class="villas-card__tags"><span class="villas-card__tagrow"><span class="villas-card__tag">In the garden</span><span class="visually-hidden">, </span><span class="villas-card__tag">Large terrace</span><span class="visually-hidden">, </span><span class="villas-card__tag">Outdoor shower</span></span></span>
-          </span>
-        </a>
-      </li>
-      </ul>
-    </div>
+<section class="page-hero villas-hero" data-section="hero" id="overview" aria-labelledby="villas-title">
+  <figure class="media page-hero__media" style="--focal: 55% 45%" data-alt="Top-down drone view of thatched water villas on boardwalks over a turquoise reef">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1560572719169-34WJRBA7I9SJ1NV3FBA9/Villa.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1560572719169-34WJRBA7I9SJ1NV3FBA9/Villa.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1560572719169-34WJRBA7I9SJ1NV3FBA9/Villa.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1560572719169-34WJRBA7I9SJ1NV3FBA9/Villa.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1560572719169-34WJRBA7I9SJ1NV3FBA9/Villa.jpg?format=2500w 2500w" sizes="100vw" width="2500" height="1404" alt="Top-down drone view of thatched water villas on boardwalks over a turquoise reef" fetchpriority="high" decoding="async">
+        </figure>
+  <div class="page-hero__text">
+    <p class="eyebrow">Villas &amp; Suites</p>
+    <h1 class="display" id="villas-title">Eleven ways to stay.</h1>
+    <p class="lede">Over the water, on the sand or deep in the garden.</p>
   </div>
 </section>
-<section class="villas-villa villas-villa--wide" data-section="villa" data-villa="ayada-royal-ocean-suite" id="ayada-royal-ocean-suite" aria-labelledby="ayada-royal-ocean-suite-title">
-  <div class="wrap">
-    <div class="villas-villa__grid">
-      <figure class="media r-lg villas-villa__hero" style="--focal: 52% 68%" data-reveal data-alt="Aerial view of the Royal Ocean Suite and its long private pool at the fork of the jetty, water villas lining the lagoon behind">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 1330px, 94vw" width="2500" height="1545" alt="Aerial view of the Royal Ocean Suite and its long private pool at the fork of the jetty, water villas lining the lagoon behind" loading="lazy" decoding="async">
-      </figure>
-      <div class="villas-villa__second-wrap">
-        <figure class="media r-lg villas-villa__second" style="--focal: 45% 55%" data-reveal="soft" data-alt="Royal Ocean Suite terrace at sunset with a teak dining table, orange-cushioned sofa and rope net over the open ocean">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533274181255-U37GR1PNTQ7FSAHUDSP4/Ayada+Maldives+Villas+ROYAL+OCEAN+SUITE+%286%29.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533274181255-U37GR1PNTQ7FSAHUDSP4/Ayada+Maldives+Villas+ROYAL+OCEAN+SUITE+%286%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533274181255-U37GR1PNTQ7FSAHUDSP4/Ayada+Maldives+Villas+ROYAL+OCEAN+SUITE+%286%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533274181255-U37GR1PNTQ7FSAHUDSP4/Ayada+Maldives+Villas+ROYAL+OCEAN+SUITE+%286%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533274181255-U37GR1PNTQ7FSAHUDSP4/Ayada+Maldives+Villas+ROYAL+OCEAN+SUITE+%286%29.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 540px, (min-width: 1000px) 38vw, 52vw" width="2048" height="1368" alt="Royal Ocean Suite terrace at sunset with a teak dining table, orange-cushioned sofa and rope net over the open ocean" loading="lazy" decoding="async">
+
+<section class="villas-finder" data-section="finder" id="finder" aria-labelledby="villas-intro-title">
+  <div class="wrap villas-intro">
+    <p class="eyebrow">Where you wake up</p>
+    <h2 class="title" id="villas-intro-title">Large villas, private pools.</h2>
+    <p class="lede">From the 101 sqm Garden Villa to the two floors of the Ayada Royal Ocean Suite, ten of the eleven have a pool of their own.</p>
+  </div>
+
+  <div class="villas-filter-sentinel" data-filter-sentinel aria-hidden="true"></div>
+  <div class="villas-filter" data-filter-bar>
+    <div class="villas-filter__inner">
+      <div class="tabs villas-filter__tabs" role="group" aria-label="Show villas and suites">
+        <button class="tab villas-filter__btn" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="tab villas-filter__btn" type="button" data-filter="water" aria-pressed="false">Over water</button>
+        <button class="tab villas-filter__btn" type="button" data-filter="beach" aria-pressed="false">On the beach</button>
+        <button class="tab villas-filter__btn" type="button" data-filter="garden" aria-pressed="false">In the garden</button>
+        <button class="tab villas-filter__btn" type="button" data-filter="two" aria-pressed="false">Two bedrooms</button>
+        <button class="tab villas-filter__btn" type="button" data-filter="family" aria-pressed="false">Family</button>
+      </div>
+    </div>
+    <p class="visually-hidden" data-villas-status aria-live="polite"></p>
+  </div>
+
+  <div class="wrap villas-list" id="all">
+    <h2 class="visually-hidden">All villas and suites</h2>
+
+    <article class="villas-feature" id="ayada-royal-ocean-suite" data-villa-feature data-side="left" data-wake="water" data-beds="2" data-family="false" aria-labelledby="ayada-royal-ocean-suite-title">
+      <div class="villas-feature__photos">
+        <figure class="media villas-feature__hero" style="--focal: 52% 68%" data-reveal data-alt="Aerial view of the Royal Ocean Suite and its long private pool at the fork of the jetty, water villas lining the lagoon behind">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748949151245-H9IU4A2GERX07BDBV3OT/IMG_4292.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 660px, (min-width: 1000px) 46vw, 86vw" width="2500" height="1545" alt="Aerial view of the Royal Ocean Suite and its long private pool at the fork of the jetty, water villas lining the lagoon behind" loading="lazy" decoding="async">
+        </figure>
+        <figure class="media villas-feature__second" style="--focal: 45% 55%" data-reveal="soft" data-alt="Royal Ocean Suite terrace at sunset with a teak dining table, orange-cushioned sofa and rope net over the open ocean">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533274181255-U37GR1PNTQ7FSAHUDSP4/Ayada+Maldives+Villas+ROYAL+OCEAN+SUITE+%286%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533274181255-U37GR1PNTQ7FSAHUDSP4/Ayada+Maldives+Villas+ROYAL+OCEAN+SUITE+%286%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533274181255-U37GR1PNTQ7FSAHUDSP4/Ayada+Maldives+Villas+ROYAL+OCEAN+SUITE+%286%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533274181255-U37GR1PNTQ7FSAHUDSP4/Ayada+Maldives+Villas+ROYAL+OCEAN+SUITE+%286%29.jpg?format=1000w 1000w" sizes="(min-width: 1440px) 330px, (min-width: 1000px) 23vw, 44vw" width="2048" height="1368" alt="Royal Ocean Suite terrace at sunset with a teak dining table, orange-cushioned sofa and rope net over the open ocean" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="villas-villa__text">
-        <div class="villas-villa__head">
-          <p class="villas-villa__kicker"><span class="villas-villa__no" aria-hidden="true">01</span><span class="label label--brass">Over water</span></p>
-          <h2 class="title villas-villa__name" id="ayada-royal-ocean-suite-title">Ayada Royal Ocean Suite</h2>
-          <p class="villas-villa__line">Two floors at the far end of the jetty, glass floors underfoot and a terrace that takes in 180 degrees of ocean.</p>
-        </div>
-        <div class="villas-villa__body">
-          <dl class="facts villas-villa__facts">
-            <div><dt>Size</dt><dd>318 sqm</dd></div>
-            <div><dt>Bedrooms</dt><dd>Two</dd></div>
-            <div><dt>Pool</dt><dd>Private pool</dd></div>
-            <div><dt>Access</dt><dd>Direct lagoon access</dd></div>
-          </dl>
-          <ul class="villas-tags" role="list" aria-label="Features">
-            <li>Two floors</li>
-            <li>Glass floor panels</li>
-            <li>Upper terrace, 180 degree view</li>
-            <li>Hammock</li>
-          </ul>
-          <div class="villas-villa__actions">
-            <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="ayada-royal-ocean-suite">Reserve this villa<span class="visually-hidden">: Ayada Royal Ocean Suite</span></a>
-            <a class="link ext villas-villa__live" href="https://www.ayadamaldives.com/ayada-royal-ocean-suite" target="_blank" rel="noopener">On the official site<span class="visually-hidden">: Ayada Royal Ocean Suite, opens in a new tab</span></a>
-          </div>
+      <div class="villas-feature__text">
+        <p class="eyebrow">Over water</p>
+        <h2 class="villas-feature__name" id="ayada-royal-ocean-suite-title">Ayada Royal Ocean Suite</h2>
+        <dl class="villas-facts">
+          <div><dt>Size</dt><dd>318 sqm</dd></div>
+          <div><dt>Bedrooms</dt><dd>Two</dd></div>
+          <div><dt>Pool</dt><dd>Private</dd></div>
+          <div><dt>Direct access</dt><dd>Lagoon</dd></div>
+        </dl>
+        <p class="villas-feature__line">Two floors at the far end of the jetty, glass floors underfoot and a terrace that takes in 180 degrees of ocean.</p>
+        <ul class="villas-feature__list" role="list" aria-label="Highlights">
+          <li>Two floors and a living room</li>
+          <li>Glass floor panels in the bedroom and living room</li>
+          <li>Upper terrace with a 180 degree view</li>
+          <li>Hammock on the terrace</li>
+          <li>Bath tub, shower and outdoor shower</li>
+        </ul>
+        <div class="villas-feature__actions">
+          <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="ayada-royal-ocean-suite">Book this villa<span class="visually-hidden">: Ayada Royal Ocean Suite</span></a>
+          <a class="pill villas-feature__official" href="https://www.ayadamaldives.com/ayada-royal-ocean-suite" target="_blank" rel="noopener">Official villa page<span class="visually-hidden">: Ayada Royal Ocean Suite, opens in a new tab</span><svg class="villas-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<section class="villas-villa villas-villa--side villas-villa--alt" data-section="villa" data-villa="sunset-family-ocean-suite" id="sunset-family-ocean-suite" aria-labelledby="sunset-family-ocean-suite-title">
-  <div class="wrap">
-    <div class="villas-villa__grid">
-      <figure class="media r-lg villas-villa__hero" style="--focal: 55% 60%" data-reveal data-alt="Over-water deck at sunset with a rope net above the lagoon, a daybed with orange cushions and an infinity pool">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 770px, (min-width: 1000px) 54vw, 94vw" width="2500" height="1664" alt="Over-water deck at sunset with a rope net above the lagoon, a daybed with orange cushions and an infinity pool" loading="lazy" decoding="async">
-      </figure>
-      <div class="villas-villa__second-wrap">
-        <figure class="media r-lg villas-villa__second" style="--focal: 45% 45%" data-reveal="soft" data-alt="Family suite master bedroom with sliding doors to a twin-bed second bedroom and a sunny deck over the lagoon">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275487164-TLN0MZC5SP90TLRDZYYS/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%282%29.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275487164-TLN0MZC5SP90TLRDZYYS/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%282%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275487164-TLN0MZC5SP90TLRDZYYS/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%282%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275487164-TLN0MZC5SP90TLRDZYYS/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%282%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275487164-TLN0MZC5SP90TLRDZYYS/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%282%29.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 430px, (min-width: 1000px) 30vw, 52vw" width="2128" height="1416" alt="Family suite master bedroom with sliding doors to a twin-bed second bedroom and a sunny deck over the lagoon" loading="lazy" decoding="async">
+    </article>
+
+    <article class="villas-feature" id="sunset-family-ocean-suite" data-villa-feature data-side="right" data-wake="water" data-beds="2" data-family="true" aria-labelledby="sunset-family-ocean-suite-title">
+      <div class="villas-feature__photos">
+        <figure class="media villas-feature__hero" style="--focal: 55% 60%" data-reveal data-alt="Over-water deck at sunset with a rope net above the lagoon, a daybed with orange cushions and an infinity pool">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275281058-VV218JBNHSPVPF73C3H7/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%286%29.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 660px, (min-width: 1000px) 46vw, 86vw" width="2500" height="1664" alt="Over-water deck at sunset with a rope net above the lagoon, a daybed with orange cushions and an infinity pool" loading="lazy" decoding="async">
+        </figure>
+        <figure class="media villas-feature__second" style="--focal: 45% 45%" data-reveal="soft" data-alt="Family suite master bedroom with sliding doors to a twin-bed second bedroom and a sunny deck over the lagoon">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275487164-TLN0MZC5SP90TLRDZYYS/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%282%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275487164-TLN0MZC5SP90TLRDZYYS/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%282%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275487164-TLN0MZC5SP90TLRDZYYS/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%282%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275487164-TLN0MZC5SP90TLRDZYYS/Ayada+Maldives+villas+SUNSET+OCEAN+FAMILY+SUITE+%282%29.jpg?format=1000w 1000w" sizes="(min-width: 1440px) 330px, (min-width: 1000px) 23vw, 44vw" width="2128" height="1416" alt="Family suite master bedroom with sliding doors to a twin-bed second bedroom and a sunny deck over the lagoon" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="villas-villa__text">
-        <div class="villas-villa__head">
-          <p class="villas-villa__kicker"><span class="villas-villa__no" aria-hidden="true">02</span><span class="label label--brass">Over water</span></p>
-          <h2 class="title villas-villa__name" id="sunset-family-ocean-suite-title">Sunset Family Ocean Suite</h2>
-          <p class="villas-villa__line">Two bedrooms over the water, facing west, with steps from the deck straight into the lagoon.</p>
-        </div>
-        <div class="villas-villa__body">
-          <dl class="facts villas-villa__facts">
-            <div><dt>Size</dt><dd>172 sqm</dd></div>
-            <div><dt>Bedrooms</dt><dd>Two</dd></div>
-            <div><dt>Pool</dt><dd>Private pool</dd></div>
-            <div><dt>Access</dt><dd>Direct lagoon access</dd></div>
-          </dl>
-          <ul class="villas-tags" role="list" aria-label="Features">
-            <li>Two bathrooms</li>
-            <li>Glass floor panel</li>
-            <li>Three hammocks</li>
-            <li>Steps into the ocean</li>
-          </ul>
-          <div class="villas-villa__actions">
-            <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="sunset-family-ocean-suite">Reserve this villa<span class="visually-hidden">: Sunset Family Ocean Suite</span></a>
-            <a class="link ext villas-villa__live" href="https://www.ayadamaldives.com/sunset-ocean-family-suite" target="_blank" rel="noopener">On the official site<span class="visually-hidden">: Sunset Family Ocean Suite, opens in a new tab</span></a>
-          </div>
+      <div class="villas-feature__text">
+        <p class="eyebrow">Over water</p>
+        <h2 class="villas-feature__name" id="sunset-family-ocean-suite-title">Sunset Family Ocean Suite</h2>
+        <dl class="villas-facts">
+          <div><dt>Size</dt><dd>172 sqm</dd></div>
+          <div><dt>Bedrooms</dt><dd>Two</dd></div>
+          <div><dt>Pool</dt><dd>Private</dd></div>
+          <div><dt>Direct access</dt><dd>Lagoon</dd></div>
+        </dl>
+        <p class="villas-feature__line">Two bedrooms over the water, facing west, with steps from the deck straight into the lagoon.</p>
+        <ul class="villas-feature__list" role="list" aria-label="Highlights">
+          <li>Two bathrooms</li>
+          <li>Glass floor panel</li>
+          <li>Three hammocks over the water</li>
+          <li>Steps from the sundeck into the ocean</li>
+          <li>Floor-to-ceiling windows in both bedrooms</li>
+        </ul>
+        <div class="villas-feature__actions">
+          <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="sunset-family-ocean-suite">Book this villa<span class="visually-hidden">: Sunset Family Ocean Suite</span></a>
+          <a class="pill villas-feature__official" href="https://www.ayadamaldives.com/sunset-ocean-family-suite" target="_blank" rel="noopener">Official villa page<span class="visually-hidden">: Sunset Family Ocean Suite, opens in a new tab</span><svg class="villas-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<section class="villas-villa villas-villa--pair villas-villa--flip villas-villa--deep section-card surface-deep" data-section="villa" data-villa="sunset-ocean-suite" id="sunset-ocean-suite" aria-labelledby="sunset-ocean-suite-title">
-  <div class="wrap">
-    <div class="villas-villa__grid">
-      <figure class="media r-lg villas-villa__hero" style="--focal: 60% 65%" data-reveal data-alt="Thatched over-water suites at dusk with lit interiors, a glowing private infinity pool and a deck daybed above the lagoon">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 860px, (min-width: 1000px) 60vw, 94vw" width="2500" height="1663" alt="Thatched over-water suites at dusk with lit interiors, a glowing private infinity pool and a deck daybed above the lagoon" loading="lazy" decoding="async">
-      </figure>
-      <div class="villas-villa__second-wrap">
-        <figure class="media r-lg villas-villa__second" style="--focal: 35% 50%" data-reveal="soft" data-alt="Sunset Ocean Suite bedroom opening onto a deck with sun loungers, an infinity pool and turquoise ocean">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275629506-W4UVASMFP83IH8GB85ND/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%283%29.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275629506-W4UVASMFP83IH8GB85ND/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%283%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275629506-W4UVASMFP83IH8GB85ND/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%283%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275629506-W4UVASMFP83IH8GB85ND/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%283%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275629506-W4UVASMFP83IH8GB85ND/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%283%29.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 420px, (min-width: 1000px) 29vw, 52vw" width="2500" height="1664" alt="Sunset Ocean Suite bedroom opening onto a deck with sun loungers, an infinity pool and turquoise ocean" loading="lazy" decoding="async">
+    </article>
+
+    <article class="villas-feature" id="sunset-ocean-suite" data-villa-feature data-side="left" data-wake="water" data-beds="1" data-family="false" aria-labelledby="sunset-ocean-suite-title">
+      <div class="villas-feature__photos">
+        <figure class="media villas-feature__hero" style="--focal: 60% 65%" data-reveal data-alt="Thatched over-water suites at dusk with lit interiors, a glowing private infinity pool and a deck daybed above the lagoon">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275638438-UBGTNUUSBGX41U5GN9W2/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%281%29.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 660px, (min-width: 1000px) 46vw, 86vw" width="2500" height="1663" alt="Thatched over-water suites at dusk with lit interiors, a glowing private infinity pool and a deck daybed above the lagoon" loading="lazy" decoding="async">
+        </figure>
+        <figure class="media villas-feature__second" style="--focal: 35% 50%" data-reveal="soft" data-alt="Sunset Ocean Suite bedroom opening onto a deck with sun loungers, an infinity pool and turquoise ocean">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275629506-W4UVASMFP83IH8GB85ND/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%283%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275629506-W4UVASMFP83IH8GB85ND/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%283%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275629506-W4UVASMFP83IH8GB85ND/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%283%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275629506-W4UVASMFP83IH8GB85ND/Ayada+Maldives+villas+SUNSET+OCEAN+SUITE+%283%29.jpg?format=1000w 1000w" sizes="(min-width: 1440px) 330px, (min-width: 1000px) 23vw, 44vw" width="2500" height="1664" alt="Sunset Ocean Suite bedroom opening onto a deck with sun loungers, an infinity pool and turquoise ocean" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="villas-villa__text">
-        <div class="villas-villa__head">
-          <p class="villas-villa__kicker"><span class="villas-villa__no" aria-hidden="true">03</span><span class="label label--brass">Over water</span></p>
-          <h2 class="title villas-villa__name" id="sunset-ocean-suite-title">Sunset Ocean Suite</h2>
-          <p class="villas-villa__line">A glass floor in the living room, hammocks over the ocean and the horizon straight ahead.</p>
-        </div>
-        <div class="villas-villa__body">
-          <dl class="facts villas-villa__facts">
-            <div><dt>Size</dt><dd>172 sqm</dd></div>
-            <div><dt>Bedroom</dt><dd>One</dd></div>
-            <div><dt>Pool</dt><dd>Private pool</dd></div>
-            <div><dt>Access</dt><dd>Direct lagoon access</dd></div>
-          </dl>
-          <ul class="villas-tags" role="list" aria-label="Features">
-            <li>Living room</li>
-            <li>Glass floor panel</li>
-            <li>Three hammocks</li>
-          </ul>
-          <div class="villas-villa__actions">
-            <a class="pill pill--light" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="sunset-ocean-suite">Reserve this villa<span class="visually-hidden">: Sunset Ocean Suite</span></a>
-            <a class="link ext villas-villa__live" href="https://www.ayadamaldives.com/sunset-ocean-suite" target="_blank" rel="noopener">On the official site<span class="visually-hidden">: Sunset Ocean Suite, opens in a new tab</span></a>
-          </div>
+      <div class="villas-feature__text">
+        <p class="eyebrow">Over water</p>
+        <h2 class="villas-feature__name" id="sunset-ocean-suite-title">Sunset Ocean Suite</h2>
+        <dl class="villas-facts">
+          <div><dt>Size</dt><dd>172 sqm</dd></div>
+          <div><dt>Bedroom</dt><dd>One</dd></div>
+          <div><dt>Pool</dt><dd>Private</dd></div>
+          <div><dt>Direct access</dt><dd>Lagoon</dd></div>
+        </dl>
+        <p class="villas-feature__line">A glass floor in the living room, hammocks over the ocean and the horizon straight ahead.</p>
+        <ul class="villas-feature__list" role="list" aria-label="Highlights">
+          <li>Living room with a glass floor panel</li>
+          <li>Second bathroom and a pantry</li>
+          <li>Three hammocks and sunbeds on the terrace</li>
+          <li>Bath tub, shower and outdoor shower</li>
+        </ul>
+        <div class="villas-feature__actions">
+          <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="sunset-ocean-suite">Book this villa<span class="visually-hidden">: Sunset Ocean Suite</span></a>
+          <a class="pill villas-feature__official" href="https://www.ayadamaldives.com/sunset-ocean-suite" target="_blank" rel="noopener">Official villa page<span class="visually-hidden">: Sunset Ocean Suite, opens in a new tab</span><svg class="villas-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<section class="villas-villa villas-villa--offset villas-villa--flip villas-villa--alt" data-section="villa" data-villa="sunset-family-lagoon-suite" id="sunset-family-lagoon-suite" aria-labelledby="sunset-family-lagoon-suite-title">
-  <div class="wrap">
-    <div class="villas-villa__grid">
-      <figure class="media r-lg villas-villa__hero" style="--focal: 45% 70%" data-reveal data-alt="Sunny over-water deck with an infinity pool, daybed and fruit platter under a parasol, facing the lagoon and distant islands">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 770px, (min-width: 1000px) 54vw, 94vw" width="2500" height="1664" alt="Sunny over-water deck with an infinity pool, daybed and fruit platter under a parasol, facing the lagoon and distant islands" loading="lazy" decoding="async">
-      </figure>
-      <div class="villas-villa__second-wrap">
-        <figure class="media r-lg villas-villa__second villas-villa__second--portrait" style="--focal: 60% 55%" data-reveal="soft" data-alt="Bright suite bedroom with two single beds, an orange-cushioned sofa and a high white beamed ceiling by the terrace doors">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1760086934442-S7FB4ZP2LXMYVVF2XETX/Sunset+Family+Lagoon+Sutie+with+Pool+-+1.jpeg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1760086934442-S7FB4ZP2LXMYVVF2XETX/Sunset+Family+Lagoon+Sutie+with+Pool+-+1.jpeg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1760086934442-S7FB4ZP2LXMYVVF2XETX/Sunset+Family+Lagoon+Sutie+with+Pool+-+1.jpeg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1760086934442-S7FB4ZP2LXMYVVF2XETX/Sunset+Family+Lagoon+Sutie+with+Pool+-+1.jpeg?format=1000w 960w" sizes="(min-width: 1440px) 320px, (min-width: 1000px) 23vw, 52vw" width="960" height="1280" alt="Bright suite bedroom with two single beds, an orange-cushioned sofa and a high white beamed ceiling by the terrace doors" loading="lazy" decoding="async">
+    </article>
+
+    <article class="villas-feature" id="sunset-family-lagoon-suite" data-villa-feature data-side="right" data-wake="water" data-beds="1" data-family="true" aria-labelledby="sunset-family-lagoon-suite-title">
+      <div class="villas-feature__photos">
+        <figure class="media villas-feature__hero" style="--focal: 45% 70%" data-reveal data-alt="Sunny over-water deck with an infinity pool, daybed and fruit platter under a parasol, facing the lagoon and distant islands">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1614852992200-DJR7M9LI1CEN88WBFJVZ/Ayada_Maldives059.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 660px, (min-width: 1000px) 46vw, 86vw" width="2500" height="1664" alt="Sunny over-water deck with an infinity pool, daybed and fruit platter under a parasol, facing the lagoon and distant islands" loading="lazy" decoding="async">
+        </figure>
+        <figure class="media villas-feature__second" style="--focal: 60% 55%" data-reveal="soft" data-alt="Bright suite bedroom with two single beds, an orange-cushioned sofa and a high white beamed ceiling by the terrace doors">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1760086934442-S7FB4ZP2LXMYVVF2XETX/Sunset+Family+Lagoon+Sutie+with+Pool+-+1.jpeg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1760086934442-S7FB4ZP2LXMYVVF2XETX/Sunset+Family+Lagoon+Sutie+with+Pool+-+1.jpeg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1760086934442-S7FB4ZP2LXMYVVF2XETX/Sunset+Family+Lagoon+Sutie+with+Pool+-+1.jpeg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1760086934442-S7FB4ZP2LXMYVVF2XETX/Sunset+Family+Lagoon+Sutie+with+Pool+-+1.jpeg?format=1000w 960w" sizes="(min-width: 1440px) 330px, (min-width: 1000px) 23vw, 44vw" width="960" height="1280" alt="Bright suite bedroom with two single beds, an orange-cushioned sofa and a high white beamed ceiling by the terrace doors" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="villas-villa__text">
-        <div class="villas-villa__head">
-          <p class="villas-villa__kicker"><span class="villas-villa__no" aria-hidden="true">04</span><span class="label label--brass">By the lagoon</span></p>
-          <h2 class="title villas-villa__name" id="sunset-family-lagoon-suite-title">Sunset Family Lagoon Suite</h2>
-          <p class="villas-villa__line">On the land with its terrace over the lagoon, and two extra single beds for the children.</p>
-        </div>
-        <div class="villas-villa__body">
-          <dl class="facts villas-villa__facts">
-            <div><dt>Size</dt><dd>156 sqm</dd></div>
-            <div><dt>Bedroom</dt><dd>One</dd></div>
-            <div><dt>Pool</dt><dd>Private pool</dd></div>
-            <div><dt>Access</dt><dd>Direct lagoon access</dd></div>
-          </dl>
-          <ul class="villas-tags" role="list" aria-label="Features">
-            <li>King bed and two single beds</li>
-            <li>Hammock</li>
-            <li>Swing sofa</li>
-            <li>Bathroom open to the garden</li>
-          </ul>
-          <div class="villas-villa__actions">
-            <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="sunset-family-lagoon-suite">Reserve this villa<span class="visually-hidden">: Sunset Family Lagoon Suite</span></a>
-            <a class="link ext villas-villa__live" href="https://www.ayadamaldives.com/sunset-family-lagoon-suite" target="_blank" rel="noopener">On the official site<span class="visually-hidden">: Sunset Family Lagoon Suite, opens in a new tab</span></a>
-          </div>
+      <div class="villas-feature__text">
+        <p class="eyebrow">By the lagoon</p>
+        <h2 class="villas-feature__name" id="sunset-family-lagoon-suite-title">Sunset Family Lagoon Suite</h2>
+        <dl class="villas-facts">
+          <div><dt>Size</dt><dd>156 sqm</dd></div>
+          <div><dt>Bedroom</dt><dd>One</dd></div>
+          <div><dt>Pool</dt><dd>Private</dd></div>
+          <div><dt>Direct access</dt><dd>Lagoon</dd></div>
+        </dl>
+        <p class="villas-feature__line">On the land with its terrace over the lagoon, and two extra single beds for the children.</p>
+        <ul class="villas-feature__list" role="list" aria-label="Highlights">
+          <li>King bed and two single beds</li>
+          <li>Swing sofas and a hammock on the terrace</li>
+          <li>Bathroom open to the garden</li>
+          <li>Spacious sitting area</li>
+        </ul>
+        <div class="villas-feature__actions">
+          <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="sunset-family-lagoon-suite">Book this villa<span class="visually-hidden">: Sunset Family Lagoon Suite</span></a>
+          <a class="pill villas-feature__official" href="https://www.ayadamaldives.com/sunset-family-lagoon-suite" target="_blank" rel="noopener">Official villa page<span class="visually-hidden">: Sunset Family Lagoon Suite, opens in a new tab</span><svg class="villas-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<section class="villas-villa villas-villa--side villas-villa--flip" data-section="villa" data-villa="sunset-lagoon-suite" id="sunset-lagoon-suite" aria-labelledby="sunset-lagoon-suite-title">
-  <div class="wrap">
-    <div class="villas-villa__grid">
-      <figure class="media r-lg villas-villa__hero" style="--focal: 65% 60%" data-reveal data-alt="Sunset over a calm turquoise lagoon from the corner of an over-water deck with a plunge pool and ladder">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 770px, (min-width: 1000px) 54vw, 94vw" width="2500" height="1666" alt="Sunset over a calm turquoise lagoon from the corner of an over-water deck with a plunge pool and ladder" loading="lazy" decoding="async">
-      </figure>
-      <div class="villas-villa__second-wrap">
-        <figure class="media r-lg villas-villa__second" style="--focal: 55% 50%" data-reveal="soft" data-alt="Sunset Lagoon Suite bedroom with a canopy bed and sofa, doors open to a deck swing seat over the lagoon">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275941818-K7CI7DFL3EAP99UKCVRJ/Ayada+Maldives+villas+SUNSET+LAGOON+SUITE+%281%29.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275941818-K7CI7DFL3EAP99UKCVRJ/Ayada+Maldives+villas+SUNSET+LAGOON+SUITE+%281%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275941818-K7CI7DFL3EAP99UKCVRJ/Ayada+Maldives+villas+SUNSET+LAGOON+SUITE+%281%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275941818-K7CI7DFL3EAP99UKCVRJ/Ayada+Maldives+villas+SUNSET+LAGOON+SUITE+%281%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275941818-K7CI7DFL3EAP99UKCVRJ/Ayada+Maldives+villas+SUNSET+LAGOON+SUITE+%281%29.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 430px, (min-width: 1000px) 30vw, 52vw" width="2500" height="1663" alt="Sunset Lagoon Suite bedroom with a canopy bed and sofa, doors open to a deck swing seat over the lagoon" loading="lazy" decoding="async">
+    </article>
+
+    <article class="villas-feature" id="sunset-lagoon-suite" data-villa-feature data-side="left" data-wake="water" data-beds="1" data-family="false" aria-labelledby="sunset-lagoon-suite-title">
+      <div class="villas-feature__photos">
+        <figure class="media villas-feature__hero" style="--focal: 65% 60%" data-reveal data-alt="Sunset over a calm turquoise lagoon from the corner of an over-water deck with a plunge pool and ladder">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533276224141-XNPEP2EQJH6H4TJSJWTJ/Ayada+Maldives+Sunset+Lagoon+Suite+Pool.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 660px, (min-width: 1000px) 46vw, 86vw" width="2500" height="1666" alt="Sunset over a calm turquoise lagoon from the corner of an over-water deck with a plunge pool and ladder" loading="lazy" decoding="async">
+        </figure>
+        <figure class="media villas-feature__second" style="--focal: 55% 50%" data-reveal="soft" data-alt="Sunset Lagoon Suite bedroom with a canopy bed and sofa, doors open to a deck swing seat over the lagoon">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275941818-K7CI7DFL3EAP99UKCVRJ/Ayada+Maldives+villas+SUNSET+LAGOON+SUITE+%281%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275941818-K7CI7DFL3EAP99UKCVRJ/Ayada+Maldives+villas+SUNSET+LAGOON+SUITE+%281%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275941818-K7CI7DFL3EAP99UKCVRJ/Ayada+Maldives+villas+SUNSET+LAGOON+SUITE+%281%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533275941818-K7CI7DFL3EAP99UKCVRJ/Ayada+Maldives+villas+SUNSET+LAGOON+SUITE+%281%29.jpg?format=1000w 1000w" sizes="(min-width: 1440px) 330px, (min-width: 1000px) 23vw, 44vw" width="2500" height="1663" alt="Sunset Lagoon Suite bedroom with a canopy bed and sofa, doors open to a deck swing seat over the lagoon" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="villas-villa__text">
-        <div class="villas-villa__head">
-          <p class="villas-villa__kicker"><span class="villas-villa__no" aria-hidden="true">05</span><span class="label label--brass">By the lagoon</span></p>
-          <h2 class="title villas-villa__name" id="sunset-lagoon-suite-title">Sunset Lagoon Suite</h2>
-          <p class="villas-villa__line">A garden behind, the lagoon in front, and a swing sofa somewhere in between.</p>
-        </div>
-        <div class="villas-villa__body">
-          <dl class="facts villas-villa__facts">
-            <div><dt>Size</dt><dd>156 sqm</dd></div>
-            <div><dt>Bedroom</dt><dd>One</dd></div>
-            <div><dt>Pool</dt><dd>Private pool</dd></div>
-            <div><dt>Access</dt><dd>Direct lagoon access</dd></div>
-          </dl>
-          <ul class="villas-tags" role="list" aria-label="Features">
-            <li>Living area</li>
-            <li>Hammock</li>
-            <li>Swing sofa</li>
-            <li>Bathroom open to the garden</li>
-          </ul>
-          <div class="villas-villa__actions">
-            <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="sunset-lagoon-suite">Reserve this villa<span class="visually-hidden">: Sunset Lagoon Suite</span></a>
-            <a class="link ext villas-villa__live" href="https://www.ayadamaldives.com/sunset-lagoon-suite" target="_blank" rel="noopener">On the official site<span class="visually-hidden">: Sunset Lagoon Suite, opens in a new tab</span></a>
-          </div>
+      <div class="villas-feature__text">
+        <p class="eyebrow">By the lagoon</p>
+        <h2 class="villas-feature__name" id="sunset-lagoon-suite-title">Sunset Lagoon Suite</h2>
+        <dl class="villas-facts">
+          <div><dt>Size</dt><dd>156 sqm</dd></div>
+          <div><dt>Bedroom</dt><dd>One</dd></div>
+          <div><dt>Pool</dt><dd>Private</dd></div>
+          <div><dt>Direct access</dt><dd>Lagoon</dd></div>
+        </dl>
+        <p class="villas-feature__line">A garden behind, the lagoon in front, and a swing sofa somewhere in between.</p>
+        <ul class="villas-feature__list" role="list" aria-label="Highlights">
+          <li>Living and bedroom area</li>
+          <li>Swing sofas and a hammock on the terrace</li>
+          <li>Bathroom open to the garden</li>
+          <li>Bath tub, shower and outdoor shower</li>
+        </ul>
+        <div class="villas-feature__actions">
+          <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="sunset-lagoon-suite">Book this villa<span class="visually-hidden">: Sunset Lagoon Suite</span></a>
+          <a class="pill villas-feature__official" href="https://www.ayadamaldives.com/sunset-lagoon-suite" target="_blank" rel="noopener">Official villa page<span class="visually-hidden">: Sunset Lagoon Suite, opens in a new tab</span><svg class="villas-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<section class="villas-villa villas-villa--pair villas-villa--alt villas-villa--stone section-card surface-limestone" data-section="villa" data-villa="beach-family-suite" id="beach-family-suite" aria-labelledby="beach-family-suite-title">
-  <div class="wrap">
-    <div class="villas-villa__grid">
-      <figure class="media r-lg villas-villa__hero" style="--focal: 60% 55%" data-reveal data-alt="Thatched beach suite pavilion with a teak dining deck, private plunge pool and lounge in a walled tropical garden">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 860px, (min-width: 1000px) 60vw, 94vw" width="2500" height="1664" alt="Thatched beach suite pavilion with a teak dining deck, private plunge pool and lounge in a walled tropical garden" loading="lazy" decoding="async">
-      </figure>
-      <div class="villas-villa__second-wrap">
-        <figure class="media r-lg villas-villa__second" style="--focal: 40% 50%" data-reveal="soft" data-alt="Beach suite lounge with a champagne coffee table and armchairs, bedroom behind, doors open to a deck and plunge pool">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258602-B5QKG7F1TYECM2I6I6KD/Ayada+Maldives+Villas+BEACH+SUITE+%282%29.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258602-B5QKG7F1TYECM2I6I6KD/Ayada+Maldives+Villas+BEACH+SUITE+%282%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258602-B5QKG7F1TYECM2I6I6KD/Ayada+Maldives+Villas+BEACH+SUITE+%282%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258602-B5QKG7F1TYECM2I6I6KD/Ayada+Maldives+Villas+BEACH+SUITE+%282%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258602-B5QKG7F1TYECM2I6I6KD/Ayada+Maldives+Villas+BEACH+SUITE+%282%29.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 420px, (min-width: 1000px) 29vw, 52vw" width="2000" height="1330" alt="Beach suite lounge with a champagne coffee table and armchairs, bedroom behind, doors open to a deck and plunge pool" loading="lazy" decoding="async">
+    </article>
+
+    <article class="villas-feature" id="beach-family-suite" data-villa-feature data-side="right" data-wake="beach" data-beds="2" data-family="true" aria-labelledby="beach-family-suite-title">
+      <div class="villas-feature__photos">
+        <figure class="media villas-feature__hero" style="--focal: 60% 55%" data-reveal data-alt="Thatched beach suite pavilion with a teak dining deck, private plunge pool and lounge in a walled tropical garden">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1748939626271-MAF99WQ1X8WI4ON70O0P/Ayada+Maldives+Villas+BEACH+SUITE+%281%29.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 660px, (min-width: 1000px) 46vw, 86vw" width="2500" height="1664" alt="Thatched beach suite pavilion with a teak dining deck, private plunge pool and lounge in a walled tropical garden" loading="lazy" decoding="async">
+        </figure>
+        <figure class="media villas-feature__second" style="--focal: 40% 50%" data-reveal="soft" data-alt="Beach suite lounge with a champagne coffee table and armchairs, bedroom behind, doors open to a deck and plunge pool">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258602-B5QKG7F1TYECM2I6I6KD/Ayada+Maldives+Villas+BEACH+SUITE+%282%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258602-B5QKG7F1TYECM2I6I6KD/Ayada+Maldives+Villas+BEACH+SUITE+%282%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258602-B5QKG7F1TYECM2I6I6KD/Ayada+Maldives+Villas+BEACH+SUITE+%282%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258602-B5QKG7F1TYECM2I6I6KD/Ayada+Maldives+Villas+BEACH+SUITE+%282%29.jpg?format=1000w 1000w" sizes="(min-width: 1440px) 330px, (min-width: 1000px) 23vw, 44vw" width="2000" height="1330" alt="Beach suite lounge with a champagne coffee table and armchairs, bedroom behind, doors open to a deck and plunge pool" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="villas-villa__text">
-        <div class="villas-villa__head">
-          <p class="villas-villa__kicker"><span class="villas-villa__no" aria-hidden="true">06</span><span class="label label--brass">On the beach</span></p>
-          <h2 class="title villas-villa__name" id="beach-family-suite-title">Beach Family Suite</h2>
-          <p class="villas-villa__line">A Beach Suite and a Beach Villa joined by a door, so everyone has privacy and no one is far.</p>
-        </div>
-        <div class="villas-villa__body">
-          <dl class="facts villas-villa__facts">
-            <div><dt>Size</dt><dd>115 + 103 sqm</dd></div>
-            <div><dt>Bedrooms</dt><dd>Two</dd></div>
-            <div><dt>Pool</dt><dd>Plunge pool</dd></div>
-            <div><dt>Access</dt><dd>Direct beach access</dd></div>
-          </dl>
-          <ul class="villas-tags" role="list" aria-label="Features">
-            <li>Two private gardens</li>
-            <li>Two plunge pools</li>
-            <li>Two bathrooms</li>
-            <li>Interconnecting</li>
-          </ul>
-          <div class="villas-villa__actions">
-            <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="beach-family-suite">Reserve this villa<span class="visually-hidden">: Beach Family Suite</span></a>
-            <a class="link ext villas-villa__live" href="https://www.ayadamaldives.com/beach-family-suite" target="_blank" rel="noopener">On the official site<span class="visually-hidden">: Beach Family Suite, opens in a new tab</span></a>
-          </div>
+      <div class="villas-feature__text">
+        <p class="eyebrow">On the beach</p>
+        <h2 class="villas-feature__name" id="beach-family-suite-title">Beach Family Suite</h2>
+        <dl class="villas-facts">
+          <div><dt>Size</dt><dd>115 + 103 sqm</dd></div>
+          <div><dt>Bedrooms</dt><dd>Two</dd></div>
+          <div><dt>Plunge pools</dt><dd>Two</dd></div>
+          <div><dt>Direct access</dt><dd>Beach</dd></div>
+        </dl>
+        <p class="villas-feature__line">A Beach Suite and a Beach Villa joined by a door, so everyone has privacy and no one is far.</p>
+        <ul class="villas-feature__list" role="list" aria-label="Highlights">
+          <li>A Beach Suite and a Beach Villa, interconnected</li>
+          <li>Two private gardens</li>
+          <li>King-size canopy beds</li>
+          <li>Two bathrooms with bath tub and outdoor shower</li>
+        </ul>
+        <div class="villas-feature__actions">
+          <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="beach-family-suite">Book this villa<span class="visually-hidden">: Beach Family Suite</span></a>
+          <a class="pill villas-feature__official" href="https://www.ayadamaldives.com/beach-family-suite" target="_blank" rel="noopener">Official villa page<span class="visually-hidden">: Beach Family Suite, opens in a new tab</span><svg class="villas-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<section class="villas-villa villas-villa--offset" data-section="villa" data-villa="sunset-beach-suite" id="sunset-beach-suite" aria-labelledby="sunset-beach-suite-title">
-  <div class="wrap">
-    <div class="villas-villa__grid">
-      <figure class="media r-lg villas-villa__hero" style="--focal: 45% 60%" data-reveal data-alt="Sunset Beach Suite deck with a dining table beside a private plunge pool, daybed and loungers in a palm garden">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 770px, (min-width: 1000px) 54vw, 94vw" width="2500" height="1664" alt="Sunset Beach Suite deck with a dining table beside a private plunge pool, daybed and loungers in a palm garden" loading="lazy" decoding="async">
-      </figure>
-      <div class="villas-villa__second-wrap">
-        <figure class="media r-lg villas-villa__second" style="--focal: 45% 50%" data-reveal="soft" data-alt="Sunset Beach Suite living room with orange-cushioned sofas, doors open to a deck dining table and plunge pool">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282363375-VBLFVYO1PKXVFL7OICJU/Ayada+Maldives+villas+SUNSET+BEACH+SUITE+%282%29.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282363375-VBLFVYO1PKXVFL7OICJU/Ayada+Maldives+villas+SUNSET+BEACH+SUITE+%282%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282363375-VBLFVYO1PKXVFL7OICJU/Ayada+Maldives+villas+SUNSET+BEACH+SUITE+%282%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282363375-VBLFVYO1PKXVFL7OICJU/Ayada+Maldives+villas+SUNSET+BEACH+SUITE+%282%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282363375-VBLFVYO1PKXVFL7OICJU/Ayada+Maldives+villas+SUNSET+BEACH+SUITE+%282%29.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 320px, (min-width: 1000px) 23vw, 52vw" width="2500" height="1664" alt="Sunset Beach Suite living room with orange-cushioned sofas, doors open to a deck dining table and plunge pool" loading="lazy" decoding="async">
+    </article>
+
+    <article class="villas-feature" id="sunset-beach-suite" data-villa-feature data-side="left" data-wake="beach" data-beds="1" data-family="false" aria-labelledby="sunset-beach-suite-title">
+      <div class="villas-feature__photos">
+        <figure class="media villas-feature__hero" style="--focal: 45% 60%" data-reveal data-alt="Sunset Beach Suite deck with a dining table beside a private plunge pool, daybed and loungers in a palm garden">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282498207-BX02S40S9F76XNHUWYZJ/sbs2.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 660px, (min-width: 1000px) 46vw, 86vw" width="2500" height="1664" alt="Sunset Beach Suite deck with a dining table beside a private plunge pool, daybed and loungers in a palm garden" loading="lazy" decoding="async">
+        </figure>
+        <figure class="media villas-feature__second" style="--focal: 45% 50%" data-reveal="soft" data-alt="Sunset Beach Suite living room with orange-cushioned sofas, doors open to a deck dining table and plunge pool">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282363375-VBLFVYO1PKXVFL7OICJU/Ayada+Maldives+villas+SUNSET+BEACH+SUITE+%282%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282363375-VBLFVYO1PKXVFL7OICJU/Ayada+Maldives+villas+SUNSET+BEACH+SUITE+%282%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282363375-VBLFVYO1PKXVFL7OICJU/Ayada+Maldives+villas+SUNSET+BEACH+SUITE+%282%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282363375-VBLFVYO1PKXVFL7OICJU/Ayada+Maldives+villas+SUNSET+BEACH+SUITE+%282%29.jpg?format=1000w 1000w" sizes="(min-width: 1440px) 330px, (min-width: 1000px) 23vw, 44vw" width="2500" height="1664" alt="Sunset Beach Suite living room with orange-cushioned sofas, doors open to a deck dining table and plunge pool" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="villas-villa__text">
-        <div class="villas-villa__head">
-          <p class="villas-villa__kicker"><span class="villas-villa__no" aria-hidden="true">07</span><span class="label label--brass">On the beach</span></p>
-          <h2 class="title villas-villa__name" id="sunset-beach-suite-title">Sunset Beach Suite</h2>
-          <p class="villas-villa__line">On the side of the island where the sunsets are at their best.</p>
-        </div>
-        <div class="villas-villa__body">
-          <dl class="facts villas-villa__facts">
-            <div><dt>Size</dt><dd>137 sqm</dd></div>
-            <div><dt>Bedroom</dt><dd>One</dd></div>
-            <div><dt>Pool</dt><dd>Plunge pool</dd></div>
-            <div><dt>Access</dt><dd>Direct beach access</dd></div>
-          </dl>
-          <ul class="villas-tags" role="list" aria-label="Features">
-            <li>Large veranda</li>
-            <li>Private garden</li>
-            <li>Indoor and outdoor showers</li>
-          </ul>
-          <div class="villas-villa__actions">
-            <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="sunset-beach-suite">Reserve this villa<span class="visually-hidden">: Sunset Beach Suite</span></a>
-            <a class="link ext villas-villa__live" href="https://www.ayadamaldives.com/sunset-beach-suite" target="_blank" rel="noopener">On the official site<span class="visually-hidden">: Sunset Beach Suite, opens in a new tab</span></a>
-          </div>
+      <div class="villas-feature__text">
+        <p class="eyebrow">On the beach</p>
+        <h2 class="villas-feature__name" id="sunset-beach-suite-title">Sunset Beach Suite</h2>
+        <dl class="villas-facts">
+          <div><dt>Size</dt><dd>137 sqm</dd></div>
+          <div><dt>Bedroom</dt><dd>One</dd></div>
+          <div><dt>Pool</dt><dd>Plunge</dd></div>
+          <div><dt>Direct access</dt><dd>Beach</dd></div>
+        </dl>
+        <p class="villas-feature__line">On the side of the island where the sunsets are at their best.</p>
+        <ul class="villas-feature__list" role="list" aria-label="Highlights">
+          <li>Large veranda and sitting area</li>
+          <li>Secluded private garden</li>
+          <li>Bath tub, and indoor and outdoor showers</li>
+        </ul>
+        <div class="villas-feature__actions">
+          <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="sunset-beach-suite">Book this villa<span class="visually-hidden">: Sunset Beach Suite</span></a>
+          <a class="pill villas-feature__official" href="https://www.ayadamaldives.com/sunset-beach-suite" target="_blank" rel="noopener">Official villa page<span class="visually-hidden">: Sunset Beach Suite, opens in a new tab</span><svg class="villas-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<section class="villas-villa villas-villa--side villas-villa--alt" data-section="villa" data-villa="beach-suite" id="beach-suite" aria-labelledby="beach-suite-title">
-  <div class="wrap">
-    <div class="villas-villa__grid">
-      <figure class="media r-lg villas-villa__hero" style="--focal: 60% 50%" data-reveal data-alt="Private plunge pool in a sandy palm garden with loungers and a white daybed with orange cushions">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 770px, (min-width: 1000px) 54vw, 94vw" width="2500" height="1664" alt="Private plunge pool in a sandy palm garden with loungers and a white daybed with orange cushions" loading="lazy" decoding="async">
-      </figure>
-      <div class="villas-villa__second-wrap">
-        <figure class="media r-lg villas-villa__second" style="--focal: 50% 50%" data-reveal="soft" data-alt="Beach suite bedroom with a canopy bed and armchair, doors open onto a teak deck with a dining table">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258020-KA8SFV40EG1JHPQBR4G0/Ayada+Maldives+Villas+BEACH+SUITE+%283%29.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258020-KA8SFV40EG1JHPQBR4G0/Ayada+Maldives+Villas+BEACH+SUITE+%283%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258020-KA8SFV40EG1JHPQBR4G0/Ayada+Maldives+Villas+BEACH+SUITE+%283%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258020-KA8SFV40EG1JHPQBR4G0/Ayada+Maldives+Villas+BEACH+SUITE+%283%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258020-KA8SFV40EG1JHPQBR4G0/Ayada+Maldives+Villas+BEACH+SUITE+%283%29.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 430px, (min-width: 1000px) 30vw, 52vw" width="2000" height="1331" alt="Beach suite bedroom with a canopy bed and armchair, doors open onto a teak deck with a dining table" loading="lazy" decoding="async">
+    </article>
+
+    <article class="villas-feature" id="beach-suite" data-villa-feature data-side="right" data-wake="beach" data-beds="1" data-family="false" aria-labelledby="beach-suite-title">
+      <div class="villas-feature__photos">
+        <figure class="media villas-feature__hero" style="--focal: 60% 50%" data-reveal data-alt="Private plunge pool in a sandy palm garden with loungers and a white daybed with orange cushions">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282713836-BQ7JU7T2AT32W85JFOZQ/sbs1.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 660px, (min-width: 1000px) 46vw, 86vw" width="2500" height="1664" alt="Private plunge pool in a sandy palm garden with loungers and a white daybed with orange cushions" loading="lazy" decoding="async">
+        </figure>
+        <figure class="media villas-feature__second" style="--focal: 50% 50%" data-reveal="soft" data-alt="Beach suite bedroom with a canopy bed and armchair, doors open onto a teak deck with a dining table">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258020-KA8SFV40EG1JHPQBR4G0/Ayada+Maldives+Villas+BEACH+SUITE+%283%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258020-KA8SFV40EG1JHPQBR4G0/Ayada+Maldives+Villas+BEACH+SUITE+%283%29.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258020-KA8SFV40EG1JHPQBR4G0/Ayada+Maldives+Villas+BEACH+SUITE+%283%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1534935258020-KA8SFV40EG1JHPQBR4G0/Ayada+Maldives+Villas+BEACH+SUITE+%283%29.jpg?format=1000w 1000w" sizes="(min-width: 1440px) 330px, (min-width: 1000px) 23vw, 44vw" width="2000" height="1331" alt="Beach suite bedroom with a canopy bed and armchair, doors open onto a teak deck with a dining table" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="villas-villa__text">
-        <div class="villas-villa__head">
-          <p class="villas-villa__kicker"><span class="villas-villa__no" aria-hidden="true">08</span><span class="label label--brass">On the beach</span></p>
-          <h2 class="title villas-villa__name" id="beach-suite-title">Beach Suite</h2>
-          <p class="villas-villa__line">White sand at the door, a plunge pool in the garden and a shower under the sky.</p>
-        </div>
-        <div class="villas-villa__body">
-          <dl class="facts villas-villa__facts">
-            <div><dt>Size</dt><dd>115 sqm</dd></div>
-            <div><dt>Bedroom</dt><dd>One</dd></div>
-            <div><dt>Pool</dt><dd>Plunge pool</dd></div>
-            <div><dt>Access</dt><dd>Direct beach access</dd></div>
-          </dl>
-          <ul class="villas-tags" role="list" aria-label="Features">
-            <li>Large veranda</li>
-            <li>Private garden</li>
-            <li>Courtyard with outdoor shower</li>
-          </ul>
-          <div class="villas-villa__actions">
-            <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="beach-suite">Reserve this villa<span class="visually-hidden">: Beach Suite</span></a>
-            <a class="link ext villas-villa__live" href="https://www.ayadamaldives.com/beach-suite" target="_blank" rel="noopener">On the official site<span class="visually-hidden">: Beach Suite, opens in a new tab</span></a>
-          </div>
+      <div class="villas-feature__text">
+        <p class="eyebrow">On the beach</p>
+        <h2 class="villas-feature__name" id="beach-suite-title">Beach Suite</h2>
+        <dl class="villas-facts">
+          <div><dt>Size</dt><dd>115 sqm</dd></div>
+          <div><dt>Bedroom</dt><dd>One</dd></div>
+          <div><dt>Pool</dt><dd>Plunge</dd></div>
+          <div><dt>Direct access</dt><dd>Beach</dd></div>
+        </dl>
+        <p class="villas-feature__line">White sand at the door, a plunge pool in the garden and a shower under the sky.</p>
+        <ul class="villas-feature__list" role="list" aria-label="Highlights">
+          <li>Large veranda with sunbeds</li>
+          <li>Private garden</li>
+          <li>Back courtyard with outdoor shower</li>
+          <li>Bathroom with bath tub</li>
+        </ul>
+        <div class="villas-feature__actions">
+          <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="beach-suite">Book this villa<span class="visually-hidden">: Beach Suite</span></a>
+          <a class="pill villas-feature__official" href="https://www.ayadamaldives.com/beach-suite" target="_blank" rel="noopener">Official villa page<span class="visually-hidden">: Beach Suite, opens in a new tab</span><svg class="villas-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<section class="villas-villa villas-villa--wide villas-villa--flip" data-section="villa" data-villa="ocean-villa" id="ocean-villa" aria-labelledby="ocean-villa-title">
-  <div class="wrap">
-    <div class="villas-villa__grid">
-      <figure class="media r-lg villas-villa__hero" style="--focal: 50% 60%" data-reveal data-alt="Thatched over-water villa with a raised plunge pool, stairs down to the lagoon and deck loungers, palm island behind">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 1330px, 94vw" width="2500" height="1664" alt="Thatched over-water villa with a raised plunge pool, stairs down to the lagoon and deck loungers, palm island behind" loading="lazy" decoding="async">
-      </figure>
-      <div class="villas-villa__second-wrap">
-        <figure class="media r-lg villas-villa__second" style="--focal: 60% 55%" data-reveal="soft" data-alt="Ocean Villa bathroom with a freestanding bathtub and double basins, doors open to deck loungers and the ocean">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282064585-ULINSXG87E3D7UO8JD6F/Ayada+Maldives+villas+OCEAN+VILLA+bathroom.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282064585-ULINSXG87E3D7UO8JD6F/Ayada+Maldives+villas+OCEAN+VILLA+bathroom.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282064585-ULINSXG87E3D7UO8JD6F/Ayada+Maldives+villas+OCEAN+VILLA+bathroom.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282064585-ULINSXG87E3D7UO8JD6F/Ayada+Maldives+villas+OCEAN+VILLA+bathroom.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282064585-ULINSXG87E3D7UO8JD6F/Ayada+Maldives+villas+OCEAN+VILLA+bathroom.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 540px, (min-width: 1000px) 38vw, 52vw" width="2500" height="1664" alt="Ocean Villa bathroom with a freestanding bathtub and double basins, doors open to deck loungers and the ocean" loading="lazy" decoding="async">
+    </article>
+
+    <article class="villas-feature" id="ocean-villa" data-villa-feature data-side="left" data-wake="water" data-beds="1" data-family="false" aria-labelledby="ocean-villa-title">
+      <div class="villas-feature__photos">
+        <figure class="media villas-feature__hero" style="--focal: 50% 60%" data-reveal data-alt="Thatched over-water villa with a raised plunge pool, stairs down to the lagoon and deck loungers, palm island behind">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282066069-145RDAGJ0I93OL2TLZLM/Ayada+Maldives+villas+OCEAN+VILLA+%283%29.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 660px, (min-width: 1000px) 46vw, 86vw" width="2500" height="1664" alt="Thatched over-water villa with a raised plunge pool, stairs down to the lagoon and deck loungers, palm island behind" loading="lazy" decoding="async">
+        </figure>
+        <figure class="media villas-feature__second" style="--focal: 60% 55%" data-reveal="soft" data-alt="Ocean Villa bathroom with a freestanding bathtub and double basins, doors open to deck loungers and the ocean">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282064585-ULINSXG87E3D7UO8JD6F/Ayada+Maldives+villas+OCEAN+VILLA+bathroom.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282064585-ULINSXG87E3D7UO8JD6F/Ayada+Maldives+villas+OCEAN+VILLA+bathroom.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282064585-ULINSXG87E3D7UO8JD6F/Ayada+Maldives+villas+OCEAN+VILLA+bathroom.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533282064585-ULINSXG87E3D7UO8JD6F/Ayada+Maldives+villas+OCEAN+VILLA+bathroom.jpg?format=1000w 1000w" sizes="(min-width: 1440px) 330px, (min-width: 1000px) 23vw, 44vw" width="2500" height="1664" alt="Ocean Villa bathroom with a freestanding bathtub and double basins, doors open to deck loungers and the ocean" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="villas-villa__text">
-        <div class="villas-villa__head">
-          <p class="villas-villa__kicker"><span class="villas-villa__no" aria-hidden="true">09</span><span class="label label--brass">Over water</span></p>
-          <h2 class="title villas-villa__name" id="ocean-villa-title">Ocean Villa</h2>
-          <p class="villas-villa__line">Poised over the lagoon, a hammock above the water and nothing between you and the horizon.</p>
-        </div>
-        <div class="villas-villa__body">
-          <dl class="facts villas-villa__facts">
-            <div><dt>Size</dt><dd>108 sqm</dd></div>
-            <div><dt>Bedroom</dt><dd>One</dd></div>
-            <div><dt>Pool</dt><dd>Private pool</dd></div>
-            <div><dt>Access</dt><dd>Direct lagoon access</dd></div>
-          </dl>
-          <ul class="villas-tags" role="list" aria-label="Features">
-            <li>Ocean hammocks</li>
-            <li>Uninterrupted horizon</li>
-            <li>Bath tub and outdoor shower</li>
-          </ul>
-          <div class="villas-villa__actions">
-            <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="ocean-villa">Reserve this villa<span class="visually-hidden">: Ocean Villa</span></a>
-            <a class="link ext villas-villa__live" href="https://www.ayadamaldives.com/ocean-villa" target="_blank" rel="noopener">On the official site<span class="visually-hidden">: Ocean Villa, opens in a new tab</span></a>
-          </div>
+      <div class="villas-feature__text">
+        <p class="eyebrow">Over water</p>
+        <h2 class="villas-feature__name" id="ocean-villa-title">Ocean Villa</h2>
+        <dl class="villas-facts">
+          <div><dt>Size</dt><dd>108 sqm</dd></div>
+          <div><dt>Bedroom</dt><dd>One</dd></div>
+          <div><dt>Pool</dt><dd>Private</dd></div>
+          <div><dt>Direct access</dt><dd>Lagoon</dd></div>
+        </dl>
+        <p class="villas-feature__line">Poised over the lagoon, a hammock above the water and nothing between you and the horizon.</p>
+        <ul class="villas-feature__list" role="list" aria-label="Highlights">
+          <li>Ocean hammocks</li>
+          <li>Private outdoor terrace</li>
+          <li>An uninterrupted view of the horizon</li>
+          <li>Bath tub, shower and outdoor shower</li>
+        </ul>
+        <div class="villas-feature__actions">
+          <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="ocean-villa">Book this villa<span class="visually-hidden">: Ocean Villa</span></a>
+          <a class="pill villas-feature__official" href="https://www.ayadamaldives.com/ocean-villa" target="_blank" rel="noopener">Official villa page<span class="visually-hidden">: Ocean Villa, opens in a new tab</span><svg class="villas-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<section class="villas-villa villas-villa--offset villas-villa--alt" data-section="villa" data-villa="beach-villa" id="beach-villa" aria-labelledby="beach-villa-title">
-  <div class="wrap">
-    <div class="villas-villa__grid">
-      <figure class="media r-lg villas-villa__hero" style="--focal: 45% 70%" data-reveal data-alt="Beach Villa plunge pool in a walled tropical garden with a cushioned daybed, sun loungers and a parasol under palms">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 770px, (min-width: 1000px) 54vw, 94vw" width="2500" height="1664" alt="Beach Villa plunge pool in a walled tropical garden with a cushioned daybed, sun loungers and a parasol under palms" loading="lazy" decoding="async">
-      </figure>
-      <div class="villas-villa__second-wrap">
-        <figure class="media r-lg villas-villa__second" style="--focal: 45% 55%" data-reveal="soft" data-alt="Beach Villa bedroom with a canopy bed, ceiling fan and a cushioned daybed alcove under a vaulted white ceiling">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678062056-MBU0DEZ6A5O7SJB6DTSC/beach-villas-img4.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678062056-MBU0DEZ6A5O7SJB6DTSC/beach-villas-img4.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678062056-MBU0DEZ6A5O7SJB6DTSC/beach-villas-img4.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678062056-MBU0DEZ6A5O7SJB6DTSC/beach-villas-img4.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678062056-MBU0DEZ6A5O7SJB6DTSC/beach-villas-img4.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 320px, (min-width: 1000px) 23vw, 52vw" width="1680" height="1050" alt="Beach Villa bedroom with a canopy bed, ceiling fan and a cushioned daybed alcove under a vaulted white ceiling" loading="lazy" decoding="async">
+    </article>
+
+    <article class="villas-feature" id="beach-villa" data-villa-feature data-side="right" data-wake="beach" data-beds="1" data-family="false" aria-labelledby="beach-villa-title">
+      <div class="villas-feature__photos">
+        <figure class="media villas-feature__hero" style="--focal: 45% 70%" data-reveal data-alt="Beach Villa plunge pool in a walled tropical garden with a cushioned daybed, sun loungers and a parasol under palms">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678097920-UBU3UWXGCMG3SVO79R7D/Ayada-Maldives-villas-BEACH-VILLA-1.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 660px, (min-width: 1000px) 46vw, 86vw" width="2500" height="1664" alt="Beach Villa plunge pool in a walled tropical garden with a cushioned daybed, sun loungers and a parasol under palms" loading="lazy" decoding="async">
+        </figure>
+        <figure class="media villas-feature__second" style="--focal: 45% 55%" data-reveal="soft" data-alt="Beach Villa bedroom with a canopy bed, ceiling fan and a cushioned daybed alcove under a vaulted white ceiling">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678062056-MBU0DEZ6A5O7SJB6DTSC/beach-villas-img4.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678062056-MBU0DEZ6A5O7SJB6DTSC/beach-villas-img4.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678062056-MBU0DEZ6A5O7SJB6DTSC/beach-villas-img4.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1532678062056-MBU0DEZ6A5O7SJB6DTSC/beach-villas-img4.jpg?format=1000w 1000w" sizes="(min-width: 1440px) 330px, (min-width: 1000px) 23vw, 44vw" width="1680" height="1050" alt="Beach Villa bedroom with a canopy bed, ceiling fan and a cushioned daybed alcove under a vaulted white ceiling" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="villas-villa__text">
-        <div class="villas-villa__head">
-          <p class="villas-villa__kicker"><span class="villas-villa__no" aria-hidden="true">10</span><span class="label label--brass">On the beach</span></p>
-          <h2 class="title villas-villa__name" id="beach-villa-title">Beach Villa</h2>
-          <p class="villas-villa__line">A secluded garden and its own pool, a few steps from the sand.</p>
-        </div>
-        <div class="villas-villa__body">
-          <dl class="facts villas-villa__facts">
-            <div><dt>Size</dt><dd>103 sqm</dd></div>
-            <div><dt>Bedroom</dt><dd>One</dd></div>
-            <div><dt>Pool</dt><dd>Private pool</dd></div>
-            <div><dt>Access</dt><dd>Direct beach access</dd></div>
-          </dl>
-          <ul class="villas-tags" role="list" aria-label="Features">
-            <li>Large veranda</li>
-            <li>Secluded garden</li>
-            <li>Bath tub and outdoor shower</li>
-          </ul>
-          <div class="villas-villa__actions">
-            <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="beach-villa">Reserve this villa<span class="visually-hidden">: Beach Villa</span></a>
-            <a class="link ext villas-villa__live" href="https://www.ayadamaldives.com/beach-villa" target="_blank" rel="noopener">On the official site<span class="visually-hidden">: Beach Villa, opens in a new tab</span></a>
-          </div>
+      <div class="villas-feature__text">
+        <p class="eyebrow">On the beach</p>
+        <h2 class="villas-feature__name" id="beach-villa-title">Beach Villa</h2>
+        <dl class="villas-facts">
+          <div><dt>Size</dt><dd>103 sqm</dd></div>
+          <div><dt>Bedroom</dt><dd>One</dd></div>
+          <div><dt>Pool</dt><dd>Private</dd></div>
+          <div><dt>Direct access</dt><dd>Beach</dd></div>
+        </dl>
+        <p class="villas-feature__line">A secluded garden and its own pool, a few steps from the sand.</p>
+        <ul class="villas-feature__list" role="list" aria-label="Highlights">
+          <li>Large veranda</li>
+          <li>Secluded private garden</li>
+          <li>Bath tub, and an outdoor shower in the back courtyard</li>
+        </ul>
+        <div class="villas-feature__actions">
+          <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="beach-villa">Book this villa<span class="visually-hidden">: Beach Villa</span></a>
+          <a class="pill villas-feature__official" href="https://www.ayadamaldives.com/beach-villa" target="_blank" rel="noopener">Official villa page<span class="visually-hidden">: Beach Villa, opens in a new tab</span><svg class="villas-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<section class="villas-villa villas-villa--pair villas-villa--stone section-card surface-limestone" data-section="villa" data-villa="garden-villa" id="garden-villa" aria-labelledby="garden-villa-title">
-  <div class="wrap">
-    <div class="villas-villa__grid">
-      <figure class="media r-lg villas-villa__hero" style="--focal: 45% 50%" data-reveal data-alt="Garden Villa terrace with a curved wooden hammock, table and chairs before a white wall and dense tropical foliage">
-        <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=1500w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 860px, (min-width: 1000px) 60vw, 94vw" width="2500" height="1667" alt="Garden Villa terrace with a curved wooden hammock, table and chairs before a white wall and dense tropical foliage" loading="lazy" decoding="async">
-      </figure>
-      <div class="villas-villa__second-wrap">
-        <figure class="media r-lg villas-villa__second" style="--focal: 50% 50%" data-reveal="soft" data-alt="Garden Villa bedroom under a vaulted white ceiling with fan, canopy bed and glass doors to a terrace hammock">
-          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1680344545031-LG6OKGX6EQNO33T96S7V/Garden+Villa+1.jpg?format=750w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1680344545031-LG6OKGX6EQNO33T96S7V/Garden+Villa+1.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1680344545031-LG6OKGX6EQNO33T96S7V/Garden+Villa+1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1680344545031-LG6OKGX6EQNO33T96S7V/Garden+Villa+1.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1680344545031-LG6OKGX6EQNO33T96S7V/Garden+Villa+1.jpg?format=1500w 1500w" sizes="(min-width: 1440px) 420px, (min-width: 1000px) 29vw, 52vw" width="2500" height="1669" alt="Garden Villa bedroom under a vaulted white ceiling with fan, canopy bed and glass doors to a terrace hammock" loading="lazy" decoding="async">
+    </article>
+
+    <article class="villas-feature" id="garden-villa" data-villa-feature data-side="left" data-wake="garden" data-beds="1" data-family="false" aria-labelledby="garden-villa-title">
+      <div class="villas-feature__photos">
+        <figure class="media villas-feature__hero" style="--focal: 45% 50%" data-reveal data-alt="Garden Villa terrace with a curved wooden hammock, table and chairs before a white wall and dense tropical foliage">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1533284612030-82FMW3ZFNZ6TYYNDU7QN/bv2.jpg?format=2500w 2500w" sizes="(min-width: 1440px) 660px, (min-width: 1000px) 46vw, 86vw" width="2500" height="1667" alt="Garden Villa terrace with a curved wooden hammock, table and chairs before a white wall and dense tropical foliage" loading="lazy" decoding="async">
+        </figure>
+        <figure class="media villas-feature__second" style="--focal: 50% 50%" data-reveal="soft" data-alt="Garden Villa bedroom under a vaulted white ceiling with fan, canopy bed and glass doors to a terrace hammock">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1680344545031-LG6OKGX6EQNO33T96S7V/Garden+Villa+1.jpg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1680344545031-LG6OKGX6EQNO33T96S7V/Garden+Villa+1.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1680344545031-LG6OKGX6EQNO33T96S7V/Garden+Villa+1.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1680344545031-LG6OKGX6EQNO33T96S7V/Garden+Villa+1.jpg?format=1000w 1000w" sizes="(min-width: 1440px) 330px, (min-width: 1000px) 23vw, 44vw" width="2500" height="1669" alt="Garden Villa bedroom under a vaulted white ceiling with fan, canopy bed and glass doors to a terrace hammock" loading="lazy" decoding="async">
         </figure>
       </div>
-      <div class="villas-villa__text">
-        <div class="villas-villa__head">
-          <p class="villas-villa__kicker"><span class="villas-villa__no" aria-hidden="true">11</span><span class="label label--brass">In the garden</span></p>
-          <h2 class="title villas-villa__name" id="garden-villa-title">Garden Villa</h2>
-          <p class="villas-villa__line">Tucked into the green, only steps from everything on the island.</p>
+      <div class="villas-feature__text">
+        <p class="eyebrow">In the garden</p>
+        <h2 class="villas-feature__name" id="garden-villa-title">Garden Villa</h2>
+        <dl class="villas-facts">
+          <div><dt>Size</dt><dd>101 sqm</dd></div>
+          <div><dt>Bedroom</dt><dd>One</dd></div>
+          <div><dt>Garden</dt><dd>Private</dd></div>
+          <div><dt>Terrace</dt><dd>Large</dd></div>
+        </dl>
+        <p class="villas-feature__line">Tucked into the green, only steps from everything on the island.</p>
+        <ul class="villas-feature__list" role="list" aria-label="Highlights">
+          <li>Garden veranda</li>
+          <li>Large bath tub and outdoor shower</li>
+          <li>Steps from all resort facilities</li>
+        </ul>
+        <div class="villas-feature__actions">
+          <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="garden-villa">Book this villa<span class="visually-hidden">: Garden Villa</span></a>
+          <a class="pill villas-feature__official" href="https://www.ayadamaldives.com/garden-villa" target="_blank" rel="noopener">Official villa page<span class="visually-hidden">: Garden Villa, opens in a new tab</span><svg class="villas-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a>
         </div>
-        <div class="villas-villa__body">
-          <dl class="facts villas-villa__facts">
-            <div><dt>Size</dt><dd>101 sqm</dd></div>
-            <div><dt>Bedroom</dt><dd>One</dd></div>
-            <div><dt>Pool</dt><dd>No pool</dd></div>
-            <div><dt>Access</dt><dd>Steps from all resort facilities</dd></div>
-          </dl>
-          <ul class="villas-tags" role="list" aria-label="Features">
-            <li>Large terrace</li>
-            <li>Private garden</li>
-            <li>Bath tub and outdoor shower</li>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="villas-end" data-section="villas-end" id="in-every-villa" aria-labelledby="villas-end-title">
+  <div class="section-card surface-limestone villas-end__card">
+    <div class="villas-end__grid">
+      <figure class="media villas-end__photo" style="--focal: 45% 62%" data-reveal data-alt="Freestanding bathtub on a water-villa deck facing a golden sunset over the sea">
+          <img src="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1571636693434-DMM5J2E3ZGW8151NKQV7/2.jpeg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1571636693434-DMM5J2E3ZGW8151NKQV7/2.jpeg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1571636693434-DMM5J2E3ZGW8151NKQV7/2.jpeg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/5b4f0c8d89c17294e53d4ffc/1571636693434-DMM5J2E3ZGW8151NKQV7/2.jpeg?format=1500w 1500w" sizes="(min-width: 1440px) 560px, (min-width: 1000px) 40vw, 90vw" width="2500" height="3125" alt="Freestanding bathtub on a water-villa deck facing a golden sunset over the sea" loading="lazy" decoding="async">
+        </figure>
+      <div class="villas-end__text">
+        <p class="eyebrow">In every villa</p>
+        <h2 class="title" id="villas-end-title">The comforts we never leave out.</h2>
+        <p class="lede">A bath tub and an outdoor shower, Harman Kardon surround sound, and a Nespresso machine with tea-making facilities.</p>
+        <div class="villas-end__direct">
+          <h3 class="villas-end__h3">When you book direct</h3>
+          <ul class="villas-end__benefits" role="list">
+            <li>Guaranteed best rate</li>
+            <li>A spa credit of USD 50 per adult, per stay</li>
+            <li>Sparkling wine or soft drinks, once during your stay</li>
+            <li>Bed decoration on arrival</li>
+            <li>Kayaks and paddleboards, subject to availability</li>
+            <li>Priority check-in and late check-out, subject to availability</li>
           </ul>
-          <div class="villas-villa__actions">
-            <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates" data-villa="garden-villa">Reserve this villa<span class="visually-hidden">: Garden Villa</span></a>
-            <a class="link ext villas-villa__live" href="https://www.ayadamaldives.com/garden-villa" target="_blank" rel="noopener">On the official site<span class="visually-hidden">: Garden Villa, opens in a new tab</span></a>
-          </div>
+        </div>
+        <div class="villas-end__actions">
+          <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-step="dates">Check availability</a>
+          <a class="pill" href="#finder">Back to all villas</a>
         </div>
       </div>
     </div>
   </div>
 </section>
-<section class="villas-end" data-section="villas-end" aria-labelledby="villas-end-title">
-  <div class="wrap villas-end__inner">
-    <span class="rule" aria-hidden="true"></span>
-    <h2 class="subtitle" id="villas-end-title">In every villa</h2>
-    <p class="villas-end__line">A bath tub and an outdoor shower, Harman Kardon surround sound, and a Nespresso machine with tea.</p>
-    <a class="pill" href="#finder">Back to the finder <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"/></svg></a>
-  </div>
-</section>
-<nav class="villas-jump" aria-label="Villas on this page" data-villas-jump>
-  <button class="villas-jump__toggle" type="button" aria-expanded="false" aria-controls="villas-jump-list">
-    <span class="visually-hidden">Jump to a villa. Now at </span><span class="villas-jump__no" data-jump-no aria-hidden="true">01</span><span class="villas-jump__of" aria-hidden="true">/ 11</span><span class="visually-hidden" data-jump-name>Ayada Royal Ocean Suite</span><svg class="villas-jump__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l4-4 4 4"/></svg>
-  </button>
-  <div class="villas-jump__panel" id="villas-jump-list">
-    <ol class="villas-jump__list" role="list">
-      <li><a href="#ayada-royal-ocean-suite" data-jump-link><span class="villas-jump__no" aria-hidden="true">01</span>Ayada Royal Ocean Suite</a></li>
-      <li><a href="#sunset-family-ocean-suite" data-jump-link><span class="villas-jump__no" aria-hidden="true">02</span>Sunset Family Ocean Suite</a></li>
-      <li><a href="#sunset-ocean-suite" data-jump-link><span class="villas-jump__no" aria-hidden="true">03</span>Sunset Ocean Suite</a></li>
-      <li><a href="#sunset-family-lagoon-suite" data-jump-link><span class="villas-jump__no" aria-hidden="true">04</span>Sunset Family Lagoon Suite</a></li>
-      <li><a href="#sunset-lagoon-suite" data-jump-link><span class="villas-jump__no" aria-hidden="true">05</span>Sunset Lagoon Suite</a></li>
-      <li><a href="#beach-family-suite" data-jump-link><span class="villas-jump__no" aria-hidden="true">06</span>Beach Family Suite</a></li>
-      <li><a href="#sunset-beach-suite" data-jump-link><span class="villas-jump__no" aria-hidden="true">07</span>Sunset Beach Suite</a></li>
-      <li><a href="#beach-suite" data-jump-link><span class="villas-jump__no" aria-hidden="true">08</span>Beach Suite</a></li>
-      <li><a href="#ocean-villa" data-jump-link><span class="villas-jump__no" aria-hidden="true">09</span>Ocean Villa</a></li>
-      <li><a href="#beach-villa" data-jump-link><span class="villas-jump__no" aria-hidden="true">10</span>Beach Villa</a></li>
-      <li><a href="#garden-villa" data-jump-link><span class="villas-jump__no" aria-hidden="true">11</span>Garden Villa</a></li>
-    </ol>
-    <a class="villas-jump__back" href="#finder">Back to the finder</a>
-  </div>
-</nav>
 </main>
 <!-- shell:footer -->
 <footer class="site-footer" id="site-index">
   <div class="site-footer__card">
     <div class="site-footer__top">
-      <div class="stack" style="--stack: 10px">
-        <p class="subtitle">Ayada Maldives</p>
-        <p class="muted small">Magudhuva Island, Gaafu Dhaalu Atoll, Republic of Maldives</p>
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="index.html"><span class="site-logo"></span><span class="visually-hidden">Ayada Maldives, home</span></a>
+        <address>Magudhuva Island, Gaafu Dhaalu Atoll<br>Republic of Maldives<br><a href="tel:+9606844444">+960 684 4444</a><br><a href="mailto:info@ayadamaldives.com">info@ayadamaldives.com</a></address>
+        <div><a class="pill pill--light" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open>Book your stay</a></div>
       </div>
-      <div class="cluster">
-        <a class="pill" href="tel:+9606844444">+960 684 4444</a>
-        <a class="pill" href="mailto:info@ayadamaldives.com">info@ayadamaldives.com</a>
-        <a class="pill pill--solid" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open>Reserve</a>
+      <nav class="site-footer__cols" aria-label="Site index">
+        <div>
+          <h2>Stay</h2>
+          <ul role="list">
+            <li><a href="villas.html" data-nav="villas" aria-current="page">Villas &amp; Suites</a></li>
+            <li><a href="dining.html" data-nav="dining">Dining</a></li>
+            <li><a href="dining.html#all-inclusive">All-Inclusive</a></li>
+            <li><a href="surf.html" data-nav="surf">Surf</a></li>
+            <li><a href="island.html#activities" data-nav="island">Activities</a></li>
+            <li><a href="island.html#spa">AySpa</a></li>
+            <li><a href="island.html#weddings">Weddings</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Plan</h2>
+          <ul role="list">
+            <li><a href="island.html#festive">Festive 2026</a></li>
+            <li><a href="island.html#offers">Offers</a></li>
+            <li><a href="contact.html#getting-here">Getting here</a></li>
+            <li><a href="island.html#map">Resort map</a></li>
+            <li><a href="island.html#gallery">Gallery</a></li>
+            <li><a href="contact.html" data-nav="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Good to know</h2>
+          <ul role="list">
+            <li><a class="ext" href="https://www.ayadamaldives.com/s/Safety-Information.pdf" target="_blank" rel="noopener">Safety information</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/terms-conditions" target="_blank" rel="noopener">Terms and conditions</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/privacy-policy" target="_blank" rel="noopener">Privacy policy</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/careers" target="_blank" rel="noopener">Careers</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/amp" target="_blank" rel="noopener">Media enquiries</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/brandambassador" target="_blank" rel="noopener">Brand ambassador programme</a></li>
+            <li><a class="ext" href="https://www.ayadamaldives.com/travel-agent-partners" target="_blank" rel="noopener">Travel agents</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul role="list">
+            <li><a class="ext" href="https://www.instagram.com/ayadamaldivesresort/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a class="ext" href="https://www.instagram.com/ayadamaldivessurf/" target="_blank" rel="noopener">Surf on Instagram</a></li>
+            <li><a class="ext" href="https://www.facebook.com/ayada" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a class="ext" href="https://x.com/ayadamaldives" target="_blank" rel="noopener">X</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer__row">
+      <div class="site-footer__apps" aria-label="The Ayada app">
+        <a href="https://apps.apple.com/tr/app/ayada-maldives/id1457200466" target="_blank" rel="noopener"><img src="assets/app-store-badge.svg" width="120" height="40" alt="Download the Ayada app on the App Store" loading="lazy"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.ayada.hotelapp" target="_blank" rel="noopener"><img class="gp" src="assets/google-play-badge.png" width="150" height="58" alt="Get the Ayada app on Google Play" loading="lazy"></a>
+      </div>
+      <div class="site-footer__social">
+        <a href="https://www.instagram.com/ayadamaldivesresort/" target="_blank" rel="noopener" aria-label="Ayada Maldives on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.facebook.com/ayada" target="_blank" rel="noopener" aria-label="Ayada Maldives on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21h3z"/></svg></a>
+        <a href="https://x.com/ayadamaldives" target="_blank" rel="noopener" aria-label="Ayada Maldives on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3.5h3l-6.6 7.5 7.7 9.5h-6l-4.7-6.1-5.4 6.1h-3l7-8L2.5 3.5h6.2l4.3 5.6 4.8-5.6zm-1 15.3h1.7L7.3 5.1H5.5l11.3 13.7z"/></svg></a>
       </div>
     </div>
-    <nav class="site-footer__cols" aria-label="Site index">
-      <div>
-        <h2>Stay</h2>
-        <ul role="list">
-          <li><a href="villas.html" data-nav="villas" aria-current="page">Villas &amp; Suites</a></li>
-          <li><a href="dining.html" data-nav="dining">Dining</a></li>
-          <li><a href="dining.html#all-inclusive">All-Inclusive</a></li>
-          <li><a href="surf.html" data-nav="surf">Surf</a></li>
-          <li><a href="island.html#activities" data-nav="island">Activities</a></li>
-          <li><a href="island.html#spa">AySpa</a></li>
-          <li><a href="island.html#weddings">Weddings</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Plan</h2>
-        <ul role="list">
-          <li><a href="island.html#festive">Festive 2026</a></li>
-          <li><a href="island.html#offers">Offers</a></li>
-          <li><a href="contact.html#getting-here">Getting here</a></li>
-          <li><a href="island.html#map">Resort map</a></li>
-          <li><a href="island.html#gallery">Gallery</a></li>
-          <li><a href="contact.html" data-nav="contact">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Good to know</h2>
-        <ul role="list">
-          <li><a class="ext" href="https://www.ayadamaldives.com/s/Safety-Information.pdf" target="_blank" rel="noopener">Safety information</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/terms-conditions" target="_blank" rel="noopener">Terms and conditions</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/privacy-policy" target="_blank" rel="noopener">Privacy policy</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/careers" target="_blank" rel="noopener">Careers</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/amp" target="_blank" rel="noopener">Media enquiries</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/brandambassador" target="_blank" rel="noopener">Brand ambassador programme</a></li>
-          <li><a class="ext" href="https://www.ayadamaldives.com/travel-agent-partners" target="_blank" rel="noopener">Travel agents</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Follow</h2>
-        <ul role="list">
-          <li><a class="ext" href="https://www.instagram.com/ayadamaldivesresort/" target="_blank" rel="noopener">Instagram @ayadamaldivesresort</a></li>
-          <li><a class="ext" href="https://www.instagram.com/ayadamaldivessurf/" target="_blank" rel="noopener">Surf @ayadamaldivessurf</a></li>
-          <li><a class="ext" href="https://www.facebook.com/ayada" target="_blank" rel="noopener">Facebook</a></li>
-          <li><a class="ext" href="https://x.com/ayadamaldives" target="_blank" rel="noopener">X</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>The Ayada app</h2>
-        <ul role="list">
-          <li><a class="ext" href="https://apps.apple.com/tr/app/ayada-maldives/id1457200466" target="_blank" rel="noopener">App Store, for iPhone</a></li>
-          <li><a class="ext" href="https://play.google.com/store/apps/details?id=com.ayada.hotelapp" target="_blank" rel="noopener">Google Play, for Android</a></li>
-        </ul>
-      </div>
-    </nav>
     <div class="site-footer__base">
       <p>Concept by Dheemi Studio. Not the official website of Ayada Maldives. Photos: Ayada Maldives.</p>
       <a class="ext" href="https://www.ayadamaldives.com/" target="_blank" rel="noopener">The official website</a>
     </div>
   </div>
 </footer>
-<aside aria-label="Reserve"><a class="pill pill--brass reserve-pill" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-reserve-pill>Reserve</a></aside>
+<aside aria-label="Reserve"><a class="pill pill--brass reserve-pill" href="https://www.simplebooking.it/ibe2/hotel/5739" data-booking-open data-reserve-pill>Book your stay</a></aside>
 <!-- /shell:footer -->
 <!-- shell:scripts -->
 <script src="vendor/gsap.min.js" defer></script>

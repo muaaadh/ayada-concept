@@ -1,123 +1,94 @@
-/* surf page: the surf year (season tabs), today's place in it, and the "Now" chip.
-   Everything readable is already in surf.html; this only adds the behaviour. */
+/* surf page: everything readable is already in surf.html.
+   This adds the breaks carousel's progress and arrow states, opens the rail at a
+   linked break, and marks this season and this month in the surf calendar. */
 import './site.js';
 import { motion } from './site.js';
-import { seasons, currentSeason } from './data.js';
+import { currentSeason } from './data.js';
 
-const nowId = currentSeason();
-const nowSeason = seasons.find((s) => s.id === nowId);
+/* Breaks carousel ---------------------------------------------------------------- */
+function initBreaks() {
+  const rail = document.getElementById('surf-breaks-rail');
+  if (!rail) return;
+  const bar = document.querySelector('[data-surf-progress] > span');
+  const prev = document.querySelector('[data-rail-prev="surf-breaks-rail"]');
+  const next = document.querySelector('[data-rail-next="surf-breaks-rail"]');
 
-/* "Now: mid-November to mid-February" on the hero photo */
-function initNowChip() {
-  const chip = document.querySelector('[data-surf-now-chip]');
-  if (!chip || !nowSeason) return;
-  const text = chip.querySelector('[data-surf-now-text]');
-  const label = nowSeason.label;
-  text.textContent = label.charAt(0).toLowerCase() + label.slice(1);
-  chip.hidden = false;
-}
-
-/* Today as a fraction of the year, on the same 0..12 month scale as the spans */
-function yearFraction(d = new Date()) {
-  const days = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate();
-  return (d.getMonth() + (d.getDate() - 1) / days) / 12;
-}
-
-function initYear(section) {
-  const year = section.querySelector('[data-surf-year]');
-  const list = section.querySelector('[data-surf-tabs]');
-  if (!year || !list) return;
-  const tabs = [...list.querySelectorAll('[data-season]')];
-  const panels = new Map([...section.querySelectorAll('[data-season-panel]')].map((p) => [p.dataset.seasonPanel, p]));
-
-  // "Now" tags on the current season's row and note
-  section.querySelectorAll(`#season-tab-${nowId} [data-surf-now-tag], #season-${nowId} [data-surf-now-tag]`).forEach((t) => { t.hidden = false; });
-
-  // today's line
-  const line = year.querySelector('[data-surf-now-line]');
-  if (line) {
-    const f = yearFraction();
-    line.style.setProperty('--now', f.toFixed(4));
-    line.classList.toggle('is-end', f > 0.94);
-    line.hidden = false;
-  }
-
-  // tabs: rows become tabs, notes become their panels
-  list.setAttribute('role', 'tablist');
-  list.setAttribute('aria-orientation', 'vertical');
-  tabs.forEach((tab) => {
-    const id = tab.dataset.season;
-    const panel = panels.get(id);
-    tab.setAttribute('role', 'tab');
-    if (panel) {
-      tab.setAttribute('aria-controls', panel.id);
-      panel.setAttribute('role', 'tabpanel');
-      panel.setAttribute('aria-labelledby', tab.id);
-      panel.setAttribute('tabindex', '0');
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    const max = rail.scrollWidth - rail.clientWidth;
+    const pos = max > 0 ? Math.min(1, Math.max(0, rail.scrollLeft / max)) : 0;
+    const thumb = Math.min(1, rail.clientWidth / rail.scrollWidth);
+    if (bar) {
+      bar.style.setProperty('--thumb', thumb.toFixed(4));
+      // the thumb travels the free part of the track: (1 - thumb) of its width
+      bar.style.setProperty('--x', `${((pos * (1 - thumb)) / thumb * 100).toFixed(2)}%`);
     }
-  });
-
-  const select = (id, { focus = false, animate = true } = {}) => {
-    tabs.forEach((tab) => {
-      const on = tab.dataset.season === id;
-      tab.setAttribute('aria-selected', String(on));
-      tab.tabIndex = on ? 0 : -1;
-      if (on && focus) tab.focus();
-    });
-    panels.forEach((panel, key) => {
-      const on = key === id;
-      const was = !panel.hidden;
-      panel.hidden = !on;
-      if (on && !was && animate && !motion.reduced) {
-        panel.classList.remove('is-entering');
-        void panel.offsetWidth;
-        panel.classList.add('is-entering');
-      }
-    });
+    if (prev) prev.disabled = rail.scrollLeft <= 2;
+    if (next) next.disabled = rail.scrollLeft >= max - 2;
   };
+  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+  rail.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
 
-  list.addEventListener('click', (e) => {
-    const tab = e.target.closest('[role="tab"]');
-    if (!tab) return;
-    e.preventDefault();
-    select(tab.dataset.season);
-  });
-  list.addEventListener('keydown', (e) => {
-    const i = tabs.indexOf(document.activeElement);
-    if (i === -1) return;
-    let next = null;
-    if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = (i + 1) % tabs.length;
-    else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = (i - 1 + tabs.length) % tabs.length;
-    else if (e.key === 'Home') next = 0;
-    else if (e.key === 'End') next = tabs.length - 1;
-    else if (e.key === ' ' || e.key === 'Spacebar') { e.preventDefault(); select(tabs[i].dataset.season); return; }
-    if (next === null) return;
-    e.preventDefault();
-    select(tabs[next].dataset.season, { focus: true });
+  // keyboard: arrow keys step the rail when it has focus
+  rail.addEventListener('keydown', (e) => {
+    if (e.target !== rail) return;
+    if (e.key === 'ArrowRight') { e.preventDefault(); next?.click(); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); prev?.click(); }
   });
 
-  // a link to #season-<id> (or a reload on one) opens that season
-  const fromHash = () => {
-    const m = location.hash.match(/^#season-(?:tab-)?([a-z-]+)$/);
-    if (m && panels.has(m[1])) { select(m[1], { animate: false }); return true; }
-    return false;
+  // a link to one break (#love-charms) brings its card into the rail's view
+  const showBreak = (id, { smooth = true } = {}) => {
+    const card = id && rail.querySelector(`#${CSS.escape(id)}`);
+    if (!card) return false;
+    const item = card.closest('li') || card;
+    const pad = parseFloat(getComputedStyle(rail).scrollPaddingLeft) || 0;
+    rail.scrollTo({ left: Math.max(0, item.offsetLeft - pad), behavior: smooth && !motion.reduced ? 'smooth' : 'auto' });
+    return true;
   };
-  if (!fromHash()) select(nowId && panels.has(nowId) ? nowId : tabs[0].dataset.season, { animate: false });
-  window.addEventListener('hashchange', fromHash);
-
-  // the season spans draw in, left to right, as the year comes into view
-  if (!motion.reduced && 'IntersectionObserver' in window) {
-    year.classList.add('is-armed');
-    const io = new IntersectionObserver((entries) => {
-      if (entries.some((en) => en.isIntersecting)) {
-        year.classList.add('is-in');
-        io.disconnect();
-      }
-    }, { rootMargin: '0px 0px -15% 0px' });
-    io.observe(year);
-  }
+  const fromHash = (smooth) => showBreak(decodeURIComponent(location.hash.slice(1)), { smooth });
+  fromHash(false);
+  window.addEventListener('hashchange', () => fromHash(true));
+  // same-page links to a break: site.js glides the page down, we slide the rail across
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href*="#"]');
+    if (!a) return;
+    const url = new URL(a.href, location.href);
+    if (url.pathname !== location.pathname || url.hash.length < 2) return;
+    const id = decodeURIComponent(url.hash.slice(1));
+    if (rail.querySelector(`#${CSS.escape(id)}`)) requestAnimationFrame(() => showBreak(id));
+  });
 }
 
-initNowChip();
-const seasonsSection = document.querySelector('[data-section="surf-seasons"]');
-if (seasonsSection) initYear(seasonsSection);
+/* Surf calendar: this season, this month, bars that draw in -------------------- */
+function initCalendar() {
+  const cal = document.querySelector('[data-surf-cal]');
+  if (!cal) return;
+  const nowId = currentSeason();
+  const rows = [...cal.querySelectorAll('[data-season]')];
+  rows.forEach((row, i) => {
+    row.style.setProperty('--row', i);
+    if (row.dataset.season !== nowId) return;
+    row.classList.add('is-now');
+    const tag = row.querySelector('[data-surf-now]');
+    if (tag) tag.hidden = false;
+  });
+  if (rows.some((r) => r.classList.contains('is-now'))) cal.classList.add('has-now');
+
+  let month;
+  try { month = Number(new Intl.DateTimeFormat('en-GB', { month: 'numeric', timeZone: 'Indian/Maldives' }).format(new Date())); }
+  catch (e) { month = new Date().getMonth() + 1; }
+  cal.querySelector(`[data-month="${month}"]`)?.classList.add('is-now');
+
+  if (motion.reduced || !('IntersectionObserver' in window)) return;
+  cal.classList.add('is-armed');
+  const io = new IntersectionObserver((entries) => {
+    if (entries.some((en) => en.isIntersecting)) { cal.classList.add('is-in'); io.disconnect(); }
+  }, { rootMargin: '0px 0px -15% 0px' });
+  io.observe(cal);
+}
+
+initBreaks();
+initCalendar();

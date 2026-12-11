@@ -1,501 +1,332 @@
 /* Ayada Maldives concept: island page sections (in page order). */
 
 /* ==== intro ==== */
-/* The page opens quietly: one display line, a short line beside it,
-   a rounded index of the page, then the island from above. */
-.intro {
-  padding-top: calc(var(--header-h) + clamp(28px, 5vw, 80px));
-  padding-bottom: clamp(56px, 7vw, 112px);
+/* The page opens on a framed photograph of the island (site.css .page-hero),
+   then a slim index of the page underneath. */
+.intro-hero .lede { max-width: 44ch; }
+.intro-hero::after { background: rgba(43, 26, 10, .32); }
+.intro-index {
+  width: 100%; max-width: var(--maxw); margin-inline: auto;
+  padding: clamp(14px, 2vw, 28px) var(--gutter) 0;
 }
-.intro-head {
-  display: grid;
-  gap: clamp(14px, 2vw, 24px) clamp(32px, 5vw, 96px);
-  align-items: end;
+.intro-index__list {
+  position: relative;
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 0 clamp(6px, 2.6vw, 44px);
+  padding-bottom: clamp(10px, 1.4vw, 20px);
 }
-@media (min-width: 900px) {
-  .intro-head { grid-template-columns: minmax(0, 1fr) minmax(0, 30ch); }
+/* a hairline under the index, drawn as a rounded 1px line */
+.intro-index__list::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: var(--line); border-radius: var(--r-pill);
 }
-.intro-titles { display: grid; gap: clamp(14px, 1.6vw, 22px); }
-.intro-title { margin: 0; }
-.intro-lede { max-width: 30ch; padding-bottom: .4em; text-wrap: balance; }
-
-.intro-index { margin-top: clamp(24px, 3.2vw, 44px); }
-.intro-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.intro-index a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px;
+  font-size: var(--fs-small); font-weight: 500; color: var(--ink-2); text-decoration: none;
+  text-decoration-thickness: 1px; text-underline-offset: .5em;
+  border-radius: var(--r-xs);
+  transition: color var(--dur-s) var(--ease), text-underline-offset var(--dur-s) var(--ease);
+}
+.intro-index a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--brass); text-underline-offset: .38em; }
 @media (max-width: 599px) {
-  .intro-pills { gap: 6px; }
-  .intro-pills .pill { min-height: 44px; padding: 0 17px; }
+  .intro-index__list { gap: 0 2px; }
+  .intro-index a { padding: 0 9px; font-size: 14px; }
 }
-
-/* The photo sits a little wider than the text column, like a frame. */
-.intro-photo {
-  --ratio: 5 / 4;
-  margin-top: clamp(28px, 4vw, 56px);
-  margin-inline: calc(var(--inset) - var(--gutter));
-}
-@media (min-width: 700px) { .intro-photo { --ratio: 16 / 9; } }
-@media (min-width: 1100px) { .intro-photo { --ratio: 21 / 9; } }
-@media (min-width: 1100px) and (max-height: 760px) { .intro-photo { --ratio: 5 / 2; } }
 
 /* ==== activities ==== */
-/* Island days: nine activities, a sticky pill sub-nav, photos leading. */
-.activities { padding-block: var(--section-s) var(--section); }
-.activities-head { display: grid; gap: 18px; justify-items: start; }
-.activities-head .lede { max-width: 28ch; }
+/* Activities: nine photo cards in a calm grid. Photos lead; each card has a name,
+   two short lines, opening hours where the resort gives them, and a link. */
+.activities-head {
+  display: grid; justify-items: center; gap: 18px; text-align: center;
+  max-width: 760px; margin: 0 auto clamp(40px, 5.4vw, 88px);
+}
+.activities-head .lede { max-width: 44ch; margin-inline: auto; }
 
-/* Sticky pill sub-nav. It sits under the header while the header is showing,
-   and rises to the top edge when the header steps away. */
-.activities-nav {
-  position: sticky; top: 76px; z-index: 30;
-  display: flex; justify-content: center;
-  margin-top: clamp(36px, 4.4vw, 64px);
-  padding-inline: var(--inset);
-  pointer-events: none;
-  transition: top var(--dur-s) var(--ease);
-}
-body:has(.site-header.is-hidden) .activities-nav { top: 12px; }
-.activities-nav__track {
-  pointer-events: auto;
-  max-width: 100%;
-  overflow-x: auto; overscroll-behavior-x: contain;
-  scrollbar-width: none;
-  padding: 4px;
-  border-radius: var(--r-pill);
-  background: var(--shell);
-  border: 1px solid var(--line);
-  box-shadow: 0 10px 30px rgba(14, 47, 55, .07);
-}
-.activities-nav__track::-webkit-scrollbar { display: none; }
-.activities-nav__track.is-dragging { cursor: grabbing; user-select: none; }
-.activities-nav__track.is-dragging a { pointer-events: none; }
-.activities-nav__list { display: flex; gap: 2px; width: max-content; }
-.activities-nav__link {
-  display: inline-flex; align-items: center;
-  min-height: 44px; padding: 0 18px;
-  border-radius: var(--r-pill);
-  font-size: var(--fs-small); font-weight: 500; line-height: 1; white-space: nowrap;
-  color: var(--ink-2); text-decoration: none;
-  transition: background-color var(--dur-s) var(--ease), color var(--dur-s) var(--ease);
-  -webkit-tap-highlight-color: transparent;
-}
-.activities-nav__link:hover { color: var(--ink); background: color-mix(in srgb, var(--limestone) 70%, transparent); }
-.activities-nav__link[aria-current='true'] { background: var(--deep); color: var(--on-dark); }
-.activities-nav__link:focus-visible { outline-offset: -4px; border-radius: var(--r-pill); }
-.activities-nav__link[aria-current='true']:focus-visible { outline-color: var(--shell); }
-
-/* The grid: photos lead, layouts vary, every item keeps its own top so the
-   sub-nav always knows which one you are reading. */
 .activities-grid {
-  --col-gap: clamp(16px, 2.2vw, 32px);
-  display: grid; gap: clamp(64px, 7vw, 112px) var(--col-gap);
-  margin-top: clamp(48px, 6vw, 96px);
+  display: grid; grid-template-columns: minmax(0, 1fr);
+  gap: clamp(44px, 4.4vw, 72px) clamp(16px, 2.2vw, 32px);
 }
-.activities-item { min-width: 0; scroll-margin-top: 104px; }
-.activities-item__media { width: 100%; }
-.activities-item__text { display: grid; gap: 10px; justify-items: start; margin-top: clamp(18px, 1.8vw, 24px); max-width: 42ch; }
-.activities-item__name { margin-bottom: 2px; }
-.activities-item__line { font-size: var(--fs-body); }
-.activities-item__line--quiet { font-size: var(--fs-small); color: var(--ink-2); }
-.activities-item__more { margin-top: 6px; font-size: var(--fs-small); }
+@media (min-width: 640px) { .activities-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .activities-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.activities-grid__item { min-width: 0; }
 
-/* Hours: label/value pairs on a hairline */
-.activities-hours { position: relative; display: grid; gap: 0; width: 100%; margin-top: 4px; }
-.activities-hours > div {
+.activities-card { display: grid; gap: clamp(18px, 1.8vw, 26px); align-content: start; scroll-margin-top: 104px; }
+.activities-card__media { --ratio: 3 / 2; }
+@media (min-width: 640px) { .activities-card__media { --ratio: 5 / 6; } }
+.activities-card__body { display: grid; gap: 10px; justify-items: start; }
+.activities-card__name { margin-bottom: 2px; }
+.activities-card__line { max-width: 40ch; }
+.activities-card__note { font-size: var(--fs-small); color: var(--ink-2); max-width: 42ch; }
+.activities-card__more { margin-top: 6px; min-height: 44px; font-size: var(--fs-small); }
+
+/* opening hours: label/value pairs on hairlines */
+.activities-card__hours { width: 100%; margin-top: 6px; }
+.activities-card__hours > div {
   position: relative;
   display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 16px;
   padding: 10px 0;
 }
-/* hairlines drawn as rounded 1px lines */
-.activities-hours::before, .activities-hours > div::after {
-  content: ''; position: absolute; left: 0; right: 0; height: 1px;
-  background: var(--line); border-radius: var(--r-pill);
-}
-.activities-hours::before { top: 0; }
-.activities-hours > div::after { bottom: 0; }
-.activities-hours dt { font-size: var(--fs-label); font-weight: 500; color: var(--ink-2); white-space: nowrap; }
-.activities-hours dd { font-size: var(--fs-small); text-align: right; margin-left: auto; }
-
-/* Frame ratios. Phones: one column, frames kept short; the shark stays portrait. */
-.activities-item__media { --ratio: 4 / 3; }
-.activities-item--8 .activities-item__media { --ratio: 4 / 5; }
-
-/* Tablets: two columns, the right one dropped; the clinic closes the set across both */
-@media (min-width: 640px) and (max-width: 999px) {
-  .activities-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .activities-item--1, .activities-item--6 { grid-column: 1 / -1; }
-  .activities-item--1 .activities-item__media, .activities-item--6 .activities-item__media { --ratio: 16 / 9; }
-  .activities-item--2 .activities-item__media, .activities-item--3 .activities-item__media,
-  .activities-item--7 .activities-item__media, .activities-item--8 .activities-item__media { --ratio: 4 / 5; }
-  .activities-item--5 .activities-item__media { --ratio: 3 / 4; }
-  .activities-item--3, .activities-item--5, .activities-item--8 { margin-top: clamp(150px, 18vw, 180px); }
-}
-
-/* Desktop: pairs of unequal partners that zigzag down the page */
-@media (min-width: 1000px) {
-  .activities-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: start; }
-  /* the reef, then the lagoon */
-  .activities-item--1 { grid-area: 1 / 1 / auto / span 7; }
-  .activities-item--2 { grid-area: 1 / 9 / auto / span 4; margin-top: clamp(140px, 13vw, 200px); }
-  /* under water, then on land: bottoms roughly aligned */
-  .activities-item--3 { grid-area: 2 / 2 / auto / span 5; }
-  .activities-item--4 { grid-area: 2 / 8 / auto / span 5; margin-top: clamp(130px, 9.4vw, 150px); }
-  /* the garden high on the right, the children's lagoon low and wide on the left */
-  .activities-item--5 { grid-area: 3 / 9 / auto / span 4; }
-  .activities-item--6 { grid-area: 3 / 1 / auto / span 7; margin-top: clamp(130px, 12vw, 180px); }
-  /* the island from above on the right, the reef shark low on the left */
-  .activities-item--7 { grid-area: 4 / 6 / auto / span 7; }
-  .activities-item--8 { grid-area: 4 / 1 / auto / span 4; margin-top: clamp(140px, 13vw, 200px); }
-  .activities-item--1 .activities-item__media { --ratio: 3 / 2; }
-  .activities-item--3 .activities-item__media { --ratio: 1 / 1; }
-  .activities-item--2 .activities-item__media, .activities-item--8 .activities-item__media { --ratio: 4 / 5; }
-  .activities-item--4 .activities-item__media, .activities-item--6 .activities-item__media { --ratio: 4 / 3; }
-  .activities-item--5 .activities-item__media { --ratio: 3 / 4; }
-  .activities-item--7 .activities-item__media { --ratio: 3 / 2; }
-}
-
-/* The clinic: a quiet horizontal coda, photo beside its words */
-@media (min-width: 640px) {
-  .activities-item--9 {
-    grid-column: 1 / -1;
-    display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 64px); align-items: center;
-  }
-  .activities-item--9 .activities-item__media { --ratio: 1 / 1; }
-  .activities-item--9 .activities-item__text { margin-top: 0; }
-}
-@media (min-width: 1000px) {
-  .activities-item--9 { grid-area: 5 / 3 / auto / span 8; grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); }
-}
-
-/* ==== spa ==== */
-/* AySpa: a Hammam Rose card, a triptych around one arch, the facts beneath. */
-.spa { padding-block: var(--section-s); }
-.spa .label, .spa .facts dt, .spa .muted { color: var(--ink-2); }
-.spa-inner { position: relative; z-index: 1; display: grid; gap: clamp(40px, 5vw, 80px); justify-items: center; text-align: center; }
-
-.spa-head { display: grid; gap: 18px; justify-items: center; }
-.spa-head .rule { width: 40px; }
-.spa-lede { color: var(--ink); max-width: 30ch; margin-inline: auto; }
-
-/* The triptych: lounge, hammam courtyard (arch), vichy pavilion */
-.spa-triptych {
-  width: 100%;
-  display: grid; align-items: start;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(14px, 2vw, 32px);
-}
-.spa-triptych__arch { grid-column: 1 / -1; grid-row: 1; width: min(100%, 520px); justify-self: center; }
-.spa-triptych__side { --ratio: 1 / 1; grid-row: 2; }
-/* The arch: a true semicircle on top and 22px corners below. (A 999px top radius
-   makes the browser shrink every corner to fit, leaving the bottom near square.) */
-.spa-triptych__arch {
-  --arch-r: 50% 50% var(--r-md) var(--r-md) / 37.5% 37.5% var(--r-md) var(--r-md);
-  border-radius: var(--arch-r);
-}
-.js .spa-triptych__arch[data-reveal] { clip-path: inset(38% 0 0 0 round var(--arch-r)); }
-.js .spa-triptych__arch[data-reveal].is-revealed { clip-path: inset(0 round var(--arch-r)); }
-@media (min-width: 900px) {
-  .spa-triptych { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(24px, 3vw, 48px); }
-  .spa-triptych__arch { grid-column: 2; grid-row: 1; width: 100%; }
-  .spa-triptych__side--left { grid-column: 1; grid-row: 1; --ratio: 4 / 5; margin-top: clamp(120px, 14vw, 220px); }
-  .spa-triptych__side--right { grid-column: 3; grid-row: 1; --ratio: 1 / 1; margin-top: clamp(40px, 5vw, 72px); }
-}
-
-/* Facts under the arch, separated by thin brass lines */
-.spa-detail { display: grid; gap: clamp(22px, 2.4vw, 32px); justify-items: center; width: 100%; max-width: 820px; }
-.spa-facts { width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
-.spa-facts > div { position: relative; padding: 4px clamp(8px, 2vw, 28px); justify-items: center; }
-.spa-facts > div + div::before {
-  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 1px;
-  background: color-mix(in srgb, var(--brass) 70%, transparent); border-radius: var(--r-pill);
-}
-.spa-facts dd { font-size: clamp(24px, 2.6vw, 40px); }
-.spa-facts dt { max-width: 16ch; }
-.spa-relax { max-width: 40ch; color: var(--ink); }
-.spa-hours { justify-content: center; }
-.spa-hours dd { font-size: var(--fs-body); }
-.spa-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 28px; margin-top: 6px; }
-.spa-actions .link { min-height: 44px; }
-
-/* A faint echo of the steam: one or two soft shapes drifting, only while in view */
-.spa-haze { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
-.spa-haze span {
-  position: absolute; border-radius: 50%;
-  width: min(70vw, 900px); aspect-ratio: 1;
-  background: radial-gradient(closest-side, rgba(255, 250, 244, .34), rgba(255, 250, 244, 0));
-  will-change: transform;
-  animation: spa-drift 46s var(--ease) infinite alternate;
-  animation-play-state: paused;
-}
-.spa-haze span:first-child { left: 50%; top: 18%; translate: -50% 0; }
-.spa-haze span:last-child { left: -12%; top: 48%; width: min(46vw, 560px); opacity: .7; animation-duration: 58s; animation-delay: -20s; }
-.spa.is-inview .spa-haze span { animation-play-state: running; }
-@keyframes spa-drift {
-  from { transform: translate3d(-4%, 0, 0) scale(1); }
-  to { transform: translate3d(5%, -6%, 0) scale(1.08); }
-}
-@media (prefers-reduced-motion: reduce) { .spa-haze span { animation: none !important; } }
-html.reduced .spa-haze span { animation: none !important; }
-
-@media (max-width: 559px) {
-  .spa-facts { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(0, 1fr); }
-  .spa-facts dd { font-size: 22px; white-space: nowrap; }
-  .spa-facts > div { padding-inline: 6px; }
-  .spa-facts dt { font-size: var(--fs-label); }
-}
-
-/* ==== weddings ==== */
-/* Weddings: the page turns almost white. Three settings, four packages, one enquiry. */
-.weddings { margin-top: clamp(16px, 2vw, 32px); padding-block: var(--section-s); }
-.weddings-inner { display: grid; gap: clamp(56px, 7vw, 112px); }
-.weddings-head { display: grid; gap: 18px; justify-items: start; align-content: center; }
-/* A quiet white threshold before the chapel. Its height follows the screen so the
-   White Room arch always starts at least one screen below the AySpa arch. */
-.weddings-head { min-height: max(0px, calc(100vh - 700px)); min-height: max(0px, calc(100lvh - 700px)); }
-@media (min-width: 900px) and (max-width: 1199px) {
-  .weddings-head { min-height: max(0px, calc(100vh - 520px)); min-height: max(0px, calc(100lvh - 520px)); }
-}
-.weddings-head .lede { max-width: 32ch; }
-
-/* Settings: the chapel in an arch, the beach dropped beside it, the dhoni in words */
-.weddings-settings { display: grid; gap: clamp(48px, 6vw, 80px); scroll-margin-top: 104px; }
-.weddings-setting { min-width: 0; }
-.weddings-setting__text { display: grid; gap: 8px; margin-top: clamp(18px, 1.8vw, 24px); max-width: 38ch; }
-.weddings-setting__text p, .weddings-setting--dhoni p { color: var(--ink-2); }
-.weddings-setting--chapel .weddings-setting__media {
-  width: min(100%, 520px);
-  --arch-r: 50% 50% var(--r-md) var(--r-md) / 40% 40% var(--r-md) var(--r-md);
-  border-radius: var(--arch-r);
-}
-/* a true semicircle over 22px corners (a 999px radius would shrink the bottom corners) */
-.js .weddings-setting--chapel .weddings-setting__media[data-reveal] { clip-path: inset(38% 0 0 0 round var(--arch-r)); }
-.js .weddings-setting--chapel .weddings-setting__media[data-reveal].is-revealed { clip-path: inset(0 round var(--arch-r)); }
-.weddings-settings__col { display: grid; gap: clamp(48px, 6vw, 80px); align-content: start; }
-.weddings-setting--dhoni {
-  display: grid; gap: 12px; justify-items: start;
-  padding: clamp(26px, 3vw, 40px);
-  border-radius: var(--r-lg);
-  background: var(--shell);
-  border: 1px solid var(--line);
-}
-.weddings-setting--dhoni .rule { width: 40px; margin-bottom: 6px; }
-.weddings-setting--dhoni p { max-width: 34ch; }
-@media (min-width: 900px) {
-  .weddings-settings { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: clamp(40px, 7vw, 120px); align-items: start; }
-  .weddings-setting--chapel .weddings-setting__media { width: 100%; }
-  .weddings-settings__col { padding-top: clamp(80px, 9vw, 140px); gap: clamp(36px, 4vw, 56px); }
-  .weddings-setting--dhoni { width: min(100%, 440px); }
-}
-
-/* Packages: quiet pills to the brochure */
-.weddings-packages {
-  position: relative;
-  display: grid; gap: 16px; justify-items: start;
-  padding-top: clamp(28px, 3vw, 40px);
-}
-.weddings-packages::before {
+.activities-card__hours > div::before {
   content: ''; position: absolute; left: 0; right: 0; top: 0; height: 1px;
   background: var(--line); border-radius: var(--r-pill);
 }
-.weddings-packages__list { display: flex; flex-wrap: wrap; gap: 10px; }
-.weddings-package { min-height: 44px; padding: 0 20px; background: transparent; }
-.weddings-package .icon { width: 14px; height: 14px; color: var(--ink-2); transition: transform var(--dur-s) var(--ease); }
-.weddings-package:hover .icon { transform: translate(2px, -2px); }
-.weddings-packages__head { display: grid; gap: 6px; }
-@media (min-width: 900px) {
-  .weddings-packages { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: clamp(40px, 7vw, 120px); align-items: center; }
+.activities-card__hours > div:last-child::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: var(--line); border-radius: var(--r-pill);
+}
+.activities-card__hours dt { font-size: var(--fs-label); font-weight: 500; color: var(--ink-2); }
+.activities-card__hours dd { font-size: var(--fs-small); text-align: right; margin-left: auto; }
+
+/* a slow zoom inside the rounded mask */
+@media (hover: hover) {
+  .activities-card .media > img { transition: transform var(--dur-l) var(--ease); }
+  .activities-card:hover .media.is-revealed > img,
+  .activities-card:hover .media:not([data-reveal]) > img { transform: scale(1.04); }
+}
+/* arriving from the menu (island.html#diving): a soft wash for a moment */
+.activities-card { position: relative; }
+.activities-card::before {
+  content: ''; position: absolute; inset: -14px; z-index: -1;
+  border-radius: calc(var(--r-lg) + 14px); background: var(--limestone);
+  opacity: 0; transition: opacity var(--dur-l) var(--ease);
+}
+.activities-card.is-target::before { opacity: 1; }
+.activities-grid { isolation: isolate; }
+
+/* ==== spa ==== */
+/* AySpa: an inset Hammam Rose panel. Two photos on the left (the courtyard in an
+   arch, the vichy pavilion beside it), the words and facts on the right. */
+.spa { padding: clamp(40px, 6.4vw, 112px) clamp(18px, 5.6vw, 96px); }
+.spa-inner {
+  max-width: 1240px; margin-inline: auto;
+  display: grid; gap: clamp(40px, 5vw, 96px); align-items: center;
+}
+@media (min-width: 960px) { .spa-inner { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
+
+.spa-photos { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(12px, 1.6vw, 24px); align-items: end; }
+.spa-photo--detail { margin-bottom: clamp(24px, 6vw, 96px); }
+
+.spa-text { display: grid; gap: 18px; justify-items: start; max-width: 480px; }
+/* brown labels are a touch darker on rose so they keep AA contrast */
+.spa .eyebrow { color: var(--brand-dark); }
+.spa .lede { color: var(--ink-2); max-width: 40ch; }
+.spa-facts {
+  position: relative; width: 100%;
+  grid-template-columns: auto auto auto; justify-content: start; gap: 12px clamp(24px, 3.4vw, 48px);
+  margin-top: 10px; padding-top: 22px;
+}
+.spa-facts::before {
+  content: ''; position: absolute; left: 0; right: 0; top: 0; height: 1px;
+  background: rgba(39, 39, 39, .22); border-radius: var(--r-pill);
+}
+.spa-facts dd { font-size: clamp(28px, 2.6vw, 40px); white-space: nowrap; }
+.spa-facts dt { color: var(--ink-2); }
+.spa-hours { font-size: var(--fs-small); color: var(--ink-2); }
+.spa-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: 8px; }
+.spa-actions .link { min-height: 44px; font-size: var(--fs-small); }
+@media (max-width: 959px) {
+  .spa-text { max-width: none; }
+}
+@media (max-width: 479px) {
+  .spa-facts { gap: 12px 20px; }
+  .spa-facts dd { font-size: 24px; }
+  .spa-actions .pill { width: 100%; }
 }
 
-/* The enquiry: a rounded Shell card on the white */
-.weddings-enquiry {
-  border-radius: var(--r-xl);
-  background: var(--shell);
-  padding: clamp(24px, 4.4vw, 72px);
-  scroll-margin-top: 96px;
+/* very wide screens: the panel stops growing and centres, so the photo never outgrows its pixels */
+.spa { margin-inline: max(var(--inset), calc((100% - 1840px) / 2)); }
+
+/* ==== weddings ==== */
+/* Weddings: an editorial split (the White Room in an arch, the settings beside it),
+   then the enquiry form in an inset Limestone panel. */
+.weddings { padding-bottom: 0; }
+.weddings-split { display: grid; gap: clamp(36px, 5vw, 104px); align-items: center; }
+@media (min-width: 960px) { .weddings-split { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); } }
+.weddings-photo { width: 100%; max-width: 560px; }
+@media (min-width: 960px) { .weddings-photo { justify-self: end; } }
+
+.weddings-text { display: grid; gap: 18px; justify-items: start; max-width: 520px; }
+.weddings-text .lede { max-width: 42ch; }
+.weddings-settings { width: 100%; margin-top: 12px; }
+.weddings-setting {
+  position: relative;
+  display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 4px 12px;
+  padding: 18px 0;
 }
-.weddings-form { display: grid; gap: clamp(28px, 4vw, 64px); scroll-margin-top: 96px; }
-.weddings-form__intro { display: grid; gap: 12px; align-content: start; max-width: 30ch; }
-.weddings-form__fields .check { margin-top: 4px; }
+.weddings-setting::before {
+  content: ''; position: absolute; left: 0; right: 0; top: 0; height: 1px;
+  background: var(--line); border-radius: var(--r-pill);
+}
+.weddings-setting:last-child::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: var(--line); border-radius: var(--r-pill);
+}
+.weddings-setting__n { grid-row: 1 / span 2; padding-top: 6px; font-family: var(--font-caps); font-size: 12px; letter-spacing: .14em; color: var(--brass-ink); }
+.weddings-setting__name { font-family: var(--font-display); font-size: clamp(22px, 1.9vw, 26px); line-height: 1.2; }
+.weddings-setting p { grid-column: 2; font-size: var(--fs-small); color: var(--ink-2); max-width: 44ch; }
+.weddings-packages { font-size: var(--fs-small); color: var(--ink-2); max-width: 46ch; }
+.weddings-packages .link { display: inline; font-weight: 500; color: var(--ink); }
+.weddings-cta { margin-top: 6px; }
+
+/* The enquiry panel */
+.weddings-enquiry { margin-top: var(--section); padding: clamp(28px, 5.6vw, 96px) clamp(18px, 5.6vw, 96px); scroll-margin-top: 96px; }
+.weddings-enquiry__inner {
+  max-width: 1240px; margin-inline: auto;
+  display: grid; gap: clamp(32px, 5vw, 96px);
+}
+@media (min-width: 960px) { .weddings-enquiry__inner { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; } }
+.weddings-enquiry__intro { display: grid; gap: 16px; align-content: start; justify-items: start; }
+.weddings-enquiry__title { font-size: clamp(32px, 3.2vw, 48px); }
+.weddings-enquiry__intro .lede { max-width: 36ch; }
+.weddings-enquiry__photo { width: 100%; margin-top: clamp(8px, 1.6vw, 24px); }
+@media (max-width: 959px) { .weddings-enquiry__photo { display: none; } }
+
+.weddings-form { scroll-margin-top: 120px; }
+.weddings-form .input, .weddings-form .select, .weddings-form .textarea { background-color: rgba(255, 255, 255, .7); }
 .weddings-optional { font-weight: 400; color: var(--ink-2); }
-@media (min-width: 900px) {
-  .weddings-form { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); }
-}
-.weddings-done { display: grid; gap: 16px; justify-items: start; background: var(--limestone); max-width: 640px; }
-.weddings-done p { max-width: 44ch; }
+.weddings-form__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; margin-top: 6px; }
+.weddings-form__foot .check { max-width: 36ch; }
+.weddings-form__note { font-size: var(--fs-label); color: var(--ink-2); }
+.weddings-form__note .link { display: inline; }
+@media (max-width: 479px) { .weddings-form__foot .pill { width: 100%; } }
+.weddings-done { display: grid; gap: 16px; justify-items: start; background: var(--shell); padding: clamp(24px, 3vw, 40px); }
+.weddings-done:focus-visible { outline: 1px solid var(--line-strong); outline-offset: 6px; border-radius: var(--r-lg); }
+.weddings-done p { max-width: 46ch; }
 .weddings-done .link { display: inline; }
 /* Chrome moves focus into the date field's own calendar button; keep the ring on the field */
 .weddings-form .input[type='date']:focus { border-color: var(--ink); background: #fff; outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--r-sm); }
 
+/* very wide screens: the panel stops growing and centres, so the photo never outgrows its pixels */
+.weddings-enquiry { margin-inline: max(var(--inset), calc((100% - 1840px) / 2)); }
+
 /* ==== festive ==== */
-/* Festive 2026–27: an evening card in Deep South, laid out like a printed programme. */
-.festive {
-  margin-block: var(--inset);
-  padding: clamp(18px, 4.4vw, 80px);
-}
-.festive-grid {
-  max-width: calc(var(--maxw) - 2 * var(--gutter));
-  margin-inline: auto;
-  display: grid;
-  gap: clamp(28px, 4vw, 64px) clamp(32px, 6vw, 112px);
-  align-items: center;
-}
+/* Festive 2026–27: a dark feature panel. The photo sits inside it with a matching
+   (concentric) radius; the programme reads like a printed card. */
+.festive { margin-top: var(--section-s); padding: clamp(10px, 1.1vw, 16px); }
+.festive-inner { display: grid; }
 @media (min-width: 960px) {
-  .festive-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .festive-inner { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); min-height: clamp(600px, 50vw, 780px); }
 }
-.festive-photo { --ratio: 4 / 3; }
-@media (min-width: 960px) { .festive-photo { --ratio: 4 / 5; } }
-
-@media (max-width: 959px) { .festive-body { padding: 0 clamp(6px, 2vw, 24px) clamp(10px, 2vw, 24px); } }
-.festive-title { margin-top: 18px; }
-.festive-lede { margin-top: 16px; }
-
-.festive-programme {
-  margin-top: clamp(28px, 3.4vw, 44px);
-  border-top: 1px solid var(--line-dark);
+.festive-photo { --ratio: 4 / 3; border-radius: calc(var(--r-xl) - clamp(10px, 1.1vw, 16px)); }
+.js .festive-photo[data-reveal].is-revealed { clip-path: inset(0 round calc(var(--r-xl) - clamp(10px, 1.1vw, 16px))); }
+@media (min-width: 960px) { .festive-photo { aspect-ratio: auto; height: 100%; } }
+.festive-text {
+  display: grid; gap: 18px; align-content: center; justify-items: start;
+  padding: clamp(28px, 4.4vw, 80px) clamp(16px, 4vw, 72px) clamp(24px, 4.4vw, 80px);
 }
+.festive-text .lede { max-width: 40ch; }
+
+.festive-programme { width: 100%; margin-top: 10px; }
 .festive-programme > div {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 6px;
-  padding-block: 18px;
-  border-bottom: 1px solid var(--line-dark);
+  position: relative;
+  display: grid; gap: 4px; padding: 16px 0;
+}
+.festive-programme > div::before {
+  content: ''; position: absolute; left: 0; right: 0; top: 0; height: 1px;
+  background: var(--line-dark); border-radius: var(--r-pill);
+}
+.festive-programme > div:last-child::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: var(--line-dark); border-radius: var(--r-pill);
 }
 @media (min-width: 560px) {
-  .festive-programme > div { grid-template-columns: minmax(150px, 38%) minmax(0, 1fr); gap: 24px; align-items: baseline; }
+  .festive-programme > div { grid-template-columns: minmax(128px, 34%) minmax(0, 1fr); gap: 20px; align-items: baseline; }
 }
 .festive-programme dt { display: grid; gap: 2px; }
-.festive-day {
-  font-family: var(--font-display);
-  font-size: 22px;
-  line-height: 1.15;
-  letter-spacing: -0.01em;
-  color: var(--on-dark);
-}
+.festive-day { font-family: var(--font-display); font-size: 21px; line-height: 1.15; color: var(--on-dark); }
 .festive-occasion { font-size: var(--fs-label); font-weight: 500; color: var(--brass-soft); }
-.festive-programme dd { color: var(--on-dark-2); font-size: var(--fs-small); line-height: 1.5; }
-@media (min-width: 560px) { .festive-programme dd { font-size: var(--fs-body); } }
+.festive-programme dd { font-size: var(--fs-small); line-height: 1.5; color: var(--on-dark-2); }
+.festive-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: 10px; }
+.festive-actions .link { min-height: 44px; font-size: var(--fs-small); }
+@media (max-width: 479px) { .festive-actions .pill { width: 100%; } }
 
-.festive-actions {
-  margin-top: clamp(28px, 3.4vw, 44px);
-  display: flex; flex-wrap: wrap; gap: 10px;
-}
-@media (max-width: 479px) {
-  .festive-actions .pill { width: 100%; }
-}
+/* very wide screens: the panel stops growing and centres, so the photo never outgrows its pixels */
+.festive { margin-inline: max(var(--inset), calc((100% - 1840px) / 2)); }
 
 /* ==== offers ==== */
-/* Offers: an editorial ledger. Photo, the offer in a line, its terms as label/value pairs. */
-.offers-head {
-  display: grid;
-  gap: 14px clamp(32px, 5vw, 96px);
-  align-items: end;
-  margin-bottom: clamp(32px, 5vw, 72px);
-}
-@media (min-width: 900px) {
-  .offers-head { grid-template-columns: minmax(0, 1fr) minmax(0, 30ch); }
-}
-.offers-titles { display: grid; gap: 18px; }
-.offers-lede { padding-bottom: .3em; text-wrap: balance; }
+/* Offers: image cards in a rail with round arrows and a slim progress bar.
+   The rail starts on the page's text edge and runs out to the viewport edge. */
+.offers-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 24px 48px; margin-bottom: clamp(32px, 4vw, 56px); }
+.offers-head__text { display: grid; gap: 18px; justify-items: start; }
+.offers-head__text .lede { max-width: 44ch; }
+.offers-nav { display: flex; gap: 10px; }
+html:not(.js) .offers-nav { display: none; }
+@media (max-width: 699px) { .offers-nav { display: none; } }
 
-.offers-list { border-top: 1px solid var(--line); }
-.offers-item { border-bottom: 1px solid var(--line); }
-
-.offers-row {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: 'photo' 'main' 'terms' 'actions';
-  gap: 18px;
-  padding-block: clamp(22px, 3vw, 44px);
+.offers-rail {
+  --edge: max(var(--gutter), calc((100% - var(--maxw)) / 2 + var(--gutter)));
+  --rail-gap: clamp(16px, 1.8vw, 28px);
+  --rail-card: min(84vw, 380px);
+  padding-inline: var(--edge);
+  scroll-padding-inline: var(--edge);
+  padding-block: 4px 8px;
 }
-/* a soft rounded wash when you arrive at an offer from a link elsewhere */
-.offers-row::before {
-  content: '';
-  position: absolute; inset: 10px calc(var(--gutter) * -0.5);
-  border-radius: var(--r-lg);
-  background: var(--limestone);
-  opacity: 0;
-  z-index: -1;
-  transition: opacity var(--dur-l) var(--ease);
-}
-.offers-row.is-target::before { opacity: .7; }
-.offers-list { isolation: isolate; }
+@media (min-width: 700px) { .offers-rail { --rail-card: calc((min(100vw, var(--maxw)) - 2 * var(--gutter) - var(--rail-gap)) / 2.15); } }
+@media (min-width: 1100px) { .offers-rail { --rail-card: calc((min(100vw, var(--maxw)) - 2 * var(--gutter) - 2 * var(--rail-gap)) / 3); } }
+.offers-rail__item { display: flex; }
 
-.offers-photo { grid-area: photo; --ratio: 16 / 10; }
-.offers-main { grid-area: main; display: grid; gap: 8px; align-content: start; }
-.offers-name { margin-top: 2px; }
-.offers-line { color: var(--ink-2); max-width: 40ch; margin-top: 4px; }
-
-.offers-terms { grid-area: terms; display: grid; gap: 12px; align-content: start; }
-.offers-terms > div { display: grid; gap: 2px; }
-.offers-terms dt { font-size: var(--fs-label); font-weight: 500; color: var(--ink-2); }
-.offers-terms dd { font-size: var(--fs-small); line-height: 1.45; }
-
-.offers-actions {
-  grid-area: actions;
-  display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px;
-  margin-top: 4px;
+.offers-card { position: relative; display: flex; flex-direction: column; gap: clamp(18px, 1.8vw, 24px); width: 100%; scroll-margin-top: 120px; }
+.offers-card__body { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; flex: 1; }
+.offers-card__name { margin-top: 2px; }
+.offers-card__line { color: var(--ink-2); max-width: 40ch; }
+.offers-card__terms { width: 100%; margin-top: 6px; display: grid; }
+.offers-card__terms > div { position: relative; display: grid; gap: 2px; padding: 10px 0; }
+.offers-card__terms > div::before {
+  content: ''; position: absolute; left: 0; right: 0; top: 0; height: 1px;
+  background: var(--line); border-radius: var(--r-pill);
 }
-.offers-terms-link { font-size: var(--fs-small); min-height: 44px; }
+.offers-card__terms dt { font-size: var(--fs-label); font-weight: 500; color: var(--ink-2); }
+.offers-card__terms dd { font-size: var(--fs-small); line-height: 1.45; }
+.offers-card__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: auto; padding-top: 12px; }
+.offers-card__terms-link { min-height: 44px; font-size: var(--fs-small); }
 
-@media (max-width: 599px) {
-  .offers-actions .pill { width: 100%; }
+@media (hover: hover) {
+  .offers-card .media > img { transition: transform var(--dur-l) var(--ease); }
+  .offers-card:hover .media.is-revealed > img,
+  .offers-card:hover .media:not([data-reveal]) > img { transform: scale(1.04); }
 }
+/* arriving at #offer-…: a soft rounded wash behind that card for a moment */
+.offers-card::before {
+  content: ''; position: absolute; inset: -12px; z-index: -1;
+  border-radius: calc(var(--r-lg) + 12px); background: var(--limestone);
+  opacity: 0; transition: opacity var(--dur-l) var(--ease);
+}
+.offers-card.is-target::before { opacity: 1; }
+.offers-rail { isolation: isolate; padding-block: 16px 16px; margin-block: -12px; }
 
-@media (min-width: 900px) {
-  .offers-row {
-    grid-template-columns: minmax(0, 3.3fr) minmax(0, 5fr) minmax(0, 3.7fr);
-    grid-template-areas:
-      'photo main terms'
-      'photo actions terms';
-    grid-template-rows: auto 1fr;
-    column-gap: clamp(28px, 3.6vw, 64px);
-    row-gap: 24px;
-  }
-  .offers-photo { --ratio: 4 / 3; align-self: start; }
-  .offers-actions { align-self: end; }
-  .offers-terms { padding: 6px 0 6px clamp(20px, 2.2vw, 32px); border-left: 1px solid var(--line); align-self: stretch; }
+/* progress: a slim rounded track under the rail */
+.offers-progress {
+  position: relative; height: 2px; margin-top: clamp(24px, 3vw, 40px);
+  border-radius: var(--r-pill); background: var(--line); overflow: hidden;
 }
-@media (min-width: 900px) and (max-width: 1099px) {
-  .offers-terms { padding: 0; border-left: 0; align-self: start; }
-  .offers-row {
-    grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
-    grid-template-areas:
-      'photo main'
-      'photo terms'
-      'photo actions';
-    grid-template-rows: auto auto 1fr;
-  }
+.offers-progress span {
+  position: absolute; left: 0; top: 0; bottom: 0;
+  width: 40%; border-radius: inherit; background: var(--brass);
 }
+html:not(.js) .offers-progress { display: none; }
 
 /* ==== gallery ==== */
-/* Gallery: justified rows. Each cell grows in proportion to its photo's ratio,
-   so every row shares one height and no photo is cropped. --k sets how many sit
-   in a row: three on desktop, two on tablets, one then pairs on phones. */
-.gallery-head {
-  display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between;
-  gap: 14px 32px;
-  margin-bottom: clamp(28px, 4vw, 56px);
-}
-.gallery-titles { display: grid; gap: 18px; }
-.gallery-insta { font-size: var(--fs-small); min-height: 44px; }
+/* Gallery: an editorial mosaic on a four-column grid (large 2x2, tall 1x2, small 1x1),
+   every photo in a rounded mask, opening in the rounded lightbox. */
+.gallery-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 32px; margin-bottom: clamp(32px, 4vw, 56px); }
+.gallery-head__text { display: grid; gap: 18px; justify-items: start; }
+.gallery-insta { min-height: 44px; font-size: var(--fs-small); }
 
 .gallery-grid {
   --g: clamp(8px, 1.1vw, 16px);
-  --k: .4;
-  display: flex; flex-wrap: wrap;
+  --cols: 2;
+  display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  grid-auto-rows: clamp(104px, 30vw, 220px);
+  grid-auto-flow: row dense;
   gap: var(--g);
 }
-@media (min-width: 640px) { .gallery-grid { --k: .28; } }
-@media (min-width: 1000px) { .gallery-grid { --k: .235; } }
-
-.gallery-cell { flex: var(--r) 1 calc(var(--r) * var(--k) * 100%); min-width: 0; }
-.gallery-item {
-  display: block;
-  border-radius: var(--r-lg);
-  cursor: zoom-in;
-  -webkit-tap-highlight-color: transparent;
-}
+@media (min-width: 640px) { .gallery-grid { --cols: 4; grid-auto-rows: clamp(120px, 14.2vw, 214px); } }
+.gallery-tile { min-width: 0; min-height: 0; }
+.gallery-tile--lg { grid-column: span 2; grid-row: span 2; }
+.gallery-tile--tall { grid-row: span 2; }
+.gallery-item { display: block; height: 100%; border-radius: var(--r-lg); cursor: zoom-in; -webkit-tap-highlight-color: transparent; }
+.gallery-item .media { height: 100%; aspect-ratio: auto; }
 .gallery-item:focus-visible { border-radius: var(--r-lg); outline-offset: 4px; }
-.gallery-item .media { border-radius: var(--r-lg); }
 @media (max-width: 639px) {
   .gallery-item, .gallery-item .media, .gallery-item:focus-visible { border-radius: var(--r-md); }
   .js .gallery-item [data-reveal].is-revealed { clip-path: inset(0 round var(--r-md)); }
@@ -503,7 +334,7 @@ html.reduced .spa-haze span { animation: none !important; }
 @media (hover: hover) {
   .gallery-item .media > img { transition: transform var(--dur-l) var(--ease); }
   .gallery-item:hover .media.is-revealed > img,
-  .gallery-item:hover .media:not([data-reveal]) > img { transform: scale(1.035); }
+  .gallery-item:hover .media:not([data-reveal]) > img { transform: scale(1.04); }
 }
 
 /* Lightbox ------------------------------------------------------------- */
@@ -518,32 +349,14 @@ html.reduced .spa-haze span { animation: none !important; }
   transition: opacity var(--dur-s) var(--ease), transform var(--dur) var(--ease);
 }
 .gallery-lightbox.is-open { opacity: 1; transform: none; }
-.gallery-lb {
-  height: 100%;
-  display: grid;
-  grid-template-rows: auto minmax(0, 1fr) auto;
-  gap: clamp(10px, 1.6vw, 20px);
-  padding: clamp(12px, 1.6vw, 24px);
-}
+.gallery-lb { height: 100%; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: clamp(10px, 1.6vw, 20px); padding: clamp(12px, 1.6vw, 24px); }
 .gallery-lb__top { display: flex; justify-content: flex-end; }
 .gallery-lb .round-btn { border-color: var(--line-dark); }
 .gallery-lb .round-btn:hover { border-color: var(--on-dark); }
-
-.gallery-lb__stage {
-  display: grid;
-  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
-  place-items: center;
-  min-height: 0;
-  touch-action: pan-y;
-  user-select: none;
-}
+.gallery-lb__stage { display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-items: center; min-height: 0; touch-action: pan-y; user-select: none; }
 .gallery-lb__stage img {
-  grid-area: 1 / 1;
-  max-width: 100%; max-height: 100%;
-  width: auto; height: auto;
-  object-fit: contain;
-  border-radius: var(--r-lg);
-  opacity: 0;
+  grid-area: 1 / 1; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain;
+  border-radius: var(--r-lg); opacity: 0;
   transition: opacity var(--dur-s) var(--ease), clip-path var(--dur) var(--ease);
   clip-path: inset(2% 2% 2% 2% round var(--r-lg));
 }
@@ -553,26 +366,14 @@ html.reduced .spa-haze span { animation: none !important; }
   .gallery-lb__stage img, .gallery-lb__stage img.is-active { border-radius: var(--r-md); }
   .gallery-lb__stage img.is-active { clip-path: inset(0 round var(--r-md)); }
 }
-
-.gallery-lb__bar {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 12px clamp(16px, 3vw, 48px);
-  padding-inline: clamp(4px, 1vw, 12px);
-}
+.gallery-lb__bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px clamp(16px, 3vw, 48px); padding-inline: clamp(4px, 1vw, 12px); }
 .gallery-lb__caption { color: var(--on-dark-2); font-size: var(--fs-small); line-height: 1.45; max-width: 62ch; }
 .gallery-lb__controls { display: flex; align-items: center; gap: 10px; }
-.gallery-lb__count {
-  min-width: 7.5ch; text-align: center;
-  font-variant-numeric: tabular-nums;
-  color: var(--on-dark-2);
-}
-@media (max-width: 599px) {
-  .gallery-lb__bar { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
-}
+.gallery-lb__count { min-width: 7.5ch; text-align: center; font-size: var(--fs-label); font-variant-numeric: tabular-nums; color: var(--on-dark-2); }
+@media (max-width: 599px) { .gallery-lb__bar { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; } }
 
 /* ==== map ==== */
-/* Map wrapper on the island page: a short heading above the shared map component. */
-.island-map { padding-bottom: var(--section-s); }
-.island-map-head { display: grid; gap: 18px; margin-bottom: clamp(24px, 3.4vw, 48px); }
+/* Map wrapper on the island page: the section heading above the shared map component. */
+.island-map { padding-top: var(--section-s); padding-bottom: clamp(8px, 1.6vw, 24px); }
+.island-map-head { display: grid; gap: 18px; justify-items: center; text-align: center; margin-bottom: clamp(28px, 3.6vw, 52px); }
+.island-map-head .lede { max-width: 48ch; margin-inline: auto; }

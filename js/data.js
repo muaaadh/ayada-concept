@@ -428,9 +428,35 @@ export const gallery = [
   PHOTOS.surfBikes, PHOTOS.galleryBath, PHOTOS.surfLineup, PHOTOS.spaWide,
 ];
 
+/* Welcome, review scores and book-direct benefits, as the live site states them */
+export const welcome = {
+  eyebrow: 'Welcome to Ayada Maldives',
+  title: 'A private island in the far south of the Maldives.',
+  text: 'Pristine beaches and lush tropical greenery, with a genuine Maldivian style. Large villas with private pools, a wide range of restaurants and a multiple award-winning spa.',
+};
+export const heroVideo = { vimeo: '1227845452', poster: null };
+export const ratings = [
+  { site: 'Tripadvisor', score: '5.0', word: 'Excellent' },
+  { site: 'Booking.com', score: '9.5', word: 'Exceptional' },
+  { site: 'Expedia', score: '9.6', word: 'Exceptional' },
+  { site: 'Google', score: '4.8', word: 'Excellent' },
+  { site: 'Hotels.com', score: '9.6', word: 'Exceptional' },
+];
+export const awardsImage = { path: '4f5b8867-663c-4d40-9b57-69f106c3aa92/thumbnail_Awards+Ayada+Maldives.PNG', alt: 'Award badges: Tripadvisor Travelers’ Choice 2019 to 2025, Best of the Best 2024 and 2025, TTM Awards 2024 and Haute Grandeur winner 2022', w: 677, h: 274 };
+export const directBenefits = [
+  'Guaranteed best rate',
+  'A spa credit of USD 50 per adult, per stay',
+  'Sparkling wine or soft drinks, once during your stay',
+  'Bed decoration on arrival',
+  'Kayaks and paddleboards, subject to availability',
+  'Priority check-in and late check-out, subject to availability',
+];
+
 /* Recognition, as the live site shows it ---------------------------------------- */
 export const awards = [
   { name: 'Tripadvisor Travelers’ Choice', years: '2019 to 2025' },
-  { name: 'Tripadvisor Travelers’ Choice Best of the Best', years: '2024' },
+  { name: 'Tripadvisor Travelers’ Choice Best of the Best', years: '2024 and 2025' },
+  { name: 'TTM Awards, winner', years: '2024' },
+  { name: 'Haute Grandeur, winner', years: '2022' },
   { name: 'Green Star Diamond Award, its first recipient', years: null },
 ];
