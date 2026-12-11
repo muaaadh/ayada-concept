@@ -1,0 +1,294 @@
+/* ==========================================================================
+   Ayada Maldives concept: dining.html
+   Ten venues and All-Inclusive. Every class here starts with .dining-
+   ========================================================================== */
+
+/* Intro ------------------------------------------------------------------- */
+.dining-intro {
+  padding-top: clamp(48px, 7vw, 112px);
+  padding-bottom: clamp(16px, 2vw, 32px);
+}
+.dining-intro__head {
+  display: grid;
+  gap: clamp(20px, 2.4vw, 32px);
+  align-items: end;
+}
+.dining-intro__title { max-width: 11ch; }
+.dining-intro__line { max-width: 30ch; }
+@media (min-width: 900px) {
+  .dining-intro__head { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); column-gap: var(--gutter); }
+  .dining-intro__line { padding-bottom: .55em; }
+}
+
+/* Index: ten small circles, the home dial laid flat ------------------------ */
+.dining-index { margin-top: clamp(48px, 6vw, 96px); }
+.dining-index > .dining-index__list {
+  list-style: none;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 106px;
+  gap: 4px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gutter);
+  padding: 6px var(--gutter) 10px;
+  scrollbar-width: none;
+}
+.dining-index__list::-webkit-scrollbar { display: none; }
+.dining-index__list > li { scroll-snap-align: start; min-width: 0; }
+.dining-index__item {
+  display: grid; justify-items: center; align-content: start; gap: 4px;
+  padding: 6px 4px 10px;
+  text-align: center; text-decoration: none; color: var(--ink);
+  border-radius: var(--r-md);
+  -webkit-tap-highlight-color: transparent;
+}
+.dining-index__item:focus-visible { border-radius: var(--r-md); outline-offset: 2px; }
+.dining-index__photo {
+  width: 84px;
+  margin-bottom: 10px;
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+.dining-index__name { font-size: var(--fs-small); font-weight: 500; line-height: 1.25; }
+.dining-index__kind { font-size: var(--fs-label); line-height: 1.3; color: var(--ink-2); text-wrap: balance; }
+
+/* a thin brass ring settles around the circle you point at */
+.dining-index__photo::after {
+  content: ''; position: absolute; inset: 0; border-radius: 50%; z-index: 1;
+  box-shadow: inset 0 0 0 0 var(--brass);
+  transition: box-shadow var(--dur-s) var(--ease);
+}
+.dining-index__item:hover .dining-index__photo::after,
+.dining-index__item:focus-visible .dining-index__photo::after { box-shadow: inset 0 0 0 2px var(--brass); }
+.dining-index__item .dining-index__photo > img { transition: transform var(--dur-l) var(--ease); }
+.js .dining-index__item:hover .dining-index__photo.is-revealed > img,
+.dining-index__item:hover .dining-index__photo > img { transform: scale(1.07); }
+
+@media (min-width: 760px) {
+  .dining-index > .dining-index__list {
+    grid-auto-flow: row; grid-auto-columns: auto;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: clamp(20px, 3vw, 40px) clamp(8px, 1.4vw, 20px);
+    overflow: visible;
+    width: 100%; max-width: var(--maxw); margin-inline: auto;
+    padding: 0 var(--gutter);
+  }
+  .dining-index__photo { width: clamp(96px, 11vw, 132px); }
+}
+@media (min-width: 1200px) {
+  .dining-index > .dining-index__list { grid-template-columns: repeat(10, minmax(0, 1fr)); column-gap: 10px; }
+  .dining-index__name { white-space: nowrap; }
+  .dining-index__photo { width: min(100%, 112px); }
+}
+
+/* Venue sections ----------------------------------------------------------- */
+.dining-venue { padding-block: clamp(56px, 7.5vw, 112px); position: relative; }
+.dining-venue__grid {
+  display: grid;
+  gap: clamp(28px, 4vw, 56px);
+  align-items: center;
+}
+.dining-venue__body {
+  display: grid; gap: 0; align-content: start;
+  min-width: 0;
+}
+.dining-venue__intro, .dining-venue__detail { min-width: 0; }
+.dining-venue__head { display: flex; flex-direction: column-reverse; gap: 14px; }
+.dining-venue__head .eyebrow-row .rule { width: 28px; }
+.dining-venue__line {
+  margin-top: clamp(18px, 2vw, 26px);
+  font-size: var(--fs-lede); line-height: 1.5; color: var(--ink-2);
+  max-width: 36ch;
+}
+.dining-facts {
+  margin-top: clamp(24px, 2.8vw, 36px);
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 0;
+  width: 100%; max-width: 420px;
+  border-top: 1px solid var(--line);
+}
+.dining-facts > div {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 6px 20px; flex-wrap: wrap;
+  padding: 13px 0 12px;
+  border-bottom: 1px solid var(--line);
+}
+.dining-facts dt { order: 1; }
+.dining-facts dd { order: 2; font-size: clamp(19px, 1.45vw, 21px); text-align: right; }
+.dining-venue__actions { margin-top: clamp(26px, 3vw, 36px); --gap: 14px 24px; }
+.dining-venue__photo { width: 100%; }
+
+/* Split: a large rounded photo beside the words, sides alternate */
+.dining-venue--split .dining-venue__photo { --ratio: 4 / 3; }
+.dining-venue--portrait .dining-venue__photo { --ratio: 4 / 5; }
+@media (min-width: 900px) {
+  .dining-venue--split .dining-venue__grid,
+  .dining-venue--portrait .dining-venue__grid,
+  .dining-venue--circle .dining-venue__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); }
+  .dining-venue--split .dining-venue__media { grid-column: 1 / span 7; }
+  .dining-venue--split .dining-venue__body { grid-column: 9 / span 4; }
+  .dining-venue--split.dining-venue--flip .dining-venue__media { grid-column: 6 / span 7; order: 2; }
+  .dining-venue--split.dining-venue--flip .dining-venue__body { grid-column: 1 / span 4; order: 1; }
+  .dining-venue--split .dining-venue__photo { --ratio: 5 / 4; }
+
+  .dining-venue--portrait .dining-venue__media { grid-column: 7 / span 5; order: 2; }
+  .dining-venue--portrait .dining-venue__body { grid-column: 2 / span 4; order: 1; }
+
+  .dining-venue--circle .dining-venue__media { grid-column: 1 / span 5; }
+  .dining-venue--circle .dining-venue__body { grid-column: 7 / span 5; }
+}
+
+/* Wide: the photo spans the frame, words below in two quiet columns */
+.dining-venue--wide .dining-venue__photo { --ratio: 4 / 3; }
+.dining-venue--wide .dining-venue__grid { margin-top: clamp(32px, 4vw, 56px); align-items: start; }
+@media (min-width: 700px) { .dining-venue--wide .dining-venue__photo { --ratio: 16 / 9; } }
+@media (min-width: 1100px) { .dining-venue--wide .dining-venue__photo { --ratio: 21 / 9; } }
+@media (min-width: 900px) {
+  .dining-venue--wide .dining-venue__body {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: var(--gutter);
+    justify-items: stretch;
+  }
+  .dining-venue--wide .dining-venue__line { max-width: 30ch; }
+  .dining-venue--wide .dining-venue__detail { padding-top: 6px; }
+  .dining-venue--wide .dining-facts { margin-top: 0; max-width: 520px; }
+}
+
+/* Magu: seven small rounded day pills */
+.dining-days { margin-top: clamp(26px, 3vw, 36px); display: grid; gap: 14px; width: 100%; }
+.dining-days__list { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
+.dining-day {
+  display: inline-flex; align-items: baseline; gap: 8px;
+  min-height: 40px; padding: 10px 16px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--limestone) 45%, transparent);
+  font-size: var(--fs-small); line-height: 1.2;
+  white-space: nowrap;
+  transition: border-color var(--dur-s) var(--ease), background-color var(--dur-s) var(--ease);
+}
+.dining-day__d { font-size: var(--fs-label); color: var(--ink-2); font-weight: 500; }
+.dining-day__t { color: var(--ink); }
+.dining-day.is-today { border-color: var(--brass); background: var(--shell); }
+.dining-day.is-today::before {
+  content: ''; flex: none; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--brass); align-self: center; margin-right: -2px;
+}
+
+@media (max-width: 599px) {
+  .dining-days__list { gap: 6px; }
+  .dining-day { min-height: 36px; padding: 8px 13px; gap: 6px; }
+}
+
+/* Ottoman Lounge: the circle sits in a brass rim with a beaded inner ring,
+   a quiet nod to the filigree silver service */
+.dining-venue__media--rim { position: relative; padding: clamp(14px, 1.6vw, 22px); max-width: 560px; }
+.dining-rim { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.dining-rim circle { fill: none; stroke: var(--brass); stroke-linecap: round; transform: rotate(-90deg); transform-origin: 50% 50%; }
+.dining-rim__line { stroke-width: .22; stroke-linecap: butt; }
+.dining-rim__beads { stroke-width: .62; stroke-dasharray: 0 2; opacity: .85; }
+.js .dining-rim__line { stroke-dasharray: 100 100; stroke-dashoffset: 100; transition: stroke-dashoffset 2600ms var(--ease); }
+.js .dining-rim__beads { opacity: 0; transition: opacity var(--dur-l) var(--ease) 900ms; }
+.js .dining-venue__media--rim:has(.is-revealed) .dining-rim__line { stroke-dashoffset: 0; }
+.js .dining-venue__media--rim:has(.is-revealed) .dining-rim__beads { opacity: .85; }
+.dining-venue--circle .dining-venue__photo { --ratio: 1; }
+
+/* Pairs: two venues side by side */
+.dining-pair { padding-block: clamp(56px, 7.5vw, 112px); }
+.dining-pair .dining-venue { padding-block: 0; }
+.dining-pair__grid { display: grid; gap: clamp(72px, 9vw, 120px) var(--gutter); }
+.dining-venue--pair { display: grid; gap: clamp(28px, 3vw, 44px); align-content: start; }
+.dining-venue--pair .dining-venue__photo { --ratio: 4 / 3; }
+@media (min-width: 900px) {
+  .dining-pair__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(40px, 6vw, 112px); }
+}
+.dining-pair--circles .dining-venue__media { width: min(84%, 420px); }
+.dining-pair--circles .dining-venue__photo { --ratio: 1; }
+@media (min-width: 900px) {
+  .dining-pair--circles .dining-venue--pair:nth-child(2) { margin-top: clamp(64px, 8vw, 128px); }
+}
+
+/* Private dining and In-Villa Dining share a Limestone card */
+.dining-pair--card { padding-block: clamp(48px, 6vw, 96px); margin-block: clamp(24px, 3vw, 48px) 0; }
+.dining-pair--card .dining-facts,
+.dining-pair--card .dining-facts > div { border-color: var(--line-strong); }
+
+/* All-Inclusive ------------------------------------------------------------- */
+.dining-plans {
+  margin-top: var(--inset);
+  margin-bottom: var(--inset);
+  padding-block: clamp(64px, 8vw, 128px);
+}
+.dining-plans__head { display: grid; gap: clamp(18px, 2vw, 26px); max-width: 560px; }
+.dining-plans__grid {
+  margin-top: clamp(40px, 5vw, 72px);
+  display: grid; gap: clamp(16px, 2vw, 28px);
+}
+@media (min-width: 900px) { .dining-plans__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.dining-plan {
+  display: grid; grid-template-rows: auto auto auto 1fr auto; align-content: start;
+  padding: clamp(12px, 1.2vw, 16px) clamp(12px, 1.2vw, 16px) clamp(24px, 2.6vw, 36px);
+  border-radius: var(--r-lg);
+  background: rgba(247, 242, 234, .05);
+  border: 1px solid var(--line-dark);
+  min-width: 0;
+}
+.dining-plan__photo { --ratio: 16 / 9; background: rgba(247, 242, 234, .06); }
+.dining-plan__head,
+.dining-plan__lines,
+.dining-plan__more,
+.dining-plan__actions { margin-inline: clamp(8px, 1.4vw, 20px); }
+.dining-plan__head {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px;
+  margin-top: clamp(24px, 2.6vw, 36px);
+}
+.dining-plan__name { font-size: clamp(34px, 3.2vw, 48px); }
+.dining-plan__tag {
+  display: inline-flex; align-items: center; min-height: 32px; padding: 0 14px;
+  border-radius: var(--r-pill); border: 1px solid var(--brass);
+  font-size: var(--fs-label); font-weight: 500; color: var(--brass-soft);
+}
+.dining-plan__lines {
+  list-style: none; padding: 0;
+  margin-top: clamp(18px, 2vw, 26px);
+  border-top: 1px solid var(--line-dark);
+}
+.dining-plan__lines li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line-dark);
+  font-size: var(--fs-body); line-height: 1.45;
+}
+.dining-plan__more { margin-top: clamp(22px, 2.4vw, 30px); display: grid; gap: 10px; align-content: start; }
+.dining-plan__more ul { list-style: none; padding: 0; display: grid; gap: 6px; }
+.dining-plan__more li {
+  position: relative; padding-left: 18px;
+  font-size: var(--fs-small); line-height: 1.45; color: var(--on-dark-2);
+}
+.dining-plan__more li::before {
+  content: ''; position: absolute; left: 2px; top: .62em;
+  width: 5px; height: 5px; border-radius: 50%; background: var(--brass);
+}
+.dining-plan__actions {
+  margin-top: clamp(26px, 3vw, 36px);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px;
+}
+.dining-plans__note { margin-top: clamp(22px, 2.4vw, 32px); color: var(--on-dark-2); }
+@media (min-width: 900px) { .dining-plans__note { padding-left: clamp(20px, 2.6vw, 36px); } }
+
+/* Reduced motion: everything drawn and still ------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .js .dining-rim__line { stroke-dasharray: none; stroke-dashoffset: 0; transition: none; }
+  .js .dining-rim__beads { opacity: .85; transition: none; }
+}
+html.reduced .dining-rim__line { stroke-dasharray: none; stroke-dashoffset: 0; transition: none; }
+html.reduced .dining-rim__beads { opacity: .85; transition: none; }
+
+/* Anchor landings: arrive at the photo, not at the padding above it
+   (native jumps from other pages and the glide from the index both land well) */
+.dining-venue[id] { scroll-margin-top: calc(64px - clamp(56px, 7.5vw, 112px)); }
+.dining-pair .dining-venue[id] { scroll-margin-top: 64px; }
+/* A section the index has just taken you to is a focus target, not a control:
+   instead of a ring around the whole band, its brass rule draws out a little further */
+.dining-venue:focus-visible, .dining-plans:focus-visible { outline: none; }
+.dining-venue__head .rule { transition: width var(--dur) var(--ease); }
+.dining-venue:focus-visible .dining-venue__head .rule,
+.dining-plans:focus-visible .dining-venue__head .rule { width: 64px; }
